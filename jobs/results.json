@@ -1,0 +1,2769 @@
+[
+ {
+  "sec": "Ingolstadt",
+  "no": 1,
+  "name": "Stadt-Apotheke",
+  "street": "Am Stein 2",
+  "city": "85049 Ingolstadt",
+  "lat": 48.764321,
+  "lon": 11.424387,
+  "site": "https://www.stadt-apotheke-ingolstadt.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.stadt-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://www.stadt-apotheke-ingolstadt.de/",
+   "https://www.stadt-apotheke-ingolstadt.de/rezept",
+   "https://www.stadt-apotheke-ingolstadt.de/news"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 2,
+  "name": "Marien-Apotheke",
+  "street": "Kupferstraße 1",
+  "city": "85049 Ingolstadt",
+  "lat": 48.765313,
+  "lon": 11.423409,
+  "site": "http://www.marien-apotheke-ingolstadt.de/",
+  "src": "osm",
+  "osm_name": "Marien-Apotheke",
+  "status": 200,
+  "final": "https://marien-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://marien-apotheke-ingolstadt.de/",
+   "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+   "https://marien-apotheke-ingolstadt.de/team-uber-uns/",
+   "https://marien-apotheke-ingolstadt.de/category/news/"
+  ],
+  "apo": [
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "ervice Leistungen Notdienst Aktuelles News Monatsangebot Stellenanzeigen Kontakt & Anfahrt Stellenanzeigen Aktuell haben wir keine offenen Stellen zu besetzen. Ab sofort APOTHEKER (M/W/D) PTA (M/W/D) Ausbildungsplatz zur/zum PKA (m/w/d) Pharmazeutisch-kaufmännische/r Angestellte/r IN VOLLZEIT ODER TEILZEIT Zur Unterstützung unseres Teams suchen wi"
+   },
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "der Ingolstädter Altstadt. Ihre Bewerbung wird selbstverständlich vertraulich bearbeitet. Das Team der Marien Apotheke freut sich über Ihre Bewerbung! Ab sofort gesucht Apotheker (m/w/d) in Teilzeit Zur Unterstützung unseres Teams suchen wir ab sofort Apotheker (m/w/d) in Teilzeit (>15 Wochenstunden). Es erwartet Sie ein gutes Arbeitsklima in ein"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "igen Kontakt & Anfahrt Stellenanzeigen Aktuell haben wir keine offenen Stellen zu besetzen. Ab sofort APOTHEKER (M/W/D) PTA (M/W/D) Ausbildungsplatz zur/zum PKA (m/w/d) Pharmazeutisch-kaufmännische/r Angestellte/r IN VOLLZEIT ODER TEILZEIT Zur"
+   },
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "stellte/r IN VOLLZEIT ODER TEILZEIT Zur Unterstützung unseres Teams suchen wir ab sofort eine/n Auszubildende/n zur/zum Pharmazeutisch-kaufmännischen Angestellten. Es erwartet Sie ein sehr gutes Arbeitsklima zu hervorragenden Konditionen in einer modernen Apot"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 3,
+  "name": "Obere Apotheke",
+  "street": "Theresienstraße 2",
+  "city": "85049 Ingolstadt",
+  "lat": 48.764085,
+  "lon": 11.424239,
+  "site": "http://www.obere-apo.de/",
+  "src": "osm",
+  "osm_name": "Obere Apotheke",
+  "status": 200,
+  "final": "https://www.obere-apo.de/",
+  "pages": [
+   "https://www.obere-apo.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 4,
+  "name": "Hollis Apotheke",
+  "street": "Krumenauerstraße 38-44",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7702248,
+  "lon": 11.3813287,
+  "site": "https://www.hollis-apotheken.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.hollis-apotheken.de/",
+  "pages": [
+   "https://www.hollis-apotheken.de/",
+   "https://www.hollis-apotheken.de/category/jobs/",
+   "https://www.hollis-apotheken.de/bestellung/e-rezept/",
+   "https://www.hollis-apotheken.de/aktuelles/unsere-website-ist-barrierefrei/",
+   "https://www.hollis-apotheken.de/gesundheitsnews/",
+   "https://www.hollis-apotheken.de/category/aktuelles/"
+  ],
+  "apo": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "sonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Egal ob PTA, PKA oder Apotheker – bei uns erwarten Sie moderne Arbeitsplätze, ein herzliches Team und vielfältige Entwicklungsmöglichkeiten. Zu den Jobs Warum zu uns? Familiäres Arbeitsumfeld Moderne T"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/category/jobs/",
+    "t": "zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Jobs Apotheker (m/w/d) Vollzeit / Teilzeit Als Apotheker/in übernehmen Sie die Verantwortung für die pharmazeutische Betreuung unserer Kunden. Sie beraten in allen Fragen rund um Medik"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "vice Service Übersicht Gesundheits­news Bestellung Notdienste Aktuelles zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Herzlich"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "Ob Pflege, Gesundheit oder Wohlbefinden – bei uns finden Sie hochwertige Markenprodukte zu besonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Eg"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 5,
+  "name": "Apotheke am Klinikum",
+  "street": "Levelingstraße 21",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7710864,
+  "lon": 11.3776963,
+  "site": "https://www.hollis-apotheken.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.hollis-apotheken.de/",
+  "pages": [
+   "https://www.hollis-apotheken.de/",
+   "https://www.hollis-apotheken.de/category/jobs/",
+   "https://www.hollis-apotheken.de/bestellung/e-rezept/",
+   "https://www.hollis-apotheken.de/aktuelles/unsere-website-ist-barrierefrei/",
+   "https://www.hollis-apotheken.de/gesundheitsnews/",
+   "https://www.hollis-apotheken.de/category/aktuelles/"
+  ],
+  "apo": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "sonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Egal ob PTA, PKA oder Apotheker – bei uns erwarten Sie moderne Arbeitsplätze, ein herzliches Team und vielfältige Entwicklungsmöglichkeiten. Zu den Jobs Warum zu uns? Familiäres Arbeitsumfeld Moderne T"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/category/jobs/",
+    "t": "zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Jobs Apotheker (m/w/d) Vollzeit / Teilzeit Als Apotheker/in übernehmen Sie die Verantwortung für die pharmazeutische Betreuung unserer Kunden. Sie beraten in allen Fragen rund um Medik"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "vice Service Übersicht Gesundheits­news Bestellung Notdienste Aktuelles zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Herzlich"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "Ob Pflege, Gesundheit oder Wohlbefinden – bei uns finden Sie hochwertige Markenprodukte zu besonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Eg"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 6,
+  "name": "gesundleben Apotheke im Medi-IN-Park",
+  "street": "Am Westpark 1",
+  "city": "85057 Ingolstadt",
+  "lat": 48.7733374,
+  "lon": 11.3868165,
+  "site": "https://www.hollis-apotheken.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.hollis-apotheken.de/",
+  "pages": [
+   "https://www.hollis-apotheken.de/",
+   "https://www.hollis-apotheken.de/category/jobs/",
+   "https://www.hollis-apotheken.de/bestellung/e-rezept/",
+   "https://www.hollis-apotheken.de/aktuelles/unsere-website-ist-barrierefrei/",
+   "https://www.hollis-apotheken.de/gesundheitsnews/",
+   "https://www.hollis-apotheken.de/category/aktuelles/"
+  ],
+  "apo": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "sonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Egal ob PTA, PKA oder Apotheker – bei uns erwarten Sie moderne Arbeitsplätze, ein herzliches Team und vielfältige Entwicklungsmöglichkeiten. Zu den Jobs Warum zu uns? Familiäres Arbeitsumfeld Moderne T"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/category/jobs/",
+    "t": "zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Jobs Apotheker (m/w/d) Vollzeit / Teilzeit Als Apotheker/in übernehmen Sie die Verantwortung für die pharmazeutische Betreuung unserer Kunden. Sie beraten in allen Fragen rund um Medik"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "vice Service Übersicht Gesundheits­news Bestellung Notdienste Aktuelles zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Herzlich"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "Ob Pflege, Gesundheit oder Wohlbefinden – bei uns finden Sie hochwertige Markenprodukte zu besonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Eg"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 7,
+  "name": "Bären-Apotheke",
+  "street": "Schlüterstraße 3",
+  "city": "85057 Ingolstadt",
+  "lat": 48.7695528,
+  "lon": 11.3982998,
+  "site": "https://www.hollis-apotheken.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.hollis-apotheken.de/",
+  "pages": [
+   "https://www.hollis-apotheken.de/",
+   "https://www.hollis-apotheken.de/category/jobs/",
+   "https://www.hollis-apotheken.de/bestellung/e-rezept/",
+   "https://www.hollis-apotheken.de/aktuelles/unsere-website-ist-barrierefrei/",
+   "https://www.hollis-apotheken.de/gesundheitsnews/",
+   "https://www.hollis-apotheken.de/category/aktuelles/"
+  ],
+  "apo": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "sonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Egal ob PTA, PKA oder Apotheker – bei uns erwarten Sie moderne Arbeitsplätze, ein herzliches Team und vielfältige Entwicklungsmöglichkeiten. Zu den Jobs Warum zu uns? Familiäres Arbeitsumfeld Moderne T"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/category/jobs/",
+    "t": "zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Jobs Apotheker (m/w/d) Vollzeit / Teilzeit Als Apotheker/in übernehmen Sie die Verantwortung für die pharmazeutische Betreuung unserer Kunden. Sie beraten in allen Fragen rund um Medik"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "vice Service Übersicht Gesundheits­news Bestellung Notdienste Aktuelles zurück Aktuelles Aktuelles aus der Apotheke Angebote Jobs Kontakt zurück Kontakt Kontaktformular Termin Shop Wir sind barrierefrei Shop Social Vorbestellen Kontakt Herzlich"
+   },
+   {
+    "u": "https://www.hollis-apotheken.de/",
+    "t": "Ob Pflege, Gesundheit oder Wohlbefinden – bei uns finden Sie hochwertige Markenprodukte zu besonderen Konditionen. Angebote entdecken Jobs Sie suchen eine neue Herausforderung im Apothekenbereich? Wir freuen uns über motivierte Verstärkung! Eg"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 8,
+  "name": "Süd-Apotheke",
+  "street": "Münchener Straße 99",
+  "city": "85051 Ingolstadt",
+  "lat": 48.7429973,
+  "lon": 11.4342896,
+  "site": "https://www.suedapotheke-ingolstadt.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.suedapotheke-ingolstadt.de/apotheke/willkommen.htm",
+  "pages": [
+   "https://www.suedapotheke-ingolstadt.de/apotheke/willkommen.htm",
+   "https://www.suedapotheke-ingolstadt.de/apotheke/team.htm",
+   "https://www.suedapotheke-ingolstadt.de/apotheke/angebote.htm?katID=2",
+   "https://www.suedapotheke-ingolstadt.de/apotheke/gelesen/19947.htm",
+   "https://www.suedapotheke-ingolstadt.de/apotheke/gelesen/19937.htm"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 9,
+  "name": "Florian-Apotheke",
+  "street": "Berliner Straße 7b",
+  "city": "85051 Ingolstadt",
+  "lat": 48.7404802,
+  "lon": 11.4122877,
+  "site": "http://www.florian-apotheke-ingolstadt.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.florian-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://www.florian-apotheke-ingolstadt.de/",
+   "https://www.florian-apotheke-ingolstadt.de/rezept",
+   "https://www.florian-apotheke-ingolstadt.de/news",
+   "https://www.florian-apotheke-ingolstadt.de/unsere-apotheke",
+   "https://www.florian-apotheke-ingolstadt.de/shop"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 10,
+  "name": "Apotheke am Pulverl",
+  "street": "Am Pulverl 1",
+  "city": "85051 Ingolstadt",
+  "lat": 48.7441043,
+  "lon": 11.4332382,
+  "site": "https://www.pulverl-apo.de/",
+  "src": "osm",
+  "osm_name": "Apotheke Am Pulverl",
+  "status": 200,
+  "final": "https://www.pulverl-apo.de/startseite/",
+  "pages": [
+   "https://www.pulverl-apo.de/startseite/",
+   "https://www.pulverl-apo.de/apotheke/stellenanzeigen/",
+   "https://www.pulverl-apo.de/medikamente-vorbestellen/",
+   "https://www.pulverl-apo.de/apotheke/team/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.pulverl-apo.de/apotheke/stellenanzeigen/",
+    "t": "esundheitsthemen LINDA Coupons LINDANI Coupons LINDA Medien Gesundheitstelefon Medikamente vorbestellen Stellenanzeigen PTA (M/W/D, VOLL- UND TEILZEIT, UNBEFRISTET) ZUM 01.10.2025 (Eintritt auch früher oder später möglich) Sie suchen ein rundu"
+   },
+   {
+    "u": "https://www.pulverl-apo.de/apotheke/stellenanzeigen/",
+    "t": "dass meine Daten auch über eine konkrete Stellenbesetzung hinaus gespeichert werden und ich auf interessante Stellenangebote hingewiesen werde. Ich möchte, dass meine Daten nach dem aktuellen Bewerbungsverfahren gelöscht werden. Bitte dieses Fe"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 11,
+  "name": "Aktiv Apotheke",
+  "street": "Münchener Straße 144",
+  "city": "85051 Ingolstadt",
+  "lat": 48.737596,
+  "lon": 11.4380443,
+  "site": "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
+  "src": "search",
+  "osm_name": "easyApotheke",
+  "cands": [
+   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
+   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/turn-bluetooth-on-or-off-in-windows",
+   "https://de.wikihow.com/Bluetooth-Einstellungen-unter-Windows-einfach-umschalten",
+   "https://www.windows-guru.de/bluetooth-aktivieren-windows/",
+   "https://www.heise.de/tipps-tricks/Windows-11-Bluetooth-aktivieren-so-geht-s-10318033.html",
+   "https://www.ninjaone.com/de/blog/bluetooth-aktivieren-oder-deaktivieren/"
+  ],
+  "status": 200,
+  "final": "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
+  "pages": [
+   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
+   "https://support.microsoft.com/de-de/teams/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 12,
+  "name": "St. Josefs-Apotheke",
+  "street": "Friedrich-Ebert-Straße 45",
+  "city": "85055 Ingolstadt",
+  "lat": 48.7728424,
+  "lon": 11.4416204,
+  "site": "http://st-josefs-apotheke-ingolstadt.de",
+  "src": "known",
+  "status": 200,
+  "final": "https://www.st-josefs-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://www.st-josefs-apotheke-ingolstadt.de/",
+   "https://www.st-josefs-apotheke-ingolstadt.de/rezept",
+   "https://www.st-josefs-apotheke-ingolstadt.de/news"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 13,
+  "name": "Christophorus-Apotheke",
+  "street": "Goethestraße 113",
+  "city": "85055 Ingolstadt",
+  "lat": 48.772225,
+  "lon": 11.4497595,
+  "site": "https://www.wish.com/",
+  "src": "search",
+  "osm_name": "Christophorus Apotheke",
+  "cands": [
+   "https://www.wish.com/",
+   "https://www.wish.com/fr/~/mode/fashion",
+   "https://merchant.wish.com/login",
+   "https://merchant.wish.com/welcome-cn-platforms",
+   "https://home.wish.com/faq/managing-account",
+   "https://www.wish.com/ja/~/%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%95%86%E5%93%81/trending"
+  ],
+  "status": 200,
+  "final": "https://www.wish.com/",
+  "pages": [
+   "https://www.wish.com/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 14,
+  "name": "Apotheke im Westpark",
+  "street": "Am Westpark 6",
+  "city": "85057 Ingolstadt",
+  "lat": 48.7746102,
+  "lon": 11.3898165,
+  "site": "https://www.apotheke-im-westpark.de",
+  "src": "osm",
+  "osm_name": "Apotheke im Westpark",
+  "status": 200,
+  "final": "https://www.leicht-bestellt.de/",
+  "pages": [
+   "https://www.leicht-bestellt.de/",
+   "https://www.leicht-bestellt.de/karriere",
+   "https://www.leicht-bestellt.de/ueber_uns",
+   "https://www.leicht-bestellt.de/aktuelles"
+  ],
+  "apo": [
+   {
+    "u": "https://www.leicht-bestellt.de/karriere",
+    "t": "PKA(m/w/d) Voll-oder Teilzeit Mehr erfahren PTA (m/w/d) Voll-oder Teilzeit Mehr erfahren Fachverkäufer (m/w/d) in der Kosmetikabteilung Voll-oder Teilzeit Mehr erfahren Apotheker(m/w/d) Voll-oder Teilzeit Mehr erfahren Apotheker(m/w/d) Pharmazeuten im Praktikum Mehr erfahren Sie sind nicht angemeldet! Login Registrieren Anmelden Passwort vergesse"
+   },
+   {
+    "u": "https://www.leicht-bestellt.de/ueber_uns",
+    "t": "les Karriere 3D-Rundgang ANGEBOTE BESTELLUNG REZEPT EINREICHEN NOTDIENST ÖFFNUNGSZEITEN ANFAHRT TEAM Unsere Apotheke Die Apotheke im Westpark in Ingolstadt, geleitet von Apotheker Stefan Leicht, bietet seit vielen Jahren umfassende pharmazeutische Dienstleistungen und eine persönliche Beratung. Herr Leicht und sein engagiertes Team legen besondere"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.leicht-bestellt.de/",
+    "t": "Medikationcheck Inhalation Blutdruck Schutzimpfungen Kosmetikberatung Lieferservices Aktuelles Karriere 3D-Rundgang ANGEBOTE BESTELLUNG REZEPT EINREICHEN NOTDIENST ÖFFNUNGSZEITEN ANFAHRT TEAM Sichern Sie sich ab einem Einkaufswert von 25 € eine"
+   },
+   {
+    "u": "https://www.leicht-bestellt.de/karriere",
+    "t": "EITEN ANFAHRT TEAM Aktuelles Jobangebot Hier können Sie sich über verschiedene Jobmöglichkeiten und aktuelle Stellenangebote informieren. Für mehr Informationen zu den Stellenangeboten oder um sich zu bewerben, kontaktieren Sie die Apotheke bit"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 15,
+  "name": "Liebig-Apotheke",
+  "street": "Gaimersheimer Straße 51a",
+  "city": "85057 Ingolstadt",
+  "lat": 48.7767846,
+  "lon": 11.4063204,
+  "site": "https://www.zhihu.com/question/21425170",
+  "src": "search",
+  "osm_name": "Liebig",
+  "cands": [
+   "https://www.wikipedia.org/",
+   "https://www.zhihu.com/question/21425170",
+   "https://www.zhihu.com/question/19581089",
+   "https://zhidao.baidu.com/question/723469471435372885.html",
+   "https://zhidao.baidu.com/question/2215483994157458188.html",
+   "https://www.zhihu.com/question/24790852"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/21425170",
+  "pages": [
+   "https://www.zhihu.com/question/21425170"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 16,
+  "name": "Harder Apotheke",
+  "street": "Harderstraße 16",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7665648,
+  "lon": 11.4230187,
+  "site": "http://www.marien-apotheke-ingolstadt.de/",
+  "src": "osm",
+  "osm_name": "Marien-Apotheke",
+  "status": 200,
+  "final": "https://marien-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://marien-apotheke-ingolstadt.de/",
+   "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+   "https://marien-apotheke-ingolstadt.de/team-uber-uns/",
+   "https://marien-apotheke-ingolstadt.de/category/news/"
+  ],
+  "apo": [
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "ervice Leistungen Notdienst Aktuelles News Monatsangebot Stellenanzeigen Kontakt & Anfahrt Stellenanzeigen Aktuell haben wir keine offenen Stellen zu besetzen. Ab sofort APOTHEKER (M/W/D) PTA (M/W/D) Ausbildungsplatz zur/zum PKA (m/w/d) Pharmazeutisch-kaufmännische/r Angestellte/r IN VOLLZEIT ODER TEILZEIT Zur Unterstützung unseres Teams suchen wi"
+   },
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "der Ingolstädter Altstadt. Ihre Bewerbung wird selbstverständlich vertraulich bearbeitet. Das Team der Marien Apotheke freut sich über Ihre Bewerbung! Ab sofort gesucht Apotheker (m/w/d) in Teilzeit Zur Unterstützung unseres Teams suchen wir ab sofort Apotheker (m/w/d) in Teilzeit (>15 Wochenstunden). Es erwartet Sie ein gutes Arbeitsklima in ein"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "igen Kontakt & Anfahrt Stellenanzeigen Aktuell haben wir keine offenen Stellen zu besetzen. Ab sofort APOTHEKER (M/W/D) PTA (M/W/D) Ausbildungsplatz zur/zum PKA (m/w/d) Pharmazeutisch-kaufmännische/r Angestellte/r IN VOLLZEIT ODER TEILZEIT Zur"
+   },
+   {
+    "u": "https://marien-apotheke-ingolstadt.de/stellenanzeigen-apotheke/",
+    "t": "stellte/r IN VOLLZEIT ODER TEILZEIT Zur Unterstützung unseres Teams suchen wir ab sofort eine/n Auszubildende/n zur/zum Pharmazeutisch-kaufmännischen Angestellten. Es erwartet Sie ein sehr gutes Arbeitsklima zu hervorragenden Konditionen in einer modernen Apot"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 17,
+  "name": "Apotheke am Dachsberg",
+  "street": "Am Dachsberg 4",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7770769,
+  "lon": 11.375872,
+  "site": "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
+  "src": "search",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=3e913205daee644d1f9c2a20db9d6512",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 18,
+  "name": "Theresien-Apotheke",
+  "street": "Theresienstraße 16",
+  "city": "85049 Ingolstadt",
+  "lat": 48.763858,
+  "lon": 11.4228827,
+  "site": "https://www.meta.com/en-gb/facebook-app/",
+  "src": "search",
+  "osm_name": "Theresien-Apotheke",
+  "cands": [
+   "https://www.facebook.com/",
+   "https://www.facebook.com/login.php/",
+   "https://l.facebook.com/facebook/",
+   "https://apps.facebook.com/r.php/",
+   "https://upload.facebook.com/login/identify/",
+   "https://de.wikipedia.org/wiki/Facebook"
+  ],
+  "status": 400,
+  "final": "https://www.meta.com/en-gb/facebook-app/",
+  "pages": [
+   "https://www.meta.com/en-gb/facebook-app/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 19,
+  "name": "Vital-Apotheke",
+  "street": "Barthlgasserstraße 33",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7613859,
+  "lon": 11.3446301,
+  "site": "https://www.zhihu.com/question/1903231775980913051",
+  "src": "search",
+  "osm_name": "Vital Apotheke",
+  "cands": [
+   "https://www.youtube.com/",
+   "https://support.google.com/youtube/answer/1646861?hl=bg",
+   "https://support.google.com/youtube/answer/6361049?hl=en",
+   "https://www.zhihu.com/question/1903231775980913051",
+   "https://www.zhihu.com/topic/19550532/hot",
+   "https://support.google.com/youtube/answer/9744563?hl=ja"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/1903231775980913051",
+  "pages": [
+   "https://www.zhihu.com/question/1903231775980913051"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 20,
+  "name": "Rats-Apotheke",
+  "street": "Pfarrgasse 4",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7636341,
+  "lon": 11.4260913,
+  "site": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
+  "src": "search",
+  "osm_name": "Rats-Apotheke",
+  "cands": [
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
+   "https://www.smb.museum/en/museums-institutions/pergamonmuseum/home/",
+   "https://de.wikipedia.org/wiki/Pergamonmuseum",
+   "https://en.wikipedia.org/wiki/Pergamon_Museum",
+   "https://www.berlintourism.org/pergamon-museum-berlin/",
+   "https://www.tip-berlin.de/kultur/museum/pergamonmuseum-berlin-infos/"
+  ],
+  "status": 200,
+  "final": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
+  "pages": [
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
+   "https://www.smb.museum/ueber-uns/karriere/",
+   "https://www.smb.museum/ausstellungen/aktuell/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/profil/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/nachrichten/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/mitarbeit/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/kontakt-fuer-wissenschaftliche-anfragen/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ausstellungen/aktuell/",
+   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/nachrichten/detail/ticketvorverkauf-fuer-das-pergamonmuseum-startet-am-1-dezember/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.smb.museum/ueber-uns/karriere/",
+    "t": "Berlin / Maximilian Meisse Luftbild der Museumsinsel Berlin, Juli 2009 © DOM publishers Zurück Vor Karriere Stellenangebote Die Staatlichen Museen zu Berlin sind eine Einrichtung der Stiftung Preußischer Kulturbesitz. Mit über 1.800 Personalst"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 21,
+  "name": "Hubertus-Apotheke",
+  "street": "Levelingstraße 102",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7719601,
+  "lon": 11.3781032,
+  "site": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
+  "src": "search",
+  "cands": [
+   "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "https://www.chip.de/ratgeber/software/windows-10-datentraegerverwaltung-oeffnen-so-geht-s_6e19e087-ac34-4348-852f-f2f6c6534470.html",
+   "https://www.chip.de/ratgeber/software/windows-11-datentraegerverwaltung-schnell-oeffnen-so-geht-s_803f18e1-8a61-4a91-8cea-8af9d9699d0b.html",
+   "https://de.wikihow.com/Datentr%C3%A4gerverwaltung-%C3%B6ffnen",
+   "https://tippsling.de/datentraegerverwaltung-als-admin-ausfuehren-so-gehts-in-windows-11-und-10/",
+   "https://tippsling.de/datentraegerverwaltung-oeffnen-in-windows-11-und-windows-10/"
+  ],
+  "status": 200,
+  "final": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
+  "pages": [
+   "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "https://support.microsoft.com/de-de/teams/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 22,
+  "name": "Eichenwald-Apotheke",
+  "street": "Am Pfarrgraben 26",
+  "city": "85049 Ingolstadt",
+  "lat": 48.7553903,
+  "lon": 11.3480412,
+  "site": "https://www.wish.com/",
+  "src": "search",
+  "cands": [
+   "https://www.wish.com/",
+   "https://zhidao.baidu.com/question/583592496.html",
+   "https://zhidao.baidu.com/question/320996527.html",
+   "https://www.zhihu.com/question/371821314",
+   "https://www.zhihu.com/question/298752160",
+   "https://zhidao.baidu.com/question/585363273291577965.html"
+  ],
+  "status": 200,
+  "final": "https://www.wish.com/",
+  "pages": [
+   "https://www.wish.com/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 23,
+  "name": "Regenbogen-Apotheke",
+  "street": "Berliner Straße 17",
+  "city": "85051 Ingolstadt",
+  "lat": 48.7397212,
+  "lon": 11.4095459,
+  "site": "https://www.kicker.de/premier-league/tabelle",
+  "src": "search",
+  "osm_name": "Regenbogen-Apotheke",
+  "cands": [
+   "https://www.kicker.de/premier-league/tabelle",
+   "https://www.premierleague.com/en/tables/premier-league",
+   "https://www.kicker.ch/premier-league/tabelle/2025-26/24",
+   "https://sport.sky.de/premier-league-tabelle",
+   "https://ohmyfootball.com/de/premierleague/table",
+   "https://www.fussballdaten.de/england/tabelle/"
+  ],
+  "status": 202,
+  "final": "https://www.kicker.de/premier-league/tabelle",
+  "pages": [],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 24,
+  "name": "Mohren-Apotheke",
+  "street": "Kirchplatz 20",
+  "city": "85051 Ingolstadt",
+  "lat": 48.7109017,
+  "lon": 11.4057251,
+  "site": "https://mohrenapotheke-zuchering.de/",
+  "src": "osm",
+  "osm_name": "Mohren Apotheke",
+  "status": 200,
+  "final": "https://mohrenapotheke-zuchering.de/",
+  "pages": [
+   "https://mohrenapotheke-zuchering.de/",
+   "https://mohrenapotheke-zuchering.de/karriere",
+   "https://mohrenapotheke-zuchering.de/karriere-pta"
+  ],
+  "apo": [
+   {
+    "u": "https://mohrenapotheke-zuchering.de/karriere",
+    "t": "Zu unseren Stellen Unsere Stellen: Du kannst Dich jederzeit in nur 1â2 Minuten bei uns bewerben â auch ohne Lebenslauf oder Anschreiben mÃ¶glich. Unsere Stellen fÃ¼r Apotheker/in, PTA und PKA sind aktuell nicht dringend zu besetzen, aber wir freuen uns jederzeit Ã¼ber Initiativbewerbungen. Wenn wir merken, dass es passt, finden wir gemeinsam eine"
+   },
+   {
+    "u": "https://mohrenapotheke-zuchering.de/karriere-pta",
+    "t": "er Beratung am HV-Tisch oder wenn im Hintergrund Hilfe gebraucht wird. Da ich direkt Ã¼ber der Apotheke wohne, bin ich fast immer ansprechbar. Sabrina Witt Inhaberin und Apothekerin Der Bewerbungsprozess So lÃ¤uft Deine Bewerbung 1 Kurzbewerbung Ein bis zwei Minuten, ohne Lebenslauf und Anschreiben. Name und KontaktmÃ¶glichkeit genÃ¼gen. 2 RÃ¼ckmeld"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://mohrenapotheke-zuchering.de/",
+    "t": "kontaktieren Rechtliches Impressum Datenschutz Social KanÃ¤le Made with ð by STEGRA Wir stellen ein Wir suchen eine PTA (m/w/d) Sie sind PTA und wÃ¼nschen sich ein Team, das zusammenhÃ¤lt, klare AblÃ¤ufe und Zeit fÃ¼r echte Beratung? Dann"
+   },
+   {
+    "u": "https://mohrenapotheke-zuchering.de/",
+    "t": "n wir Sie gern kennen â hier in Zuchering . Zuchering Vollzeit & Teilzeit Bewerbung in 1â2 Minuten Hier geht es zur PTA-Stelle Vielleicht spÃ¤ter Ihr Team der Mohren-Apotheke â seit 1998 fÃ¼r Sie in Zuchering da."
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 25,
+  "name": "Asam-Apotheke",
+  "street": "Asamstraße 37",
+  "city": "85053 Ingolstadt",
+  "lat": 48.7527665,
+  "lon": 11.4401019,
+  "site": "https://www.kicker.de/premier-league/tabelle",
+  "src": "search",
+  "osm_name": "Asamapotheke",
+  "cands": [
+   "https://www.kicker.de/premier-league/tabelle",
+   "https://www.fussballdaten.de/vereine/fc-arsenal/tabelle/",
+   "https://tribuna.com/de/clubs/arsenal/table/2026-2027/epl/",
+   "https://www.fussballtransfers.com/verein/fc-arsenal/tabelle",
+   "https://www.betstudy.com/de/verein/arsenal/19/tabelle/",
+   "https://tribuna.com/de/clubs/arsenal/table/2026-2027/"
+  ],
+  "status": 202,
+  "final": "https://www.kicker.de/premier-league/tabelle",
+  "pages": [],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 26,
+  "name": "Canisius-Apotheke",
+  "street": "Asamstraße 73",
+  "city": "85053 Ingolstadt",
+  "lat": 48.742736,
+  "lon": 11.4451492,
+  "site": "https://canisiusapotheke.de/",
+  "src": "osm",
+  "osm_name": "Canisius-Apotheke",
+  "status": 200,
+  "final": "https://canisiusapotheke.de/",
+  "pages": [
+   "https://canisiusapotheke.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 27,
+  "name": "St. Martins-Apotheke",
+  "street": "Marienplatz 6",
+  "city": "85055 Ingolstadt",
+  "lat": 48.769627,
+  "lon": 11.470539,
+  "site": "https://www.st-martins-apotheke-ingolstadt.de/",
+  "src": "osm",
+  "osm_name": "St.-Martins-Apotheke",
+  "status": 200,
+  "final": "https://st-martins-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://st-martins-apotheke-ingolstadt.de/",
+   "https://apotheke.com/apofinder/?notdienst=true&onlineBestellen=false&query=Ingolstadt%20%2C%20Donau%2B85055",
+   "https://st-martins-apotheke-ingolstadt.de/neuigkeiten/aktuelles/",
+   "https://st-martins-apotheke-ingolstadt.de/newsletter/",
+   "https://st-martins-apotheke-ingolstadt.de/aktionen/aktuelle-empfehlungen/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 28,
+  "name": "Michael-Apotheke",
+  "street": "St.-Michael-Straße 5",
+  "city": "85055 Ingolstadt",
+  "lat": 48.803596,
+  "lon": 11.4031735,
+  "site": "https://www.michael-apotheke-etting.de/",
+  "src": "osm",
+  "osm_name": "Michael-Apotheke",
+  "status": 200,
+  "final": "https://www.michael-apotheke-etting.de/",
+  "pages": [
+   "https://www.michael-apotheke-etting.de/",
+   "https://www.michael-apotheke-etting.de/rezept",
+   "https://www.michael-apotheke-etting.de/news"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 29,
+  "name": "Sonnen-Apotheke",
+  "street": "Theodor-Heuss-Straße 35",
+  "city": "85055 Ingolstadt",
+  "lat": 48.7793436,
+  "lon": 11.4404733,
+  "site": "https://www.sonnenapo-ingolstadt.de/",
+  "src": "osm",
+  "osm_name": "Sonnen-Apotheke",
+  "status": 200,
+  "final": "https://sonnenapo-ingolstadt.de/",
+  "pages": [
+   "https://sonnenapo-ingolstadt.de/",
+   "https://sonnenapo-ingolstadt.de/karriere/",
+   "https://apotheke.com/apofinder/?notdienst=true&onlineBestellen=false&query=Ingolstadt%2B85055",
+   "https://sonnenapo-ingolstadt.de/stellenangebote/pta-m-w-d/",
+   "https://sonnenapo-ingolstadt.de/team/",
+   "https://sonnenapo-ingolstadt.de/alle-aktionen/",
+   "https://sonnenapo-ingolstadt.de/presse/",
+   "https://sonnenapo-ingolstadt.de/newsletter/",
+   "https://sonnenapo-ingolstadt.de/aktionen/aktuelle-empfehlungen/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://sonnenapo-ingolstadt.de/",
+    "t": "tät unserer Arbeit gerecht zu werden, haben wir ein Qualitätsmanagement eingeführt und sind nach ISO 9001 zertifiziert. PTA (m/w/d) in Ingolstadt – 30+ Stunden mit Herz & Kompetenz Mehr erfahren Aktionsübersicht Entdecken Sie Ihre Rabattcoupon"
+   },
+   {
+    "u": "https://sonnenapo-ingolstadt.de/karriere/",
+    "t": "he Kundenkarte 24 h Abholung Lieferoptionen Presse & Aktionen Aktuelle Aktionen Presse/News Services Kontakt Newsletter PTA (m/w/d) in Ingolstadt – 30+ Stunden mit Herz & Kompetenz Wir wachsen – sind Sie dabei? Bringen Sie Ihre Leidenschaft in"
+   }
+  ]
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 30,
+  "name": "Apotheke im Donau-City-Center",
+  "street": "Schillerstraße 2",
+  "city": "85055 Ingolstadt",
+  "lat": 48.7663479,
+  "lon": 11.4390894,
+  "site": "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
+  "src": "search",
+  "osm_name": "Apotheke im DonauCityCenter",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Ingolstadt",
+  "no": 31,
+  "name": "St. Pius-Apotheke",
+  "street": "Ettinger Straße 25",
+  "city": "85057 Ingolstadt",
+  "lat": 48.7747206,
+  "lon": 11.4166377,
+  "site": "https://jhk.de/",
+  "src": "search",
+  "osm_name": "St. Pius Apotheke",
+  "cands": [
+   "https://de.wikipedia.org/wiki/JKH",
+   "https://en.wikipedia.org/wiki/JKH",
+   "https://jhk.de/",
+   "https://de.wikipedia.org/wiki/Jakob-Kaiser-Haus",
+   "https://www.bundestag.de/besuche/architektur/kaiserhaus/kaiserhaus-198854",
+   "https://www.bhbvt.de/verwaltungsbauten/jkh"
+  ],
+  "status": 200,
+  "final": "https://jhk.de/de/",
+  "pages": [
+   "https://jhk.de/de/",
+   "https://jhk.de/de/de/stellenangebote.html",
+   "https://jhk.de/de/de/jhk-als-arbeitgeber.html",
+   "https://jhk.de/de/de/mitarbeiterstimmen.html",
+   "https://jhk.de/de/de/news-1051.html"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://jhk.de/de/",
+    "t": "ystem (BESS) Unternehmen Struktur Werte Geschichte HSEQ Zertifikate Infothek Karriere J.H.K. als Arbeitgeber Stellenangebote Mitarbeiterstimmen News Kontakt 125 Jahre voller Energie und Vielfalt Einblicke in Vergangenheit, Gegenwart und Zukunft"
+   }
+  ]
+ },
+ {
+  "sec": "Manching",
+  "no": 1,
+  "name": "Apotheke im Medi-Center",
+  "street": "Mitterstraße 18-20",
+  "city": "85077 Manching",
+  "lat": 48.7142259,
+  "lon": 11.4766378,
+  "site": "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
+  "src": "search",
+  "osm_name": "Apotheke im MEDI-Center",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=1540a85641f165340019b07340406448",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching",
+  "no": 2,
+  "name": "Höflich-Apotheke am Kreisel",
+  "street": "Grasweg 9",
+  "city": "85077 Manching",
+  "lat": 48.7158762,
+  "lon": 11.4713372,
+  "site": "https://www.yahoo.com/",
+  "src": "search",
+  "osm_name": "Höflich Apotheke am Kreisel",
+  "cands": [
+   "https://www.yahoo.com/",
+   "https://de.yahoo.com/",
+   "https://de.search.yahoo.com/",
+   "https://login.yahoo.com/",
+   "https://search.yahoo.com/",
+   "https://de.mail.yahoo.com/"
+  ],
+  "status": 200,
+  "final": "https://www.yahoo.com/",
+  "pages": [
+   "https://www.yahoo.com/",
+   "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+   "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+   "https://www.yahoo.com/news/",
+   "https://www.yahoo.com/news/politics/article/jensen-huang-says-he-should-have-been-more-careful-key-takeaways-from-nvidia-ceos-bipartisan-grilling-over-affair-national-security-concerns-182938735.html",
+   "https://www.yahoo.com/news/politics/articles/democrat-jake-johnson-wins-minnesota-005605240.html",
+   "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
+   "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
+   "https://www.yahoo.com/newsletters/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching",
+  "no": 3,
+  "name": "Rathaus-Apotheke",
+  "street": "Geisenfelder Straße 2",
+  "city": "85077 Manching",
+  "lat": 48.716704,
+  "lon": 11.494798,
+  "site": "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
+  "src": "search",
+  "osm_name": "Rathaus-Apotheke",
+  "cands": [
+   "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
+   "https://www.chegg.com/homework-help/questions-and-answers/following-events-american-foreign-policy-occurred-first-multiple-choice-korean-war-war-kos-q169042104?msockid=2bfab420cbed6ca93495ac05ca466d97",
+   "https://www.chegg.com/homework-help/questions-and-answers/oslo-accords--outline-hoped-bring-peace-middle-east-b-pact-stop-conflict-kosovo-c-commerci-q178093928?msockid=2bfab420cbed6ca93495ac05ca466d97",
+   "https://www.chegg.com/homework-help/questions-and-answers/column-built-gluing-two-boards-together-determine-maximum-normal-stress-cross-section-ecce-q14122569?msockid=2bfab420cbed6ca93495ac05ca466d97",
+   "https://www.chegg.com/homework-help/questions-and-answers/steam-enters-first-stage-turbine-shown-fig-p450-40-bar-5008c-volumetric-flow-rate-90-m3-mi-q1619075?msockid=2bfab420cbed6ca93495ac05ca466d97",
+   "https://www.chegg.com/homework-help/questions-and-answers/economics-archive?msockid=2bfab420cbed6ca93495ac05ca466d97"
+  ],
+  "status": 403,
+  "final": "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
+  "pages": [
+   "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 1,
+  "name": "Apotheke im Gesundheitszentrum",
+  "street": "Brückenstraße 13a",
+  "city": "85107 Baar-Ebenhausen",
+  "lat": 48.6809981,
+  "lon": 11.4688854,
+  "site": "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
+  "src": "search",
+  "osm_name": "Apotheke im Gesundheitszentrum",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 2,
+  "name": "Margarethen-Apotheke",
+  "street": "Marktstraße 4",
+  "city": "85084 Reichertshofen",
+  "lat": 48.6575292,
+  "lon": 11.4676133,
+  "site": "https://www.margarethen-apotheke.com/",
+  "src": "osm",
+  "osm_name": "Margarethen Apotheke",
+  "status": 200,
+  "final": "https://www.margarethen-apotheke.com/",
+  "pages": [
+   "https://www.margarethen-apotheke.com/",
+   "https://www.margarethen-apotheke.com/schnell-und-einfach-vorbestellen/",
+   "https://www.margarethen-apotheke.com/stellenangebote/",
+   "https://www.margarethen-apotheke.com/aktuelles/",
+   "https://www.margarethen-apotheke.com/aktuelles/feistner-apotheken/aktuelles-aus-der-margarethen-apotheke-reichertshofen/inkontinenzversorgung/?teaser_bild",
+   "https://www.margarethen-apotheke.com/aktuelles/feistner-apotheken/aktuelles-aus-der-margarethen-apotheke-reichertshofen/",
+   "https://www.margarethen-apotheke.com/aktuelles/feistner-apotheken/aktuelles-aus-der-margarethen-apotheke-reichertshofen/inkontinenzversorgung/",
+   "https://www.margarethen-apotheke.com/aktuelles/medizinisches-cannabis/?teaser_bild",
+   "https://www.margarethen-apotheke.com/aktuelles/medizinisches-cannabis/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.margarethen-apotheke.com/",
+    "t": ", bitte rufen Sie uns unter 08453 1484 an, wir helfen Ihnen gerne. Doch nicht ######### PRODUKTINFOS######## Stellenangebote Impressum Datenschutz Barrierefreiheit AGB Kontakt Bildnachweis Abgabe in haushaltsüblichen Mengen, solange der Vorrat"
+   },
+   {
+    "u": "https://www.margarethen-apotheke.com/schnell-und-einfach-vorbestellen/",
+    "t": "aße 4 85084 Reichertshofen Öffnungszeiten Montag bis Freitag 08:00 bis 19:00 Uhr Samstag 08:00 bis 13:00 Uhr Stellenangebote Impressum Datenschutz Barrierefreiheit AGB Kontakt Bildnachweis Abgabe in haushaltsüblichen Mengen, solange der Vorrat"
+   }
+  ]
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 3,
+  "name": "Nibelungen Apotheke",
+  "street": "Hopfenstraße 10",
+  "city": "85098 Großmehring",
+  "lat": 48.7670346,
+  "lon": 11.5335625,
+  "site": "https://www.yahoo.com/",
+  "src": "search",
+  "osm_name": "Nibelungen Apotheke",
+  "cands": [
+   "https://www.yahoo.com/",
+   "https://www.zhihu.com/topic/19567952/intro",
+   "https://www.zhihu.com/question/267846388",
+   "https://www.zhihu.com/question/19860864",
+   "https://www.zhihu.com/question/21584430",
+   "https://www.zhihu.com/question/20963278"
+  ],
+  "status": 200,
+  "final": "https://www.yahoo.com/",
+  "pages": [
+   "https://www.yahoo.com/",
+   "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+   "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+   "https://www.yahoo.com/news/",
+   "https://www.yahoo.com/news/politics/article/jensen-huang-says-he-should-have-been-more-careful-key-takeaways-from-nvidia-ceos-bipartisan-grilling-over-affair-national-security-concerns-182938735.html",
+   "https://www.yahoo.com/news/politics/articles/democrat-jake-johnson-wins-minnesota-005605240.html",
+   "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
+   "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
+   "https://www.yahoo.com/newsletters/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 4,
+  "name": "Rosen-Apotheke",
+  "street": "Ingolstädter Straße 114",
+  "city": "85092 Kösching",
+  "lat": 48.8096787,
+  "lon": 11.4818183,
+  "site": "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
+  "src": "search",
+  "osm_name": "Rosen-Apotheke",
+  "cands": [
+   "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
+   "https://de.hotels.com/ho352171/seminaris-hotel-bad-honnef-bad-honnef-deutschland/",
+   "https://de.hotels.com/de402069/hotels-schmalkalden-deutschland/",
+   "https://de.hotels.com/de1637017/hotels-eltville-am-rhein-deutschland/",
+   "https://de.hotels.com/de1677544/hotels-umgebung-movie-park-germany-feldhausen-deutschland/",
+   "https://de.hotels.com/de1634510/hotels-bindlach-deutschland/"
+  ],
+  "status": 429,
+  "final": "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
+  "pages": [
+   "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 5,
+  "name": "St. Johannis-Apotheke",
+  "street": "Obere Marktstraße 6",
+  "city": "85092 Kösching",
+  "lat": 48.8110817,
+  "lon": 11.5000618,
+  "site": "http://www.stjohannisapo-koesching.de/",
+  "src": "osm",
+  "osm_name": "St. Johannis-Apotheke",
+  "status": 403,
+  "final": "http://www.stjohannisapo-koesching.de/",
+  "pages": [
+   "http://www.stjohannisapo-koesching.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 6,
+  "name": "Jura-Apotheke",
+  "street": "Kapellenweg 3",
+  "city": "85101 Lenting",
+  "lat": 48.8090986,
+  "lon": 11.4577524,
+  "site": "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
+  "src": "search",
+  "osm_name": "Jura-Apotheke",
+  "cands": [
+   "https://www.facebook.com",
+   "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
+   "https://forums.commentcamarche.net/forum/affich-35780946-prelevement-frauduleux-facebk",
+   "https://es.ccm.net/aplicaciones-e-internet/redes-sociales-y-mensajeria/915-que-hacer-si-olvidaste-tu-contrasena-de-facebook/",
+   "https://es.ccm.net/aplicaciones-e-internet/redes-sociales-y-mensajeria/2588-como-ver-quien-visita-tu-perfil-de-facebook/",
+   "https://www.zdnet.fr/actualites/compte-facebook-desactive-la-collecte-de-donnees-personnelles-continue-39883369.htm"
+  ],
+  "status": 200,
+  "final": "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
+  "pages": [
+   "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
+   "https://carrieres.ccmbenchmark.com/jobs",
+   "https://carrieres.ccmbenchmark.com"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 7,
+  "name": "Rathaus-Apotheke",
+  "street": "Untere Marktstraße 5",
+  "city": "85080 Gaimersheim",
+  "lat": 48.8078239,
+  "lon": 11.369718,
+  "site": "https://www.rathaus-apotheke-gaimersheim.de/",
+  "src": "osm",
+  "osm_name": "Rathaus Apotheke",
+  "status": 200,
+  "final": "https://rathaus-apotheke-gaimersheim.de/",
+  "pages": [
+   "https://rathaus-apotheke-gaimersheim.de/",
+   "https://ihreapotheken.de/apofinder?notdienst=true&onlineBestellen=false&query=Gaimersheim%2B85080",
+   "https://rathaus-apotheke-gaimersheim.de/shop/",
+   "https://rathaus-apotheke-gaimersheim.de/neuigkeiten/aktuelles/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 8,
+  "name": "Marien-Apotheke",
+  "street": "Wintergasse 3",
+  "city": "85080 Gaimersheim",
+  "lat": 48.8085876,
+  "lon": 11.3692677,
+  "site": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
+  "src": "search",
+  "osm_name": "Marienapotheke",
+  "cands": [
+   "https://de.wikipedia.org/wiki/Antarktis",
+   "https://de.wikipedia.org/wiki/Antarktika",
+   "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
+   "https://antarktis.info/antarktis/",
+   "https://en.wikipedia.org/wiki/Antarctica",
+   "https://antarktis.ch/"
+  ],
+  "status": 200,
+  "final": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
+  "pages": [
+   "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
+   "https://www.umweltbundesamt.de/service/newsletter",
+   "https://www.umweltbundesamt.de/themen/gesundheit/newsletter-schriftenreihen-zu-umwelt-gesundheit"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 9,
+  "name": "Apotheke am Adlmannsberg",
+  "street": "Ziegelberg 2",
+  "city": "85139 Wettstetten",
+  "lat": 48.816062,
+  "lon": 11.414678,
+  "site": "https://www.apotheke-am-adlmannsberg-app.de/",
+  "src": "osm",
+  "osm_name": "Apotheke am Adlmannsberg",
+  "status": 200,
+  "final": "https://www.apotheke-am-adlmannsberg-app.de/",
+  "pages": [
+   "https://www.apotheke-am-adlmannsberg-app.de/",
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 10,
+  "name": "Rathaus-Apotheke",
+  "street": "Rathausstraße 4",
+  "city": "85126 Münchsmünster",
+  "lat": 48.7642005,
+  "lon": 11.6889183,
+  "site": "https://www.zhihu.com/question/1903231775980913051",
+  "src": "search",
+  "osm_name": "Rathaus-Apotheke",
+  "cands": [
+   "https://www.youtube.com/",
+   "https://support.google.com/youtube/answer/1646861?hl=bg",
+   "https://support.google.com/youtube/answer/161805?hl=pt-BR&co=GENIE.Platform%3DAndroid",
+   "https://www.zhihu.com/question/1903231775980913051",
+   "https://www.zhihu.com/topic/19550532/hot",
+   "https://support.google.com/youtube/answer/161805?hl=zh-Hant&co=GENIE.Platform%3DDesktop"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/1903231775980913051",
+  "pages": [
+   "https://www.zhihu.com/question/1903231775980913051"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 11,
+  "name": "Schloss Apotheke OHG",
+  "street": "Schloßstraße 5",
+  "city": "85283 Wolnzach",
+  "lat": 48.6026408,
+  "lon": 11.6260307,
+  "site": null,
+  "src": null,
+  "osm_name": "Schloß-Apotheke",
+  "cands": [
+   "https://www.wikipedia.org/",
+   "https://www.wikipedia.de/",
+   "https://bbb.wikipedia.de/rooms/uk8-3ex-nad-tua/join",
+   "https://bbb.wikipedia.de/rooms/dmd-dus-t0d-fgv/join",
+   "https://ticker.wikipedia.de/",
+   "https://www.festivalsommer.wikipedia.de/prejury/"
+  ]
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 12,
+  "name": "Marien Apotheke",
+  "street": "Bäckernandlgasse 2",
+  "city": "85283 Wolnzach",
+  "lat": 48.6024914,
+  "lon": 11.6272421,
+  "site": "https://reichstagbuilding.com/",
+  "src": "search",
+  "osm_name": "Marien Apotheke",
+  "cands": [
+   "https://en.wikipedia.org/wiki/Reichstag_building",
+   "https://reichstagbuilding.com/",
+   "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686",
+   "https://de.wikipedia.org/wiki/Reichstagsgeb%C3%A4ude",
+   "https://www.bundestag.de/besuche/architektur/reichstag",
+   "https://reichstagbuilding.com/de/"
+  ],
+  "status": 200,
+  "final": "https://reichstagbuilding.com/",
+  "pages": [
+   "https://reichstagbuilding.com/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 13,
+  "name": "Kapuziner Apotheke",
+  "street": "Kapuzinerstraße 4",
+  "city": "85283 Wolnzach",
+  "lat": 48.6031464,
+  "lon": 11.6298186,
+  "site": "https://ge.xhamster.desi/videos/sexy-asian-blowbang-cim-swallow-uncensored-3150823",
+  "src": "search",
+  "osm_name": "Kapuziner Apotheke",
+  "cands": [
+   "https://ge.xhamster.desi/videos/sexy-asian-blowbang-cim-swallow-uncensored-3150823",
+   "https://www.xnxx.com/search/asian+cum+swallow",
+   "https://cumguru.com/videos/asian-swallowing-uncensored",
+   "https://www.porzo.com/de-at/search/a/asian%20cum%20swallow",
+   "https://ge.xhamster.desi/videos/ppp-069-japanese-cum-in-mouth-swallow-uncensored-6710505",
+   "https://www.porzo.com/de-at/search/a/japanese%20uncensored%20swallow"
+  ],
+  "status": 200,
+  "final": "https://ge.xhamster.desi/videos/3150823",
+  "pages": [
+   "https://ge.xhamster.desi/videos/3150823",
+   "https://ge.xhamster.desi/categories/blowjob",
+   "https://ge.xhamster.desi/tags/blowjobs",
+   "https://ge.xhamster.desi/creators/contest/naoc",
+   "https://ge.xhamster.desi/videos/xhmfV4K",
+   "https://ge.xhamster.desi/videos/xhOuBZc",
+   "https://ge.xhamster.desi/creators/contest/eu"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 14,
+  "name": "Antonius-Apotheke",
+  "street": "Kelsstraße 8",
+  "city": "85104 Pförring",
+  "lat": 48.809665,
+  "lon": 11.6894786,
+  "site": "https://www.aol.com/",
+  "src": "search",
+  "osm_name": "Antonius Apotheke",
+  "cands": [
+   "https://www.aol.com/",
+   "https://www.aol.de/articles/unh%C3%B6fliche-jugend-gen-z-seltener-070052000.html",
+   "https://www.aol.de/",
+   "https://www.aol.de/weather/",
+   "https://www.aol.de/articles/kollision-sturm-schiff-3-rammt-184718000.html",
+   "https://www.aol.de/articles/japanisches-h%C3%B6llenschiff-tausenden-toten-kriegsgefangenen-091831000.html"
+  ],
+  "status": 200,
+  "final": "https://www.aol.com/",
+  "pages": [
+   "https://www.aol.com/",
+   "https://www.aol.com/articles/trump-heads-arizona-highlight-jobs-050151000.html",
+   "https://www.aol.com/local/",
+   "https://www.aol.com/news/business/",
+   "https://www.aol.com/news/",
+   "https://www.aol.com/news/lighter/",
+   "https://www.aol.com/news/politics/",
+   "https://www.aol.com/news/science-tech/",
+   "https://www.aol.com/news/sports/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 15,
+  "name": "Richildis Apotheke",
+  "street": "Marktplatz 4",
+  "city": "86558 Hohenwart",
+  "lat": 48.5932719,
+  "lon": 11.3816833,
+  "site": "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
+  "src": "search",
+  "osm_name": "Richildis",
+  "cands": [
+   "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
+   "https://www.kicker.de/vertragsverlaengerung-vor-dem-derby-thioune-bleibt-in-bremen-1273445/artikel",
+   "https://www.kicker.de/womens-super-league/tabelle",
+   "https://www.kicker.de/championship/tabelle",
+   "https://www.kicker.de/premier-league-2-division-1/spieltag",
+   "https://www.kicker.de/premier-league-2-division-1/tabelle"
+  ],
+  "status": 202,
+  "final": "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
+  "pages": [],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 16,
+  "name": "Donaumoos-Apotheke",
+  "street": "Ingolstädter Straße 12",
+  "city": "86668 Karlshuld",
+  "lat": 48.683784,
+  "lon": 11.2896057,
+  "site": "https://www.donaumoos-apotheke.de/",
+  "src": "osm",
+  "osm_name": "Donaumoos-Apotheke",
+  "status": 200,
+  "final": "https://www.donaumoos-apotheke.de/",
+  "pages": [
+   "https://www.donaumoos-apotheke.de/",
+   "https://www.donaumoos-apotheke.de/kundenkarte-bestellen",
+   "https://www.donaumoos-apotheke.de/rezept",
+   "https://www.donaumoos-apotheke.de/news",
+   "https://www.donaumoos-apotheke.de/unser-team"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Manching çevresi",
+  "no": 17,
+  "name": "Birken-Apotheke",
+  "street": "Augsburger Straße 5",
+  "city": "86668 Karlshuld",
+  "lat": 48.6815063,
+  "lon": 11.2859572,
+  "site": "https://www.finanzen.net/index/dax",
+  "src": "search",
+  "osm_name": "Birken Apotheke",
+  "cands": [
+   "https://www.finanzen.net/index/dax",
+   "https://www.tagesschau.de/wirtschaft/boersenkurse/dax-index-846900/",
+   "https://www.boerse.de/indizes/Dax/DE0008469008",
+   "https://www.onvista.de/index/DAX-Index-20735",
+   "https://www.finanzen.net/index/dax/40-werte",
+   "https://www.onvista.de/index/einzelwerte/DAX-Index-20735"
+  ],
+  "status": 403,
+  "final": "https://www.finanzen.net/index/dax",
+  "pages": [
+   "https://www.finanzen.net/index/dax"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Vohburg",
+  "no": 1,
+  "name": "Agnes Bernauer Apotheke",
+  "street": "Griesstraße 1",
+  "city": "85088 Vohburg a.d. Donau",
+  "lat": 48.769524,
+  "lon": 11.618864,
+  "site": "https://www.agnes-bernauer-apotheke-vohburg.de/",
+  "src": "osm",
+  "osm_name": "Agnes Bernauer Apotheke",
+  "status": 200,
+  "final": "https://www.agnes-bernauer-apotheke-vohburg.de/",
+  "pages": [
+   "https://www.agnes-bernauer-apotheke-vohburg.de/",
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Vohburg",
+  "no": 2,
+  "name": "Marien Apotheke",
+  "street": "Donaustraße 27",
+  "city": "85088 Vohburg a.d. Donau",
+  "lat": 48.7716013,
+  "lon": 11.6178672,
+  "site": "https://www.wish.com/",
+  "src": "search",
+  "osm_name": "Marien Apotheke",
+  "cands": [
+   "https://www.wish.com/",
+   "https://www.wish.com/fr/~/mode/fashion",
+   "https://merchant.wish.com/login",
+   "https://merchant.wish.com/welcome-cn-platforms",
+   "https://home.wish.com/faq/managing-account",
+   "https://www.wish.com/ja/~/%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%95%86%E5%93%81/trending"
+  ],
+  "status": 200,
+  "final": "https://www.wish.com/",
+  "pages": [
+   "https://www.wish.com/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Geisenfeld",
+  "no": 1,
+  "name": "Hopfen-Apotheke",
+  "street": "Marienplatz 13",
+  "city": "85290 Geisenfeld",
+  "lat": 48.6844924,
+  "lon": 11.613249,
+  "site": "https://www.hopfen-apotheke.de",
+  "src": "osm",
+  "osm_name": "Hopfen-Apotheke",
+  "status": 200,
+  "final": "https://hopfen-apotheke.de/",
+  "pages": [
+   "https://hopfen-apotheke.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Rohrbach",
+  "no": 1,
+  "name": "Hofmark Apotheke",
+  "street": "Bahnhofstraße 8",
+  "city": "85296 Rohrbach",
+  "lat": 48.6068411,
+  "lon": 11.5671132,
+  "site": "https://www.zhihu.com/question/27157954",
+  "src": "search",
+  "osm_name": "Hofmarkapotheke",
+  "cands": [
+   "https://www.zhihu.com/question/27157954",
+   "https://www.zhihu.com/question/31404620",
+   "https://www.zhihu.com/question/20695244",
+   "https://www.zhihu.com/question/37963341",
+   "https://www.zhihu.com/question/26542639",
+   "https://www.zhihu.com/question/327455580"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/27157954",
+  "pages": [
+   "https://www.zhihu.com/question/27157954"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Pfaffenhofen",
+  "no": 1,
+  "name": "Markt-Apotheke",
+  "street": "Hauptplatz 10",
+  "city": "85276 Pfaffenhofen a.d. Ilm",
+  "lat": 48.5299703,
+  "lon": 11.5080054,
+  "site": "http://www.markt-apotheke-pfaffenhofen.de/",
+  "src": "nominatim",
+  "osm_name": "Markt Apotheke",
+  "status": 200,
+  "final": "https://www.marktapotheke.eu/",
+  "pages": [
+   "https://www.marktapotheke.eu/",
+   "https://www.marktapotheke.eu/bewerbung.php",
+   "https://www.marktapotheke.eu/aktuelles.php"
+  ],
+  "apo": [
+   {
+    "u": "https://www.marktapotheke.eu/bewerbung.php",
+    "t": "nier-Automat, flexible Arbeitszeiten und ein weit übertarifliches Gehalt. Bewerben Sie sich! Schicken Sie Ihre Bewerbung gerne per E-Mail oder Post an uns! Bewerbung als Apotheker/-in Bewerbung als PTA Bewerbung als Botendienstfahrer/-in Öffnungszeiten: Mo, Die, Do: 08:00h - 18:30h Mi, Fr: 08:00h - 18:00h Sa: 08:30h - 13:00h Das QMS der Marktapotheke"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.marktapotheke.eu/",
+    "t": "itten wir Sie um Verständnis! Ihre Bestellmöglichkeiten: Weitere Infos Wir verstärken unser Team! Wir suchen eine/einen PTA in Voll- oder gerne auch in Teilzeit! Es erwarten Sie eine angenehme Arbeitsatmosphäre mit sympathischem Mitarbeiter-Te"
+   },
+   {
+    "u": "https://www.marktapotheke.eu/bewerbung.php",
+    "t": "tapotheke Pfaffenhofen | Bewerbung Marktapotheke Shop Shop Shop Service Service Auf einen Blick Aktuelles Vorbestellung Botendienst Kundenkarte Pharmazeutische Dienstleistungen Messungen Rezepturen Kompressions- strümpfe Ehrenamtskarte Sterilla"
+   }
+  ]
+ },
+ {
+  "sec": "Pfaffenhofen",
+  "no": 2,
+  "name": "St. Johannes-Apotheke",
+  "street": "Hauptplatz 25",
+  "city": "85276 Pfaffenhofen a.d. Ilm",
+  "lat": 48.5295687,
+  "lon": 11.5072109,
+  "site": "https://schultes-apotheke.de",
+  "src": "nominatim",
+  "osm_name": "St. Johannis Apotheke",
+  "status": 200,
+  "final": "https://www.schultes-apotheke.de/",
+  "pages": [
+   "https://www.schultes-apotheke.de/",
+   "https://www.schultes-apotheke.de/newsletter"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Pfaffenhofen",
+  "no": 3,
+  "name": "Stadt Apotheke",
+  "street": "Hauptplatz 30",
+  "city": "85276 Pfaffenhofen a.d. Ilm",
+  "lat": 48.53019,
+  "lon": 11.50552,
+  "site": "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
+  "src": "search",
+  "osm_name": "Stadtapotheke",
+  "cands": [
+   "https://de.wikipedia.org/wiki/Brandenburger_Tor",
+   "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
+   "https://www.bz-berlin.de/archiv-artikel/quadriga-schaut-in-die-richtige-richtung",
+   "https://www.faq.de/frage/In-welche-Richtung-laufen-die-Pferde-auf-dem-Brandenburger-Tor",
+   "https://www.planet-wissen.de/geschichte/deutsche_geschichte/geteilte_stadt_berlin/das-brandenburger-tor-100.html",
+   "https://www.visitberlin.de/de/brandenburger-tor"
+  ],
+  "status": 200,
+  "final": "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
+  "pages": [
+   "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Pfaffenhofen",
+  "no": 4,
+  "name": "Kreisapotheke am Volksfestplatz",
+  "street": "Ingolstädter Straße 57",
+  "city": "85276 Pfaffenhofen a.d. Ilm",
+  "lat": 48.5345097,
+  "lon": 11.5082313,
+  "site": "http://www.kreisapotheke.de/",
+  "src": "nominatim",
+  "osm_name": "Kreis-Apotheke",
+  "status": 202,
+  "final": "https://www.meineapotheke.de/shop/kreis-apoavolksfestplatz-ohg-pfaffenhofen-adilm-85276/",
+  "pages": [],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Pfaffenhofen",
+  "no": 5,
+  "name": "Schyren Apotheke",
+  "street": "Adolf-Rebl-Straße 40",
+  "city": "85276 Pfaffenhofen a.d. Ilm",
+  "lat": 48.5221782,
+  "lon": 11.4957675,
+  "site": null,
+  "src": null,
+  "osm_name": "Schyren Apotheke",
+  "cands": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 1,
+  "name": "Apotheke am Schrannenplatz",
+  "street": "Schrannenplatz 208",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7368033,
+  "lon": 11.1838132,
+  "site": "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
+  "src": "search",
+  "osm_name": "Apotheke am Schrannenplatz",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=3c31458625396d9e19115da324606ce0",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 2,
+  "name": "Marien Apotheke",
+  "street": "Schmidstraße 132",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.736029,
+  "lon": 11.183,
+  "site": "https://www.zhihu.com/question/1903231775980913051",
+  "src": "search",
+  "osm_name": "Marien-Apotheke",
+  "cands": [
+   "https://www.youtube.com/",
+   "https://support.google.com/youtube/answer/1646861?hl=bg",
+   "https://support.google.com/youtube/answer/161805?hl=pt-BR&co=GENIE.Platform%3DAndroid",
+   "https://www.zhihu.com/question/1903231775980913051",
+   "https://www.zhihu.com/topic/19550532/hot",
+   "https://support.google.com/youtube/answer/161805?hl=zh-Hant&co=GENIE.Platform%3DDesktop"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/1903231775980913051",
+  "pages": [
+   "https://www.zhihu.com/question/1903231775980913051"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 3,
+  "name": "Donau Apotheke",
+  "street": "Neuhofstraße 243",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7330875,
+  "lon": 11.1847499,
+  "site": "https://www.toyota.de/",
+  "src": "search",
+  "osm_name": "Donau Apotheke",
+  "cands": [
+   "https://www.toyota.de/",
+   "https://www.toyota.com/?msockid=3efa2ef5324463fe3ccd36d033f562a5",
+   "https://www.toyota.com/cars/?msockid=3efa2ef5324463fe3ccd36d033f562a5",
+   "https://www.toyota.de/neuwagen",
+   "https://en.m.wikipedia.org/wiki/List_of_Toyota_vehicles",
+   "https://en.m.wikipedia.org/wiki/Toyota"
+  ],
+  "status": 200,
+  "final": "https://www.toyota.de/",
+  "pages": [
+   "https://www.toyota.de/",
+   "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
+   "https://jobs.toyota-bank-portal.de/tkg?locale=de_DE",
+   "https://jobs.toyota-bank-portal.de/kde?locale=de_DE",
+   "https://www.toyota.de/karriere/karriere-toyota-partner",
+   "https://www.toyota.de/karriere",
+   "https://www.toyota.de/kontakt/newsletter",
+   "https://www.toyota.de/geschaeftskunden/toyota-professional",
+   "https://www.toyota.de/entdecke-toyota/news"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
+    "t": "chland Zum Hauptinhalt springen FAQ Frauen bei Toyota Alle Jobs entdecken Karriere bei Toyota Deutschland Zu den Jobangeboten Das sind wir Nachhaltigkeit, soziale Verantwortung und wirtschaftlicher Erfolg gehen bei Toyota Hand in Hand, und das"
+   },
+   {
+    "u": "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
+    "t": "uns bei dir. Jobs entdecken Was wir dir bieten Work-Life-Balance Restaurant am Standort mit vegetarischen/ veganen Angeboten Diversität Attraktives Arbeitsumfeld Betriebliche Altersvorsorge Vergütung – mehr als nur Gehalt Health & Wellbeing Mo"
+   }
+  ]
+ },
+ {
+  "sec": "Neuburg",
+  "no": 4,
+  "name": "Apotheke der Barmherzigen Brüder e.K.",
+  "street": "Bahnhofstraße 107",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.730967,
+  "lon": 11.176912,
+  "site": "http://www.bruederapotheke-app.de/",
+  "src": "osm",
+  "osm_name": "Apotheke der Barmherzigen Brüder",
+  "status": "HTTPConnectionPool(host='www.bruederapotheke-app.de', port=8",
+  "final": "http://www.bruederapotheke-app.de/",
+  "pages": [],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 5,
+  "name": "Schwalbanger Apotheke",
+  "street": "Am Schwalbanger 1",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7275039,
+  "lon": 11.1829418,
+  "site": "http://www.schwalbangerapotheke.de/",
+  "src": "osm",
+  "osm_name": "Schwalbanger Apotheke",
+  "status": 200,
+  "final": "https://schwalbangerapotheke.de/",
+  "pages": [
+   "https://schwalbangerapotheke.de/",
+   "https://schwalbangerapotheke.de/ueber-uns",
+   "https://schwalbangerapotheke.de/ueber-uns/historie",
+   "https://schwalbangerapotheke.de/ueber-uns/team",
+   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung",
+   "https://schwalbangerapotheke.de/ostend-apotheke/ueber-uns/team",
+   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/rezept-bestellung",
+   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/arzneimittel-bestellung",
+   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/erezept"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 6,
+  "name": "Elisen-Apotheke",
+  "street": "Ingolstädter Straße 16",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7416382,
+  "lon": 11.1825272,
+  "site": "https://www.elisen-apotheke.de/",
+  "src": "osm",
+  "osm_name": "Elisen Apotheke",
+  "status": 200,
+  "final": "https://elisen-apotheke.de/de",
+  "pages": [
+   "https://elisen-apotheke.de/de",
+   "https://elisen-apotheke.de/de/aktuelles",
+   "https://elisen-apotheke.de/de/ueber-uns",
+   "https://elisen-apotheke.de/de/aktuelles/gerade-bei-hitze-genug-trinken_id2537"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neuburg",
+  "no": 7,
+  "name": "Ostend-Apotheke",
+  "street": "Sudetenlandstraße 47",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7325064,
+  "lon": 11.1995731,
+  "site": "http://www.ostendapotheke.de/",
+  "src": "osm",
+  "osm_name": "Ostend-Apotheke",
+  "status": 200,
+  "final": "https://ostendapotheke.de/",
+  "pages": [
+   "https://ostendapotheke.de/",
+   "https://ostendapotheke.de/ueber-uns/karriere",
+   "https://ostendapotheke.de/ueber-uns/karriere/pta-pharmazeutisch-technische-angestellte-m-w-d_id1107",
+   "https://ostendapotheke.de/ueber-uns",
+   "https://ostendapotheke.de/ueber-uns/historie",
+   "https://ostendapotheke.de/ueber-uns/team",
+   "https://ostendapotheke.de/wir-bieten/online-bestellung",
+   "https://ostendapotheke.de/wir-bieten/online-bestellung/rezept-bestellung?recipe_type=GKV%20Rezept"
+  ],
+  "apo": [
+   {
+    "u": "https://ostendapotheke.de/",
+    "t": "84 31 / 6 77 90 Fax: 0 84 31 / 6 77 96 7 E-Mail: info@ostendapotheke.de Notdienstapotheke finden Ein Service von aponet.de . Offizielles Gesundheitsportal der deutschen ApothekerInnen Folgen Sie uns auf Kontakt Datenschutz Impressum Über Uns Historie Team Karriere Wir bieten Kundenkarte Lieferservice Leihgeräte Fachgebiete Apotheken-Taler SeniorenMitt"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://ostendapotheke.de/",
+    "t": "schmerztabletten Homöopathie Mittel gegen Sodbrennen Vitamine Verdauung Lieferservice Online bestellen Ostend Taler Angebote Zu unseren Stellenanzeigen Sie möchten in einer modernen Apotheke mit vielseitigen Aufgaben und Herausforderungen arbei"
+   },
+   {
+    "u": "https://ostendapotheke.de/",
+    "t": "e an! PTA - Pharmazeutisch-technische Angestellte (m/w/d) Neuburg Ostend-Apotheke Voll- oder Teilzeit Wir suchen eine/n PTA - Pharmazeutisch-technische Angestellte (m/w/d) zur Verstärkung unseres Teams der Ostend-Apotheke. Unsere Marken in der"
+   }
+  ]
+ },
+ {
+  "sec": "Neuburg",
+  "no": 8,
+  "name": "easy Apotheke",
+  "street": "Am Südpark 7",
+  "city": "86633 Neuburg a.d. Donau",
+  "lat": 48.7208534,
+  "lon": 11.169657,
+  "site": "https://www.suedpark-neuburg.de/easy-apotheke",
+  "src": "osm",
+  "osm_name": "easyApotheke",
+  "status": 404,
+  "final": "https://www.suedpark-neuburg.de/easy-apotheke",
+  "pages": [
+   "https://www.suedpark-neuburg.de/easy-apotheke",
+   "https://www.suedpark-neuburg.de/aktuelles",
+   "https://www.suedpark-neuburg.de/veranstaltungen/aktuell",
+   "https://www.suedpark-neuburg.de/aktuelle-presse-mitteilungen"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neustadt a.d. Donau",
+  "no": 1,
+  "name": "Stadt Apotheke",
+  "street": "Donaustraße 13a",
+  "city": "93333 Neustadt a.d. Donau",
+  "lat": 48.8117692,
+  "lon": 11.7598893,
+  "site": "https://www.zhihu.com/question/279538812",
+  "src": "search",
+  "osm_name": "Stadt-Apotheke",
+  "cands": [
+   "https://www.zhihu.com/question/279538812",
+   "https://www.zhihu.com/question/309301000",
+   "https://www.zhihu.com/question/20258283",
+   "https://www.zhihu.com/question/492405607",
+   "https://www.zhihu.com/question/282075685",
+   "https://www.zhihu.com/question/33435950"
+  ],
+  "status": 403,
+  "final": "https://www.zhihu.com/question/279538812",
+  "pages": [
+   "https://www.zhihu.com/question/279538812"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neustadt a.d. Donau",
+  "no": 2,
+  "name": "Sofien Apotheke",
+  "street": "Krankenhausstraße 1a",
+  "city": "93333 Neustadt a.d. Donau",
+  "lat": 48.807077,
+  "lon": 11.7632845,
+  "site": "https://sofien-apotheke.de",
+  "src": "osm",
+  "osm_name": "Sofien Apotheke",
+  "status": 200,
+  "final": "https://www.sofien-apotheke.de/",
+  "pages": [
+   "https://www.sofien-apotheke.de/",
+   "https://www.sofien-apotheke.de/kundenkarte-bestellen",
+   "https://www.sofien-apotheke.de/unser-team",
+   "https://www.sofien-apotheke.de/rezept",
+   "https://www.sofien-apotheke.de/news"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Neustadt a.d. Donau",
+  "no": 3,
+  "name": "Damian-Apotheke",
+  "street": "Heiligenstädter Straße 8",
+  "city": "93333 Neustadt a.d. Donau",
+  "lat": 48.82032,
+  "lon": 11.78357,
+  "site": "https://www.aol.com/",
+  "src": "search",
+  "osm_name": "Damian Apotheke",
+  "cands": [
+   "https://www.aol.com/",
+   "https://www.aol.de/articles/unh%C3%B6fliche-jugend-gen-z-seltener-070052000.html",
+   "https://www.aol.de/",
+   "https://www.aol.de/weather/",
+   "https://www.aol.de/articles/kollision-sturm-schiff-3-rammt-184718000.html",
+   "https://www.aol.de/articles/japanisches-h%C3%B6llenschiff-tausenden-toten-kriegsgefangenen-091831000.html"
+  ],
+  "status": 200,
+  "final": "https://www.aol.com/",
+  "pages": [
+   "https://www.aol.com/",
+   "https://www.aol.com/articles/trump-heads-arizona-highlight-jobs-050151000.html",
+   "https://www.aol.com/local/",
+   "https://www.aol.com/news/business/",
+   "https://www.aol.com/news/",
+   "https://www.aol.com/news/lighter/",
+   "https://www.aol.com/news/politics/",
+   "https://www.aol.com/news/science-tech/",
+   "https://www.aol.com/news/sports/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 1,
+  "name": "Obere Apotheke",
+  "street": "Konrad-Adenauer-Straße 18",
+  "city": "85221 Dachau",
+  "lat": 48.2605194,
+  "lon": 11.4362411,
+  "site": "https://www.roblox.com/",
+  "src": "search",
+  "osm_name": "Obere Apotheke",
+  "cands": [
+   "https://www.roblox.com/",
+   "https://devforum.roblox.com/t/all-about-object-oriented-programming/8585",
+   "https://devforum.roblox.com/t/pixelfix-remove-the-black-edges-on-scaled-images/201802",
+   "https://devforum.roblox.com/t/ban-api-new-device-blocking-capability/4668265",
+   "https://devforum.roblox.com/t/how-to-use-the-roblox-app-beta-mac-windows/1145255",
+   "https://devforum.roblox.com/t/how-to-use-loadstrings/605158"
+  ],
+  "status": 200,
+  "final": "https://www.roblox.com/de",
+  "pages": [
+   "https://www.roblox.com/de"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 2,
+  "name": "Flora Apotheke",
+  "street": "Münchner Straße 18",
+  "city": "85221 Dachau",
+  "lat": 48.2556178,
+  "lon": 11.4383949,
+  "site": "https://www.dominos.de/",
+  "src": "search",
+  "osm_name": "Flora Apotheke",
+  "cands": [
+   "https://www.tripadvisor.de/Restaurants-g187323-c31-Berlin.html",
+   "https://www.dominos.de/",
+   "https://de.m.wikipedia.org/wiki/Pizza",
+   "https://www.call-a-pizza.de/",
+   "https://www.world-of-pizza.de/",
+   "https://www.top10berlin.de/de/cat/essen-267/pizza-1400"
+  ],
+  "status": 200,
+  "final": "https://www.dominos.de/",
+  "pages": [
+   "https://www.dominos.de/",
+   "https://bestellen.dominos.de/login",
+   "https://bestellen.dominos.de/delivery",
+   "https://bestellen.dominos.de/pickup",
+   "https://bestellen.dominos.de/?vc=348541",
+   "https://bestellen.dominos.de/",
+   "https://www.dominos.de/jobs/",
+   "https://www.dominos.de/detroitstylepizza",
+   "https://www.dominos.de/almwochen"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.dominos.de/jobs/",
+    "t": "ß bei der Arbeit! Zu den Jobs in der Zentrale ERFOLGSGESCHICHTEN Viele der Führungskräfte in unserem Business haben als Fahrer:in begonnen. Wir möchten diese Tradition fortsetzen sowie unsere Mitarbeiter:innen darin unterstützen und bestärken, er"
+   }
+  ]
+ },
+ {
+  "sec": "Dachau",
+  "no": 3,
+  "name": "Brunnen-Apotheke",
+  "street": "Münchner Straße 30",
+  "city": "85221 Dachau",
+  "lat": 48.2549945,
+  "lon": 11.4389889,
+  "site": "https://www.brunnen-apotheke-dah.de",
+  "src": "osm",
+  "osm_name": "Brunnenapotheke",
+  "status": 200,
+  "final": "https://www.brunnen-apotheke-dachau.de/",
+  "pages": [
+   "https://www.brunnen-apotheke-dachau.de/",
+   "https://www.brunnen-apotheke-dachau.de/apotheke/team/",
+   "https://www.brunnen-apotheke-dachau.de/service/gesundheitsmagazine/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 4,
+  "name": "Stern-Apotheke",
+  "street": "Münchner Straße 44",
+  "city": "85221 Dachau",
+  "lat": 48.2534742,
+  "lon": 11.4403129,
+  "site": "https://www.stern-apotheke-dachau.de/",
+  "src": "osm",
+  "osm_name": "Stern-Apotheke Dachau",
+  "status": 200,
+  "final": "https://stern-apotheke-dachau.de/",
+  "pages": [
+   "https://stern-apotheke-dachau.de/",
+   "https://stern-apotheke-dachau.de/meine-apotheke/",
+   "https://stern-apotheke-dachau.de/aktuelles/aktuelles-aus-der-stern-apotheke/verblisterte-medikamente-fuer-zu-hause/",
+   "https://stern-apotheke-dachau.de/aktuelles/aktuelles-aus-der-stern-apotheke/blistern-fuer-heime-und-pflegedienste/",
+   "https://stern-apotheke-dachau.de/aktuelles/",
+   "https://stern-apotheke-dachau.de/aktuelles/aktuelles-aus-der-stern-apotheke/blistern-fuer-heime-und-pflegedienste/?teaser_bild",
+   "https://stern-apotheke-dachau.de/aktuelles/aktuelles-aus-der-stern-apotheke/",
+   "https://stern-apotheke-dachau.de/aktuelles/aktuelles-aus-der-stern-apotheke/verblisterte-medikamente-fuer-zu-hause/?teaser_bild",
+   "https://stern-apotheke-dachau.de/newsletter-anmeldung/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 5,
+  "name": "Frühlings-Apotheke",
+  "street": "Frühlingstraße 33",
+  "city": "85221 Dachau",
+  "lat": 48.2547691,
+  "lon": 11.4427361,
+  "site": "https://finance.yahoo.com/quote/MSFT/",
+  "src": "search",
+  "osm_name": "Frühlings-Apotheke",
+  "cands": [
+   "https://finance.yahoo.com/quote/MSFT/",
+   "https://www.tradingview.com/symbols/NASDAQ-MSFT/",
+   "https://www.marketbeat.com/stocks/NASDAQ/MSFT/news/",
+   "https://stockanalysis.com/stocks/msft/",
+   "https://finance.yahoo.com/quote/MSFT/chart/",
+   "https://www.cnn.com/markets/stocks/MSFT"
+  ],
+  "status": 200,
+  "final": "https://finance.yahoo.com/quote/MSFT/",
+  "pages": [
+   "https://finance.yahoo.com/quote/MSFT/",
+   "https://finance.yahoo.com/news/",
+   "https://finance.yahoo.com/topic/latest-news/",
+   "https://finance.yahoo.com/topic/stock-market-news/",
+   "https://finance.yahoo.com/topic/premium-news/",
+   "https://finance.yahoo.com/quote/MSFT/news/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 6,
+  "name": "Marien-Apotheke",
+  "street": "Pfarrer-Kölbl-Straße 9",
+  "city": "85221 Dachau",
+  "lat": 48.2452801,
+  "lon": 11.4417642,
+  "site": "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
+  "src": "osm",
+  "osm_name": "Marien-Apotheke",
+  "status": 404,
+  "final": "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
+  "pages": [
+   "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
+   "https://fruehlings-apotheke.de/shop/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "Dachau",
+  "no": 7,
+  "name": "Sonnen Apotheke",
+  "street": "Schleißheimer Straße 77",
+  "city": "85221 Dachau",
+  "lat": 48.2575767,
+  "lon": 11.4503233,
+  "site": "https://www.dominos.de/",
+  "src": "search",
+  "osm_name": "Sonnen-Apotheke",
+  "cands": [
+   "https://www.tripadvisor.de/Restaurants-g187323-c31-Berlin.html",
+   "https://www.dominos.de/",
+   "https://de.wikipedia.org/wiki/Pizza",
+   "https://www.call-a-pizza.de/",
+   "https://www.world-of-pizza.de/",
+   "https://www.top10berlin.de/de/cat/essen-267/pizza-1400"
+  ],
+  "status": 200,
+  "final": "https://www.dominos.de/",
+  "pages": [
+   "https://www.dominos.de/",
+   "https://bestellen.dominos.de/login",
+   "https://bestellen.dominos.de/delivery",
+   "https://bestellen.dominos.de/pickup",
+   "https://bestellen.dominos.de/?vc=348541",
+   "https://bestellen.dominos.de/",
+   "https://www.dominos.de/jobs/",
+   "https://www.dominos.de/detroitstylepizza",
+   "https://www.dominos.de/almwochen"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.dominos.de/jobs/",
+    "t": "ß bei der Arbeit! Zu den Jobs in der Zentrale ERFOLGSGESCHICHTEN Viele der Führungskräfte in unserem Business haben als Fahrer:in begonnen. Wir möchten diese Tradition fortsetzen sowie unsere Mitarbeiter:innen darin unterstützen und bestärken, er"
+   }
+  ]
+ },
+ {
+  "sec": "Dachau",
+  "no": 8,
+  "name": "Aponexx",
+  "street": "Kopernikusstraße 2",
+  "city": "85221 Dachau-Ost",
+  "lat": 48.2615429,
+  "lon": 11.474741,
+  "site": "https://www.ost-apotheke-dachau.de",
+  "src": "osm",
+  "osm_name": "Ost Apotheke Dachau",
+  "status": 200,
+  "final": "https://ost-apotheke-dachau.de/",
+  "pages": [
+   "https://ost-apotheke-dachau.de/",
+   "https://ost-apotheke-dachau.de/ueber-uns/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://ost-apotheke-dachau.de/ueber-uns/",
+    "t": "nen: unser Team, unsere Philosophie, unsere technische Ausrüstung. Außerdem finden Sie hier unsere aktuellen Stellenangebote und Infos zu Ausbildungsmöglichkeiten. Über uns | Unsere Werte Grundlagen unseres Handelns Nicht nur „verkaufen“ sonder"
+   },
+   {
+    "u": "https://ost-apotheke-dachau.de/ueber-uns/",
+    "t": "0 im Team (aktuell in Elternzeit) Pharmazeutisch-Kaufmännische Angestellte, Visagistin Herr T. Hamels Seit 2023 im Team Fahrer Frau A. Rauch Seit 2024 im Team Fahrerin Über uns | Aktuelle Stellenangebote Werde Teil eines dynamischen Teams und ges"
+   }
+  ]
+ },
+ {
+  "sec": "München Hbf",
+  "no": 1,
+  "name": "Internationale Apotheke Hauptbahnhof",
+  "street": "Bayerstraße 27",
+  "city": "80335 München",
+  "lat": 48.1391647,
+  "lon": 11.560464,
+  "site": "https://www.apothekemuenchen.de/",
+  "src": "osm",
+  "osm_name": "Internationale Hauptbahnhof Apotheke",
+  "status": 200,
+  "final": "https://apothekemuenchen.de/",
+  "pages": [
+   "https://apothekemuenchen.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Hbf",
+  "no": 2,
+  "name": "City-Apotheke am Hauptbahnhof",
+  "street": "Goethestraße 8",
+  "city": "80336 München",
+  "lat": 48.1384396,
+  "lon": 11.5583099,
+  "site": "https://www.stadtapothekemuenchen.de",
+  "src": "osm",
+  "osm_name": "Stadt-Apotheke",
+  "status": 200,
+  "final": "https://www.stadtapothekemuenchen.de/",
+  "pages": [
+   "https://www.stadtapothekemuenchen.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Hbf",
+  "no": 3,
+  "name": "Schützen Apotheke",
+  "street": "Schützenstraße 5",
+  "city": "80335 München",
+  "lat": 48.1396286,
+  "lon": 11.5629582,
+  "site": "https://www.schuetzenapotheke-muenchen.de/",
+  "src": "osm",
+  "osm_name": "Schützen-Apotheke",
+  "status": 200,
+  "final": "https://www.schuetzenapotheke-muenchen.de/",
+  "pages": [
+   "https://www.schuetzenapotheke-muenchen.de/",
+   "https://www.schuetzenapotheke-muenchen.de/online-shop-bestellung/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Hbf",
+  "no": 4,
+  "name": "Inter Apotheke",
+  "street": "Elisenstraße 5",
+  "city": "80335 München",
+  "lat": 48.1418702,
+  "lon": 11.5611191,
+  "site": "https://www.inter-apotheke.de",
+  "src": "osm",
+  "osm_name": "Inter-Apotheke",
+  "status": 200,
+  "final": "https://www.inter-apotheke.de/",
+  "pages": [
+   "https://www.inter-apotheke.de/",
+   "https://www.inter-apotheke.de/category/jobs/",
+   "https://www.inter-apotheke.de/ueber-uns/",
+   "https://www.inter-apotheke.de/gesundheitsnews/"
+  ],
+  "apo": [
+   {
+    "u": "https://www.inter-apotheke.de/category/jobs/",
+    "t": "rpunkte Service News zurück News Gesundheits­news Magazine Angebote Notdienste Jobs Kontakt zurück Kontakt Kontaktformular Anfahrt Suche Notdienst Jobs Kontakt Menü Jobs Apotheker (m/w/d) Vollzeit Als Apotheker/in übernehmen Sie die Verantwortung für die pharmazeutische Betreuung unserer Kunden. Sie beraten in allen Fragen rund um Medikamente und"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.inter-apotheke.de/",
+    "t": "Zum Hauptinhalt springen Digitale Apotheke Über uns Schwerpunkte Service News zurück News Gesundheits­news Magazine Angebote Notdienste Jobs Kontakt zurück Kontakt Kontaktformular Anfahrt Suche Notdienst Jobs Kontakt Menü Die Apotheke des Münch"
+   },
+   {
+    "u": "https://www.inter-apotheke.de/category/jobs/",
+    "t": "und um Medikamente und sorgen für eine sichere und korrekte Abgabe von Arzneimitteln. Inter Apotheke Zum Stellenangebot Pharmazeutisch-technische Assistenten (m/w/d) Vollzeit Als PTA unterstützen Sie das pharmazeutische Team in der Apotheke. Ihre Aufgaben umfassen"
+   }
+  ]
+ },
+ {
+  "sec": "München Karlsplatz",
+  "no": 1,
+  "name": "Dr. Beckers Central Apotheke",
+  "street": "Stachus-Einkaufszentrum 11",
+  "city": "80335 München",
+  "lat": 48.1389424,
+  "lon": 11.5656159,
+  "site": "https://dbca-muc.de/",
+  "src": "osm",
+  "osm_name": "Dr. Beckers Central Apotheke",
+  "status": 200,
+  "final": "https://dbca-muc.de/",
+  "pages": [
+   "https://dbca-muc.de/",
+   "https://dbca-muc.de/ueber-uns/karriere/",
+   "https://dbca-muc.de/ueber-uns/karriere/",
+   "https://dbca-muc.de/ueber-uns/",
+   "https://dbca-muc.de/ueber-uns/team/",
+   "https://dbca-muc.de/aktuelles/",
+   "https://dbca-muc.de/ueber-uns/geschichte/"
+  ],
+  "apo": [
+   {
+    "u": "https://dbca-muc.de/ueber-uns/karriere/",
+    "t": "bei uns langfristig wohlfühlst. Wir suchen dich Offene Stellen PTA / Pharmazeutisch-technische Assistenten (m/w/d) PKA / Pharmazeutisch-kaufmännische Angestellte (m/w/d) Apothekerin (m/w/d) PKA / Pharmazeutisch-kaufmännische Angestellte (m/w/d) in Vollzeit Apothekerin (m/w/d) in Vollzeit PTA / Pharmazeutisch-technische Assistenten (m/w/d) in Vollzei"
+   },
+   {
+    "u": "https://dbca-muc.de/ueber-uns/karriere/",
+    "t": "können. Wir suchen dich Offene Stellen PKA / Pharmazeutisch-kaufmännische Angestellte (m/w/d) in Vollzeit PTA / Pharmazeutisch-technische Assistenten (m/w/d) in Vollzeit Apothekerin (m/w/d) in Vollzeit Einblicke in unseren Alltag Kontakt Sie haben weitere Fragen? Unser Team berät Sie kompetent und individuell – vereinbaren Sie noch heute einen Termi"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://dbca-muc.de/ueber-uns/karriere/",
+    "t": "sind – deshalb kümmern wir uns aktiv darum, dass du dich bei uns langfristig wohlfühlst. Wir suchen dich Offene Stellen PTA / Pharmazeutisch-technische Assistenten (m/w/d) PKA / Pharmazeutisch-kaufmännische Angestellte (m/w/d) Apothekerin (m/w"
+   },
+   {
+    "u": "https://dbca-muc.de/ueber-uns/karriere/",
+    "t": "Apothekerin (m/w/d) PKA / Pharmazeutisch-kaufmännische Angestellte (m/w/d) in Vollzeit Apothekerin (m/w/d) in Vollzeit PTA / Pharmazeutisch-technische Assistenten (m/w/d) in Vollzeit Einblicke in unseren Alltag Offene Fragen? Sie haben weiter"
+   }
+  ]
+ },
+ {
+  "sec": "München Karlsplatz",
+  "no": 2,
+  "name": "Stachus-Apotheke",
+  "street": "Karlsplatz 4",
+  "city": "80335 München",
+  "lat": 48.139927,
+  "lon": 11.566673,
+  "site": "https://www.stachus-apotheke.de",
+  "src": "osm",
+  "osm_name": "Stachus-Apotheke",
+  "status": 200,
+  "final": "https://www.stachus-apotheke.de/",
+  "pages": [
+   "https://www.stachus-apotheke.de/",
+   "https://www.stachus-apotheke.de/aktuelles/",
+   "https://www.stachus-apotheke.de/aktuelles/gesetzesaenderung-zur-cannabistherapie-was-kassenpatienten-jetzt-wissen-muessen/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Karlsplatz",
+  "no": 3,
+  "name": "Internationale Ludwigs-Apotheke",
+  "street": "Neuhauser Straße 11",
+  "city": "80331 München",
+  "lat": 48.1382191,
+  "lon": 11.5704365,
+  "site": "https://ludwigsapo.de/",
+  "src": "osm",
+  "osm_name": "Internationale Ludwigs-Apotheke",
+  "status": 200,
+  "final": "https://ludwigsapo.de/",
+  "pages": [
+   "https://ludwigsapo.de/",
+   "https://ludwigsapo.de/rezept-einloesen/ludwigsapo-app-rezepte-schnell-und-einfach-vorbestellen/",
+   "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+   "https://ludwigsapo.de/ueber-uns/team/",
+   "https://ludwigsapo.de/ueber-uns/geschichte/"
+  ],
+  "apo": [
+   {
+    "u": "https://ludwigsapo.de/",
+    "t": "Notdienste Milchpumpe ausleihen Über uns Team Jobs & Ausbildung Geschichte Shop DE EN عربي 中文 pус Home 2026-12-02T14:58:47+01:00 Kontakt Internationale Ludwigs-Apotheke Apotheker Florian Picha e.K. Neuhauser Str. 11 80331 München In Google Maps anzeigen Tel.: +49 89 550 50 70 E-Mail: info@ludwigsapo.de Öffnungszeiten Montag bis Samstag: 09:00 – 2"
+   },
+   {
+    "u": "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+    "t": "ldung in der Internationalen Ludwigs-Apotheke Wir bieten Voll- und Teilzeit-Jobs zentral in der Münchner Innenstadt Kommen Sie in ein internationales Team, bestehend aus Apothekerinnen und Apothekern, pharmazeutisch-technischen Assistenten (PTA), pharmazeutisch-kaufmännischen Angestellten (PKA), Apothekenhelfern und Apothekenfacharbeitern. Mitarbeiterw"
+   },
+   {
+    "u": "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+    "t": "facharbeitern. Mitarbeiterwohnungen Offene Stellen – Wir suchen Dich! Mitarbeiter/in (m/w/d) im Bereich Kosmetik Mitarbeiter*in Im Bereich Warenwirtschaft (m/w/d) PHIP – Pharmazeut*innen im Praktikum Mitarbeiter*in (m/w/d) im Bereich Kosmetik in unserer lebhaften Apotheke im Herzen Münchens 🌟 Arbeitszeit: mind. 30 Std./Woche Die Internationale Ludw"
+   },
+   {
+    "u": "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+    "t": "en. Ich kann ein Praktikum in der Internationalen Ludwigs-Apotheke definitiv empfehlen und kann mir gut vorstellen, hier auch mein praktisches Jahr zu absolvieren. Ruth, Pharmazeutin im Praktikum Bereits nach dem lustigen und herzlichen Bewerbungsgespräch, war für mich klar: in dieser Apotheke möchte ich mein Praktisches Jahr verbringen. Während des"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+    "t": "in ein internationales Team, bestehend aus Apothekerinnen und Apothekern, pharmazeutisch-technischen Assistenten (PTA), pharmazeutisch-kaufmännischen Angestellten (PKA), Apothekenhelfern und Apothekenfacharbeitern. Mitarbeiterwohnungen Offene Stellen – Wir suc"
+   },
+   {
+    "u": "https://ludwigsapo.de/ueber-uns/jobs-ausbildung/",
+    "t": "Stellen – Wir suchen Dich! Mitarbeiter/in (m/w/d) im Bereich Kosmetik Mitarbeiter*in Im Bereich Warenwirtschaft (m/w/d) PHIP – Pharmazeut*innen im Praktikum Mitarbeiter*in (m/w/d) im Bereich Kosmetik in unserer lebhaften Apotheke im Herzen Münc"
+   }
+  ]
+ },
+ {
+  "sec": "München Karlsplatz",
+  "no": 4,
+  "name": "Regenbogen Apotheke",
+  "street": "Sonnenstraße 31",
+  "city": "80331 München",
+  "lat": 48.134638,
+  "lon": 11.5663253,
+  "site": "https://www.netflix.com",
+  "src": "search",
+  "osm_name": "Regenbogenapotheke",
+  "cands": [
+   "https://www.netflix.com",
+   "https://www.zhihu.com/question/276888498",
+   "https://www.zhihu.com/question/66582019",
+   "https://mobile.donanimhaber.com/nerflix-ilgili-onemli-bir-problemim-var--131732166",
+   "https://mobile.donanimhaber.com/samsung-smart-tv-netflix-uygulamasi-baglanti-problemi-ve-cozumu--121113154",
+   "https://www.zhihu.com/question/310592910"
+  ],
+  "status": 200,
+  "final": "https://www.netflix.com/",
+  "pages": [
+   "https://www.netflix.com/",
+   "https://jobs.netflix.com/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Marienplatz",
+  "no": 1,
+  "name": "Rathaus Apotheke",
+  "street": "Marienplatz 8",
+  "city": "80331 München",
+  "lat": 48.1373581,
+  "lon": 11.5759299,
+  "site": "https://www.rathausapotheke-muenchen.de/",
+  "src": "osm",
+  "osm_name": "Rathaus-Apotheke",
+  "status": 200,
+  "final": "https://www.rathausapotheke-muenchen.de/",
+  "pages": [
+   "https://www.rathausapotheke-muenchen.de/",
+   "https://www.rathausapotheke-muenchen.de/medikamente-vorbestellen/per-foto/",
+   "https://www.rathausapotheke-muenchen.de/medikamente-vorbestellen/",
+   "https://www.rathausapotheke-muenchen.de/medikamente-vorbestellen/erezept/",
+   "https://www.rathausapotheke-muenchen.de/category/jobs/",
+   "https://www.rathausapotheke-muenchen.de/gesundheitsnews/"
+  ],
+  "apo": [],
+  "other": [
+   {
+    "u": "https://www.rathausapotheke-muenchen.de/category/jobs/",
+    "t": "rufe Kontakt Jobs Empfehlen Sie uns weiter Teilen Sie unsere Internetseite mit Ihren Freunden. Jobs Aktuelle Stellenangebote in unserer Apotheke Keine Jobs gefunden. Anschrift Rathaus-Apotheke am Marienplatz Marienplatz 8 80331 München Kontakt"
+   }
+  ]
+ },
+ {
+  "sec": "München Marienplatz",
+  "no": 2,
+  "name": "Rosen Apotheke",
+  "street": "Rosenstraße 6",
+  "city": "80331 München",
+  "lat": 48.1365334,
+  "lon": 11.5739685,
+  "site": "https://www.rosenapotheke.com/",
+  "src": "osm",
+  "osm_name": "Rosenapotheke",
+  "status": 200,
+  "final": "https://www.rosenapotheke.com/de/",
+  "pages": [
+   "https://www.rosenapotheke.com/de/",
+   "https://www.rosenapotheke.com/de/karriere.html",
+   "https://www.rosenapotheke.com/de/karriere/willkommen-im-team-148.html",
+   "https://www.rosenapotheke.com/de/karriere/unsere-werte.html",
+   "https://www.rosenapotheke.com/de/karriere/unsere-benefits.html",
+   "https://www.rosenapotheke.com/de/karriere/unsere-benefits/initiativbewerbung.html",
+   "https://www.rosenapotheke.com/de/karriere/stellenangebote.html",
+   "https://www.rosenapotheke.com/de/aktuelles.html"
+  ],
+  "apo": [
+   {
+    "u": "https://www.rosenapotheke.com/de/karriere/stellenangebote.html",
+    "t": "its Initiativbewerbung Stellenangebote Versandservice Unsere Leistungen Bestellung AGB FAQ Formular Download Shop Karriere in der Rosen Apotheke Aktuelle Stellenangebote Pharmazeut im Praktikum (m/w/d) ab November 2027 Bayrische Ausbildungsapotheke mehr PTA-Patenschaft mehr Rosen Apotheke Caroline Rump e.K. Rosenstraße 6, 80331 München Telefon: 089"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.rosenapotheke.com/de/",
+    "t": "nitiative Öffnungszeiten Kontakt Karriere Willkommen im Team Unsere Werte Unsere Benefits Initiativbewerbung Stellenangebote Versandservice Unsere Leistungen Bestellung AGB FAQ Formular Download Shop Suche nach: Suche starten Navigation überspr"
+   },
+   {
+    "u": "https://www.rosenapotheke.com/de/karriere.html",
+    "t": "nefits Initiativbewerbung Stellenangebote Willkommen im Team Unsere Werte Unsere Benefits Initiativbewerbung Stellenangebote Versandservice Unsere Leistungen Bestellung AGB FAQ Formular Download Shop Rosen Apotheke Caroline Rump e.K. Rosenstraß"
+   }
+  ]
+ },
+ {
+  "sec": "München Marienplatz",
+  "no": 3,
+  "name": "St. Anna Apotheke",
+  "street": "Tal 13",
+  "city": "80331 München",
+  "lat": 48.1362946,
+  "lon": 11.5792284,
+  "site": "https://www.stannaapotheke-muenchen.de/",
+  "src": "osm",
+  "osm_name": "St. Anna Apotheke 1828",
+  "status": 200,
+  "final": "https://www.stannaapotheke-muenchen.de/",
+  "pages": [
+   "https://www.stannaapotheke-muenchen.de/",
+   "https://www.stannaapotheke-muenchen.de/Ueber-uns",
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Marienplatz",
+  "no": 4,
+  "name": "Löwen-Apotheke",
+  "street": "Blumenstraße 1",
+  "city": "80331 München",
+  "lat": 48.1345471,
+  "lon": 11.5755827,
+  "site": "https://loewen-apotheke-muenchen.de/",
+  "src": "osm",
+  "osm_name": "Löwenapotheke",
+  "status": 502,
+  "final": "https://loewen-apotheke-muenchen.de/",
+  "pages": [
+   "https://loewen-apotheke-muenchen.de/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 1,
+  "name": "Apotheke am Englischen Garten",
+  "street": "Ohmstraße 6",
+  "city": "80802 München",
+  "lat": 48.1540369,
+  "lon": 11.5841677,
+  "site": "https://apothekeamenglischengarten.de/",
+  "src": "osm",
+  "osm_name": "Apotheke am Englischen Garten",
+  "status": 200,
+  "final": "https://www.apothekeamenglischengarten.de/",
+  "pages": [
+   "https://www.apothekeamenglischengarten.de/",
+   "https://www.apothekeamenglischengarten.de/apo/Aktuelles",
+   "https://www.apothekeamenglischengarten.de/apo/Aktuelles/Unsere-Apotheken-App-766129722",
+   "https://www.apothekeamenglischengarten.de/shop/vorbestellung",
+   "https://www.apothekeamenglischengarten.de/apo/Aktuelles/Notdienstplan-68858044",
+   "https://www.apothekeamenglischengarten.de/newsletter",
+   "https://www.apothekeamenglischengarten.de/apo/Aktuelles/Unsere-Apotheken-App-766129722",
+   "https://www.apothekeamenglischengarten.de/apo/Aktuelles/Pollenflugkalender-78248188"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 2,
+  "name": "von Mendel'sche Apotheke",
+  "street": "Leopoldstraße 58",
+  "city": "80802 München",
+  "lat": 48.1592844,
+  "lon": 11.5857,
+  "site": "https://www.mendelscheapotheke.de/",
+  "src": "osm",
+  "osm_name": "von Mendelsche Apotheke",
+  "status": 200,
+  "final": "https://www.mendelscheapotheke.de/",
+  "pages": [
+   "https://www.mendelscheapotheke.de/",
+   "https://www.mendelscheapotheke.de/ueber-uns/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 3,
+  "name": "Hohenzollern-Apotheke",
+  "street": "Hohenzollernstraße 38",
+  "city": "80801 München",
+  "lat": 48.1600481,
+  "lon": 11.5809159,
+  "site": "https://17858.apotheken-website-vorschau.de/",
+  "src": "osm",
+  "osm_name": "Hohenzollern Apotheke",
+  "status": 200,
+  "final": "https://17858.apotheken-website-vorschau.de/",
+  "pages": [
+   "https://17858.apotheken-website-vorschau.de/",
+   "https://17858.apotheken-website-vorschau.de/ueberUns/unser-team",
+   "https://17858.apotheken-website-vorschau.de/ueberUns/unser-team",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/14302",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/14301",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/13738",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/13352",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/14300",
+   "https://17858.apotheken-website-vorschau.de/news"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 4,
+  "name": "Kaiser Apotheke",
+  "street": "Kaiserstraße 26",
+  "city": "80801 München",
+  "lat": 48.1610735,
+  "lon": 11.5822676,
+  "site": "https://www.kaiserapotheke-muenchen.de/",
+  "src": "osm",
+  "osm_name": "Kaiser Apotheke",
+  "status": 200,
+  "final": "https://www.kaiserapotheke-muenchen.de/",
+  "pages": [
+   "https://www.kaiserapotheke-muenchen.de/",
+   "https://www.kaiserapotheke-muenchen.de/team/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 5,
+  "name": "Apotheke zur Münchener Freiheit",
+  "street": "U-Bahnhof Münchner Freiheit",
+  "city": "80802 München",
+  "lat": 48.1618343,
+  "lon": 11.5861478,
+  "site": "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
+  "src": "search",
+  "osm_name": "Apotheke zur Münchner Freiheit",
+  "cands": [
+   "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
+   "https://www.apotheke.de/",
+   "https://www.docmorris.de/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
+   "https://www.medpex.de/",
+   "https://www.die-apotheken.de/",
+   "https://apotheke.com/"
+  ],
+  "status": 200,
+  "final": "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
+  "pages": [
+   "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
+   "https://www.shop-apotheke.com/nx/newsletter/",
+   "https://www.shop-apotheke.com/about/"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 6,
+  "name": "Feilitzsch Apotheke",
+  "street": "Leopoldstraße 65",
+  "city": "80802 München",
+  "lat": 48.1620677,
+  "lon": 11.5858269,
+  "site": "https://www.finanzen.net/aktien/volkswagen-aktie",
+  "src": "search",
+  "osm_name": "Feilitzsch-Apotheke",
+  "cands": [
+   "https://www.finanzen.net/aktien/volkswagen-aktie",
+   "https://www.boerse.de/aktien/Volkswagen-Vz-Aktie/DE0007664039",
+   "https://www.onvista.de/aktien/Volkswagen-VZ-Aktie-DE0007664039",
+   "https://finment.com/boerse-aktien/automobile-aktien/vw-aktie-prognose/",
+   "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
+   "https://www.finanztrends.de/news/volkswagen-aktie-jetzt-kaufen/"
+  ],
+  "status": 403,
+  "final": "https://www.finanzen.net/aktien/volkswagen-aktie",
+  "pages": [
+   "https://www.finanzen.net/aktien/volkswagen-aktie"
+  ],
+  "apo": [],
+  "other": []
+ },
+ {
+  "sec": "München Giselastraße",
+  "no": 7,
+  "name": "St. Ursula Apotheke",
+  "street": "Münchner Freiheit 8",
+  "city": "80802 München",
+  "lat": 48.1624211,
+  "lon": 11.5871859,
+  "site": "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
+  "src": "search",
+  "osm_name": "St. Ursula Apotheke",
+  "cands": [
+   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
+   "https://www.cinema.de/kino/kinoprogramm/frankfurt-am-main",
+   "https://www.kinoprogramm.com/kino/frankfurt-am-main/",
+   "https://www.arthouse-kinos.de/programm-tickets/",
+   "https://www.kinoprogramm.com/kino/frankfurt-am-main/cinema-arthouse-kino-34473",
+   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/stadtteil/innenstadt/kino/cinema-18/"
+  ],
+  "status": 200,
+  "final": "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
+  "pages": [
+   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
+   "http://www.stroeermediabrands.de/jobs.html",
+   "https://www.kino.de/news/",
+   "https://www.kino.de/filme/aktuell/",
+   "https://www.kino.de/team/",
+   "https://www.kino.de/team/"
+  ],
+  "apo": [],
+  "other": []
+ }
+]
