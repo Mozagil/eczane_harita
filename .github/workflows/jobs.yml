@@ -1,0 +1,21 @@
+name: jobs
+on:
+  push:
+    paths: ["jobs/crawl.py", "jobs/pharmacies.json", ".github/workflows/jobs.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - run: python jobs/crawl.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add jobs/results.json
+          git commit -m "Add job scan results" || echo "nothing"
+          git push

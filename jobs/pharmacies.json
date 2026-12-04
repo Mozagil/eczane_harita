@@ -1,0 +1,884 @@
+[
+{
+"sec": "Ingolstadt",
+"no": 1,
+"name": "Stadt-Apotheke",
+"street": "Am Stein 2",
+"city": "85049 Ingolstadt",
+"lat": 48.764321,
+"lon": 11.424387
+},
+{
+"sec": "Ingolstadt",
+"no": 2,
+"name": "Marien-Apotheke",
+"street": "Kupferstraße 1",
+"city": "85049 Ingolstadt",
+"lat": 48.765313,
+"lon": 11.423409
+},
+{
+"sec": "Ingolstadt",
+"no": 3,
+"name": "Obere Apotheke",
+"street": "Theresienstraße 2",
+"city": "85049 Ingolstadt",
+"lat": 48.764085,
+"lon": 11.424239
+},
+{
+"sec": "Ingolstadt",
+"no": 4,
+"name": "Hollis Apotheke",
+"street": "Krumenauerstraße 38-44",
+"city": "85049 Ingolstadt",
+"lat": 48.7702248,
+"lon": 11.3813287
+},
+{
+"sec": "Ingolstadt",
+"no": 5,
+"name": "Apotheke am Klinikum",
+"street": "Levelingstraße 21",
+"city": "85049 Ingolstadt",
+"lat": 48.7710864,
+"lon": 11.3776963
+},
+{
+"sec": "Ingolstadt",
+"no": 6,
+"name": "gesundleben Apotheke im Medi-IN-Park",
+"street": "Am Westpark 1",
+"city": "85057 Ingolstadt",
+"lat": 48.7733374,
+"lon": 11.3868165
+},
+{
+"sec": "Ingolstadt",
+"no": 7,
+"name": "Bären-Apotheke",
+"street": "Schlüterstraße 3",
+"city": "85057 Ingolstadt",
+"lat": 48.7695528,
+"lon": 11.3982998
+},
+{
+"sec": "Ingolstadt",
+"no": 8,
+"name": "Süd-Apotheke",
+"street": "Münchener Straße 99",
+"city": "85051 Ingolstadt",
+"lat": 48.7429973,
+"lon": 11.4342896
+},
+{
+"sec": "Ingolstadt",
+"no": 9,
+"name": "Florian-Apotheke",
+"street": "Berliner Straße 7b",
+"city": "85051 Ingolstadt",
+"lat": 48.7404802,
+"lon": 11.4122877
+},
+{
+"sec": "Ingolstadt",
+"no": 10,
+"name": "Apotheke am Pulverl",
+"street": "Am Pulverl 1",
+"city": "85051 Ingolstadt",
+"lat": 48.7441043,
+"lon": 11.4332382
+},
+{
+"sec": "Ingolstadt",
+"no": 11,
+"name": "Aktiv Apotheke",
+"street": "Münchener Straße 144",
+"city": "85051 Ingolstadt",
+"lat": 48.737596,
+"lon": 11.4380443
+},
+{
+"sec": "Ingolstadt",
+"no": 12,
+"name": "St. Josefs-Apotheke",
+"street": "Friedrich-Ebert-Straße 45",
+"city": "85055 Ingolstadt",
+"lat": 48.7728424,
+"lon": 11.4416204
+},
+{
+"sec": "Ingolstadt",
+"no": 13,
+"name": "Christophorus-Apotheke",
+"street": "Goethestraße 113",
+"city": "85055 Ingolstadt",
+"lat": 48.772225,
+"lon": 11.4497595
+},
+{
+"sec": "Ingolstadt",
+"no": 14,
+"name": "Apotheke im Westpark",
+"street": "Am Westpark 6",
+"city": "85057 Ingolstadt",
+"lat": 48.7746102,
+"lon": 11.3898165
+},
+{
+"sec": "Ingolstadt",
+"no": 15,
+"name": "Liebig-Apotheke",
+"street": "Gaimersheimer Straße 51a",
+"city": "85057 Ingolstadt",
+"lat": 48.7767846,
+"lon": 11.4063204
+},
+{
+"sec": "Ingolstadt",
+"no": 16,
+"name": "Harder Apotheke",
+"street": "Harderstraße 16",
+"city": "85049 Ingolstadt",
+"lat": 48.7665648,
+"lon": 11.4230187
+},
+{
+"sec": "Ingolstadt",
+"no": 17,
+"name": "Apotheke am Dachsberg",
+"street": "Am Dachsberg 4",
+"city": "85049 Ingolstadt",
+"lat": 48.7770769,
+"lon": 11.375872
+},
+{
+"sec": "Ingolstadt",
+"no": 18,
+"name": "Theresien-Apotheke",
+"street": "Theresienstraße 16",
+"city": "85049 Ingolstadt",
+"lat": 48.763858,
+"lon": 11.4228827
+},
+{
+"sec": "Ingolstadt",
+"no": 19,
+"name": "Vital-Apotheke",
+"street": "Barthlgasserstraße 33",
+"city": "85049 Ingolstadt",
+"lat": 48.7613859,
+"lon": 11.3446301
+},
+{
+"sec": "Ingolstadt",
+"no": 20,
+"name": "Rats-Apotheke",
+"street": "Pfarrgasse 4",
+"city": "85049 Ingolstadt",
+"lat": 48.7636341,
+"lon": 11.4260913
+},
+{
+"sec": "Ingolstadt",
+"no": 21,
+"name": "Hubertus-Apotheke",
+"street": "Levelingstraße 102",
+"city": "85049 Ingolstadt",
+"lat": 48.7719601,
+"lon": 11.3781032
+},
+{
+"sec": "Ingolstadt",
+"no": 22,
+"name": "Eichenwald-Apotheke",
+"street": "Am Pfarrgraben 26",
+"city": "85049 Ingolstadt",
+"lat": 48.7553903,
+"lon": 11.3480412
+},
+{
+"sec": "Ingolstadt",
+"no": 23,
+"name": "Regenbogen-Apotheke",
+"street": "Berliner Straße 17",
+"city": "85051 Ingolstadt",
+"lat": 48.7397212,
+"lon": 11.4095459
+},
+{
+"sec": "Ingolstadt",
+"no": 24,
+"name": "Mohren-Apotheke",
+"street": "Kirchplatz 20",
+"city": "85051 Ingolstadt",
+"lat": 48.7109017,
+"lon": 11.4057251
+},
+{
+"sec": "Ingolstadt",
+"no": 25,
+"name": "Asam-Apotheke",
+"street": "Asamstraße 37",
+"city": "85053 Ingolstadt",
+"lat": 48.7527665,
+"lon": 11.4401019
+},
+{
+"sec": "Ingolstadt",
+"no": 26,
+"name": "Canisius-Apotheke",
+"street": "Asamstraße 73",
+"city": "85053 Ingolstadt",
+"lat": 48.742736,
+"lon": 11.4451492
+},
+{
+"sec": "Ingolstadt",
+"no": 27,
+"name": "St. Martins-Apotheke",
+"street": "Marienplatz 6",
+"city": "85055 Ingolstadt",
+"lat": 48.769627,
+"lon": 11.470539
+},
+{
+"sec": "Ingolstadt",
+"no": 28,
+"name": "Michael-Apotheke",
+"street": "St.-Michael-Straße 5",
+"city": "85055 Ingolstadt",
+"lat": 48.803596,
+"lon": 11.4031735
+},
+{
+"sec": "Ingolstadt",
+"no": 29,
+"name": "Sonnen-Apotheke",
+"street": "Theodor-Heuss-Straße 35",
+"city": "85055 Ingolstadt",
+"lat": 48.7793436,
+"lon": 11.4404733
+},
+{
+"sec": "Ingolstadt",
+"no": 30,
+"name": "Apotheke im Donau-City-Center",
+"street": "Schillerstraße 2",
+"city": "85055 Ingolstadt",
+"lat": 48.7663479,
+"lon": 11.4390894
+},
+{
+"sec": "Ingolstadt",
+"no": 31,
+"name": "St. Pius-Apotheke",
+"street": "Ettinger Straße 25",
+"city": "85057 Ingolstadt",
+"lat": 48.7747206,
+"lon": 11.4166377
+},
+{
+"sec": "Manching",
+"no": 1,
+"name": "Apotheke im Medi-Center",
+"street": "Mitterstraße 18-20",
+"city": "85077 Manching",
+"lat": 48.7142259,
+"lon": 11.4766378
+},
+{
+"sec": "Manching",
+"no": 2,
+"name": "Höflich-Apotheke am Kreisel",
+"street": "Grasweg 9",
+"city": "85077 Manching",
+"lat": 48.7158762,
+"lon": 11.4713372
+},
+{
+"sec": "Manching",
+"no": 3,
+"name": "Rathaus-Apotheke",
+"street": "Geisenfelder Straße 2",
+"city": "85077 Manching",
+"lat": 48.716704,
+"lon": 11.494798
+},
+{
+"sec": "Manching çevresi",
+"no": 1,
+"name": "Apotheke im Gesundheitszentrum",
+"street": "Brückenstraße 13a",
+"city": "85107 Baar-Ebenhausen",
+"lat": 48.6809981,
+"lon": 11.4688854
+},
+{
+"sec": "Manching çevresi",
+"no": 2,
+"name": "Margarethen-Apotheke",
+"street": "Marktstraße 4",
+"city": "85084 Reichertshofen",
+"lat": 48.6575292,
+"lon": 11.4676133
+},
+{
+"sec": "Manching çevresi",
+"no": 3,
+"name": "Nibelungen Apotheke",
+"street": "Hopfenstraße 10",
+"city": "85098 Großmehring",
+"lat": 48.7670346,
+"lon": 11.5335625
+},
+{
+"sec": "Manching çevresi",
+"no": 4,
+"name": "Rosen-Apotheke",
+"street": "Ingolstädter Straße 114",
+"city": "85092 Kösching",
+"lat": 48.8096787,
+"lon": 11.4818183
+},
+{
+"sec": "Manching çevresi",
+"no": 5,
+"name": "St. Johannis-Apotheke",
+"street": "Obere Marktstraße 6",
+"city": "85092 Kösching",
+"lat": 48.8110817,
+"lon": 11.5000618
+},
+{
+"sec": "Manching çevresi",
+"no": 6,
+"name": "Jura-Apotheke",
+"street": "Kapellenweg 3",
+"city": "85101 Lenting",
+"lat": 48.8090986,
+"lon": 11.4577524
+},
+{
+"sec": "Manching çevresi",
+"no": 7,
+"name": "Rathaus-Apotheke",
+"street": "Untere Marktstraße 5",
+"city": "85080 Gaimersheim",
+"lat": 48.8078239,
+"lon": 11.369718
+},
+{
+"sec": "Manching çevresi",
+"no": 8,
+"name": "Marien-Apotheke",
+"street": "Wintergasse 3",
+"city": "85080 Gaimersheim",
+"lat": 48.8085876,
+"lon": 11.3692677
+},
+{
+"sec": "Manching çevresi",
+"no": 9,
+"name": "Apotheke am Adlmannsberg",
+"street": "Ziegelberg 2",
+"city": "85139 Wettstetten",
+"lat": 48.816062,
+"lon": 11.414678
+},
+{
+"sec": "Manching çevresi",
+"no": 10,
+"name": "Rathaus-Apotheke",
+"street": "Rathausstraße 4",
+"city": "85126 Münchsmünster",
+"lat": 48.7642005,
+"lon": 11.6889183
+},
+{
+"sec": "Manching çevresi",
+"no": 11,
+"name": "Schloss Apotheke OHG",
+"street": "Schloßstraße 5",
+"city": "85283 Wolnzach",
+"lat": 48.6026408,
+"lon": 11.6260307
+},
+{
+"sec": "Manching çevresi",
+"no": 12,
+"name": "Marien Apotheke",
+"street": "Bäckernandlgasse 2",
+"city": "85283 Wolnzach",
+"lat": 48.6024914,
+"lon": 11.6272421
+},
+{
+"sec": "Manching çevresi",
+"no": 13,
+"name": "Kapuziner Apotheke",
+"street": "Kapuzinerstraße 4",
+"city": "85283 Wolnzach",
+"lat": 48.6031464,
+"lon": 11.6298186
+},
+{
+"sec": "Manching çevresi",
+"no": 14,
+"name": "Antonius-Apotheke",
+"street": "Kelsstraße 8",
+"city": "85104 Pförring",
+"lat": 48.809665,
+"lon": 11.6894786
+},
+{
+"sec": "Manching çevresi",
+"no": 15,
+"name": "Richildis Apotheke",
+"street": "Marktplatz 4",
+"city": "86558 Hohenwart",
+"lat": 48.5932719,
+"lon": 11.3816833
+},
+{
+"sec": "Manching çevresi",
+"no": 16,
+"name": "Donaumoos-Apotheke",
+"street": "Ingolstädter Straße 12",
+"city": "86668 Karlshuld",
+"lat": 48.683784,
+"lon": 11.2896057
+},
+{
+"sec": "Manching çevresi",
+"no": 17,
+"name": "Birken-Apotheke",
+"street": "Augsburger Straße 5",
+"city": "86668 Karlshuld",
+"lat": 48.6815063,
+"lon": 11.2859572
+},
+{
+"sec": "Vohburg",
+"no": 1,
+"name": "Agnes Bernauer Apotheke",
+"street": "Griesstraße 1",
+"city": "85088 Vohburg a.d. Donau",
+"lat": 48.769524,
+"lon": 11.618864
+},
+{
+"sec": "Vohburg",
+"no": 2,
+"name": "Marien Apotheke",
+"street": "Donaustraße 27",
+"city": "85088 Vohburg a.d. Donau",
+"lat": 48.7716013,
+"lon": 11.6178672
+},
+{
+"sec": "Geisenfeld",
+"no": 1,
+"name": "Hopfen-Apotheke",
+"street": "Marienplatz 13",
+"city": "85290 Geisenfeld",
+"lat": 48.6844924,
+"lon": 11.613249
+},
+{
+"sec": "Rohrbach",
+"no": 1,
+"name": "Hofmark Apotheke",
+"street": "Bahnhofstraße 8",
+"city": "85296 Rohrbach",
+"lat": 48.6068411,
+"lon": 11.5671132
+},
+{
+"sec": "Pfaffenhofen",
+"no": 1,
+"name": "Markt-Apotheke",
+"street": "Hauptplatz 10",
+"city": "85276 Pfaffenhofen a.d. Ilm",
+"lat": 48.5299703,
+"lon": 11.5080054
+},
+{
+"sec": "Pfaffenhofen",
+"no": 2,
+"name": "St. Johannes-Apotheke",
+"street": "Hauptplatz 25",
+"city": "85276 Pfaffenhofen a.d. Ilm",
+"lat": 48.5295687,
+"lon": 11.5072109
+},
+{
+"sec": "Pfaffenhofen",
+"no": 3,
+"name": "Stadt Apotheke",
+"street": "Hauptplatz 30",
+"city": "85276 Pfaffenhofen a.d. Ilm",
+"lat": 48.53019,
+"lon": 11.50552
+},
+{
+"sec": "Pfaffenhofen",
+"no": 4,
+"name": "Kreisapotheke am Volksfestplatz",
+"street": "Ingolstädter Straße 57",
+"city": "85276 Pfaffenhofen a.d. Ilm",
+"lat": 48.5345097,
+"lon": 11.5082313
+},
+{
+"sec": "Pfaffenhofen",
+"no": 5,
+"name": "Schyren Apotheke",
+"street": "Adolf-Rebl-Straße 40",
+"city": "85276 Pfaffenhofen a.d. Ilm",
+"lat": 48.5221782,
+"lon": 11.4957675
+},
+{
+"sec": "Neuburg",
+"no": 1,
+"name": "Apotheke am Schrannenplatz",
+"street": "Schrannenplatz 208",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7368033,
+"lon": 11.1838132
+},
+{
+"sec": "Neuburg",
+"no": 2,
+"name": "Marien Apotheke",
+"street": "Schmidstraße 132",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.736029,
+"lon": 11.183
+},
+{
+"sec": "Neuburg",
+"no": 3,
+"name": "Donau Apotheke",
+"street": "Neuhofstraße 243",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7330875,
+"lon": 11.1847499
+},
+{
+"sec": "Neuburg",
+"no": 4,
+"name": "Apotheke der Barmherzigen Brüder e.K.",
+"street": "Bahnhofstraße 107",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.730967,
+"lon": 11.176912
+},
+{
+"sec": "Neuburg",
+"no": 5,
+"name": "Schwalbanger Apotheke",
+"street": "Am Schwalbanger 1",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7275039,
+"lon": 11.1829418
+},
+{
+"sec": "Neuburg",
+"no": 6,
+"name": "Elisen-Apotheke",
+"street": "Ingolstädter Straße 16",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7416382,
+"lon": 11.1825272
+},
+{
+"sec": "Neuburg",
+"no": 7,
+"name": "Ostend-Apotheke",
+"street": "Sudetenlandstraße 47",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7325064,
+"lon": 11.1995731
+},
+{
+"sec": "Neuburg",
+"no": 8,
+"name": "easy Apotheke",
+"street": "Am Südpark 7",
+"city": "86633 Neuburg a.d. Donau",
+"lat": 48.7208534,
+"lon": 11.169657
+},
+{
+"sec": "Neustadt a.d. Donau",
+"no": 1,
+"name": "Stadt Apotheke",
+"street": "Donaustraße 13a",
+"city": "93333 Neustadt a.d. Donau",
+"lat": 48.8117692,
+"lon": 11.7598893
+},
+{
+"sec": "Neustadt a.d. Donau",
+"no": 2,
+"name": "Sofien Apotheke",
+"street": "Krankenhausstraße 1a",
+"city": "93333 Neustadt a.d. Donau",
+"lat": 48.807077,
+"lon": 11.7632845
+},
+{
+"sec": "Neustadt a.d. Donau",
+"no": 3,
+"name": "Damian-Apotheke",
+"street": "Heiligenstädter Straße 8",
+"city": "93333 Neustadt a.d. Donau",
+"lat": 48.82032,
+"lon": 11.78357
+},
+{
+"sec": "Dachau",
+"no": 1,
+"name": "Obere Apotheke",
+"street": "Konrad-Adenauer-Straße 18",
+"city": "85221 Dachau",
+"lat": 48.2605194,
+"lon": 11.4362411
+},
+{
+"sec": "Dachau",
+"no": 2,
+"name": "Flora Apotheke",
+"street": "Münchner Straße 18",
+"city": "85221 Dachau",
+"lat": 48.2556178,
+"lon": 11.4383949
+},
+{
+"sec": "Dachau",
+"no": 3,
+"name": "Brunnen-Apotheke",
+"street": "Münchner Straße 30",
+"city": "85221 Dachau",
+"lat": 48.2549945,
+"lon": 11.4389889
+},
+{
+"sec": "Dachau",
+"no": 4,
+"name": "Stern-Apotheke",
+"street": "Münchner Straße 44",
+"city": "85221 Dachau",
+"lat": 48.2534742,
+"lon": 11.4403129
+},
+{
+"sec": "Dachau",
+"no": 5,
+"name": "Frühlings-Apotheke",
+"street": "Frühlingstraße 33",
+"city": "85221 Dachau",
+"lat": 48.2547691,
+"lon": 11.4427361
+},
+{
+"sec": "Dachau",
+"no": 6,
+"name": "Marien-Apotheke",
+"street": "Pfarrer-Kölbl-Straße 9",
+"city": "85221 Dachau",
+"lat": 48.2452801,
+"lon": 11.4417642
+},
+{
+"sec": "Dachau",
+"no": 7,
+"name": "Sonnen Apotheke",
+"street": "Schleißheimer Straße 77",
+"city": "85221 Dachau",
+"lat": 48.2575767,
+"lon": 11.4503233
+},
+{
+"sec": "Dachau",
+"no": 8,
+"name": "Aponexx",
+"street": "Kopernikusstraße 2",
+"city": "85221 Dachau-Ost",
+"lat": 48.2615429,
+"lon": 11.474741
+},
+{
+"sec": "München Hbf",
+"no": 1,
+"name": "Internationale Apotheke Hauptbahnhof",
+"street": "Bayerstraße 27",
+"city": "80335 München",
+"lat": 48.1391647,
+"lon": 11.560464
+},
+{
+"sec": "München Hbf",
+"no": 2,
+"name": "City-Apotheke am Hauptbahnhof",
+"street": "Goethestraße 8",
+"city": "80336 München",
+"lat": 48.1384396,
+"lon": 11.5583099
+},
+{
+"sec": "München Hbf",
+"no": 3,
+"name": "Schützen Apotheke",
+"street": "Schützenstraße 5",
+"city": "80335 München",
+"lat": 48.1396286,
+"lon": 11.5629582
+},
+{
+"sec": "München Hbf",
+"no": 4,
+"name": "Inter Apotheke",
+"street": "Elisenstraße 5",
+"city": "80335 München",
+"lat": 48.1418702,
+"lon": 11.5611191
+},
+{
+"sec": "München Karlsplatz",
+"no": 1,
+"name": "Dr. Beckers Central Apotheke",
+"street": "Stachus-Einkaufszentrum 11",
+"city": "80335 München",
+"lat": 48.1389424,
+"lon": 11.5656159
+},
+{
+"sec": "München Karlsplatz",
+"no": 2,
+"name": "Stachus-Apotheke",
+"street": "Karlsplatz 4",
+"city": "80335 München",
+"lat": 48.139927,
+"lon": 11.566673
+},
+{
+"sec": "München Karlsplatz",
+"no": 3,
+"name": "Internationale Ludwigs-Apotheke",
+"street": "Neuhauser Straße 11",
+"city": "80331 München",
+"lat": 48.1382191,
+"lon": 11.5704365
+},
+{
+"sec": "München Karlsplatz",
+"no": 4,
+"name": "Regenbogen Apotheke",
+"street": "Sonnenstraße 31",
+"city": "80331 München",
+"lat": 48.134638,
+"lon": 11.5663253
+},
+{
+"sec": "München Marienplatz",
+"no": 1,
+"name": "Rathaus Apotheke",
+"street": "Marienplatz 8",
+"city": "80331 München",
+"lat": 48.1373581,
+"lon": 11.5759299
+},
+{
+"sec": "München Marienplatz",
+"no": 2,
+"name": "Rosen Apotheke",
+"street": "Rosenstraße 6",
+"city": "80331 München",
+"lat": 48.1365334,
+"lon": 11.5739685
+},
+{
+"sec": "München Marienplatz",
+"no": 3,
+"name": "St. Anna Apotheke",
+"street": "Tal 13",
+"city": "80331 München",
+"lat": 48.1362946,
+"lon": 11.5792284
+},
+{
+"sec": "München Marienplatz",
+"no": 4,
+"name": "Löwen-Apotheke",
+"street": "Blumenstraße 1",
+"city": "80331 München",
+"lat": 48.1345471,
+"lon": 11.5755827
+},
+{
+"sec": "München Giselastraße",
+"no": 1,
+"name": "Apotheke am Englischen Garten",
+"street": "Ohmstraße 6",
+"city": "80802 München",
+"lat": 48.1540369,
+"lon": 11.5841677
+},
+{
+"sec": "München Giselastraße",
+"no": 2,
+"name": "von Mendel'sche Apotheke",
+"street": "Leopoldstraße 58",
+"city": "80802 München",
+"lat": 48.1592844,
+"lon": 11.5857
+},
+{
+"sec": "München Giselastraße",
+"no": 3,
+"name": "Hohenzollern-Apotheke",
+"street": "Hohenzollernstraße 38",
+"city": "80801 München",
+"lat": 48.1600481,
+"lon": 11.5809159
+},
+{
+"sec": "München Giselastraße",
+"no": 4,
+"name": "Kaiser Apotheke",
+"street": "Kaiserstraße 26",
+"city": "80801 München",
+"lat": 48.1610735,
+"lon": 11.5822676
+},
+{
+"sec": "München Giselastraße",
+"no": 5,
+"name": "Apotheke zur Münchener Freiheit",
+"street": "U-Bahnhof Münchner Freiheit",
+"city": "80802 München",
+"lat": 48.1618343,
+"lon": 11.5861478
+},
+{
+"sec": "München Giselastraße",
+"no": 6,
+"name": "Feilitzsch Apotheke",
+"street": "Leopoldstraße 65",
+"city": "80802 München",
+"lat": 48.1620677,
+"lon": 11.5858269
+},
+{
+"sec": "München Giselastraße",
+"no": 7,
+"name": "St. Ursula Apotheke",
+"street": "Münchner Freiheit 8",
+"city": "80802 München",
+"lat": 48.1624211,
+"lon": 11.5871859
+}
+]
