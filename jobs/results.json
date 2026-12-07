@@ -9,6 +9,7 @@
   "lon": 11.424387,
   "site": "https://www.stadt-apotheke-ingolstadt.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.stadt-apotheke-ingolstadt.de/",
   "pages": [
@@ -27,9 +28,10 @@
   "city": "85049 Ingolstadt",
   "lat": 48.765313,
   "lon": 11.423409,
-  "site": "http://www.marien-apotheke-ingolstadt.de/",
+  "site": "https://marien-apotheke-ingolstadt.de/",
   "src": "osm",
   "osm_name": "Marien-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://marien-apotheke-ingolstadt.de/",
   "pages": [
@@ -67,9 +69,10 @@
   "city": "85049 Ingolstadt",
   "lat": 48.764085,
   "lon": 11.424239,
-  "site": "http://www.obere-apo.de/",
+  "site": "https://www.obere-apo.de/",
   "src": "osm",
   "osm_name": "Obere Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.obere-apo.de/",
   "pages": [
@@ -88,6 +91,7 @@
   "lon": 11.3813287,
   "site": "https://www.hollis-apotheken.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.hollis-apotheken.de/",
   "pages": [
@@ -129,6 +133,7 @@
   "lon": 11.3776963,
   "site": "https://www.hollis-apotheken.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.hollis-apotheken.de/",
   "pages": [
@@ -170,6 +175,7 @@
   "lon": 11.3868165,
   "site": "https://www.hollis-apotheken.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.hollis-apotheken.de/",
   "pages": [
@@ -211,6 +217,7 @@
   "lon": 11.3982998,
   "site": "https://www.hollis-apotheken.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.hollis-apotheken.de/",
   "pages": [
@@ -252,13 +259,13 @@
   "lon": 11.4342896,
   "site": "https://www.suedapotheke-ingolstadt.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.suedapotheke-ingolstadt.de/apotheke/willkommen.htm",
   "pages": [
    "https://www.suedapotheke-ingolstadt.de/apotheke/willkommen.htm",
    "https://www.suedapotheke-ingolstadt.de/apotheke/team.htm",
    "https://www.suedapotheke-ingolstadt.de/apotheke/angebote.htm?katID=2",
-   "https://www.suedapotheke-ingolstadt.de/apotheke/gelesen/19947.htm",
    "https://www.suedapotheke-ingolstadt.de/apotheke/gelesen/19937.htm"
   ],
   "apo": [],
@@ -274,6 +281,7 @@
   "lon": 11.4122877,
   "site": "http://www.florian-apotheke-ingolstadt.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.florian-apotheke-ingolstadt.de/",
   "pages": [
@@ -294,9 +302,10 @@
   "city": "85051 Ingolstadt",
   "lat": 48.7441043,
   "lon": 11.4332382,
-  "site": "https://www.pulverl-apo.de/",
+  "site": "https://www.pulverl-apo.de/startseite/",
   "src": "osm",
   "osm_name": "Apotheke Am Pulverl",
+  "valid": true,
   "status": 200,
   "final": "https://www.pulverl-apo.de/startseite/",
   "pages": [
@@ -325,25 +334,21 @@
   "city": "85051 Ingolstadt",
   "lat": 48.737596,
   "lon": 11.4380443,
-  "site": "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "easyApotheke",
   "cands": [
-   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
-   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/turn-bluetooth-on-or-off-in-windows",
-   "https://de.wikihow.com/Bluetooth-Einstellungen-unter-Windows-einfach-umschalten",
-   "https://www.windows-guru.de/bluetooth-aktivieren-windows/",
-   "https://www.heise.de/tipps-tricks/Windows-11-Bluetooth-aktivieren-so-geht-s-10318033.html",
-   "https://www.ninjaone.com/de/blog/bluetooth-aktivieren-oder-deaktivieren/"
-  ],
-  "status": 200,
-  "final": "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
-  "pages": [
-   "https://support.microsoft.com/de-de/windows/hardware/bluetooth/find-bluetooth-settings-in-windows",
-   "https://support.microsoft.com/de-de/teams/"
-  ],
-  "apo": [],
-  "other": []
+   "https://apothekebayern.de",
+   "https://hackerone.com",
+   "https://status.brave.app",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.guinness-storehouse.com",
+   "https://visit.guinness-storehouse.com"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -355,6 +360,7 @@
   "lon": 11.4416204,
   "site": "http://st-josefs-apotheke-ingolstadt.de",
   "src": "known",
+  "valid": true,
   "status": 200,
   "final": "https://www.st-josefs-apotheke-ingolstadt.de/",
   "pages": [
@@ -373,21 +379,26 @@
   "city": "85055 Ingolstadt",
   "lat": 48.772225,
   "lon": 11.4497595,
-  "site": "https://www.wish.com/",
-  "src": "search",
+  "site": "https://www.apotheke-christophorus.de/",
+  "src": "found",
   "osm_name": "Christophorus Apotheke",
   "cands": [
-   "https://www.wish.com/",
-   "https://www.wish.com/fr/~/mode/fashion",
-   "https://merchant.wish.com/login",
-   "https://merchant.wish.com/welcome-cn-platforms",
-   "https://home.wish.com/faq/managing-account",
-   "https://www.wish.com/ja/~/%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%95%86%E5%93%81/trending"
+   "https://apotheke-christophorus.de",
+   "https://apothekebayern.de",
+   "https://hackerone.com",
+   "https://status.brave.app",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.musikschule-waldkirch.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.wish.com/",
+  "final": "https://www.apotheke-christophorus.de/",
   "pages": [
-   "https://www.wish.com/"
+   "https://www.apotheke-christophorus.de/"
   ],
   "apo": [],
   "other": []
@@ -400,9 +411,10 @@
   "city": "85057 Ingolstadt",
   "lat": 48.7746102,
   "lon": 11.3898165,
-  "site": "https://www.apotheke-im-westpark.de",
+  "site": "https://www.leicht-bestellt.de/",
   "src": "osm",
   "osm_name": "Apotheke im Westpark",
+  "valid": true,
   "status": 200,
   "final": "https://www.leicht-bestellt.de/",
   "pages": [
@@ -440,21 +452,26 @@
   "city": "85057 Ingolstadt",
   "lat": 48.7767846,
   "lon": 11.4063204,
-  "site": "https://www.zhihu.com/question/21425170",
-  "src": "search",
+  "site": "https://www.liebig-apotheke-ingolstadt.de/",
+  "src": "found",
   "osm_name": "Liebig",
   "cands": [
-   "https://www.wikipedia.org/",
-   "https://www.zhihu.com/question/21425170",
-   "https://www.zhihu.com/question/19581089",
-   "https://zhidao.baidu.com/question/723469471435372885.html",
-   "https://zhidao.baidu.com/question/2215483994157458188.html",
-   "https://www.zhihu.com/question/24790852"
+   "https://liebig-apotheke-in.de",
+   "https://hackerone.com",
+   "https://status.brave.app",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.lra-aic-fdb.de",
+   "https://www.kvaichach-friedberg.brk.de"
   ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/21425170",
+  "valid": true,
+  "status": 200,
+  "final": "https://www.liebig-apotheke-ingolstadt.de/",
   "pages": [
-   "https://www.zhihu.com/question/21425170"
+   "https://www.liebig-apotheke-ingolstadt.de/"
   ],
   "apo": [],
   "other": []
@@ -467,9 +484,10 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7665648,
   "lon": 11.4230187,
-  "site": "http://www.marien-apotheke-ingolstadt.de/",
+  "site": "https://marien-apotheke-ingolstadt.de/",
   "src": "osm",
   "osm_name": "Marien-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://marien-apotheke-ingolstadt.de/",
   "pages": [
@@ -507,25 +525,20 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7770769,
   "lon": 11.375872,
-  "site": "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
-  "src": "search",
+  "site": null,
+  "src": null,
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=3e913205daee644d1f9c2a20db9d6512",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=3e913205daee644d1f9c2a20db9d6512",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://invg.de",
+   "https://hackerone.com",
+   "https://status.brave.app",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://hausarztpraxis-koeln-brueck.de",
+   "https://praxisamkoenigsforst.de"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -535,24 +548,21 @@
   "city": "85049 Ingolstadt",
   "lat": 48.763858,
   "lon": 11.4228827,
-  "site": "https://www.meta.com/en-gb/facebook-app/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Theresien-Apotheke",
   "cands": [
-   "https://www.facebook.com/",
-   "https://www.facebook.com/login.php/",
-   "https://l.facebook.com/facebook/",
-   "https://apps.facebook.com/r.php/",
-   "https://upload.facebook.com/login/identify/",
-   "https://de.wikipedia.org/wiki/Facebook"
-  ],
-  "status": 400,
-  "final": "https://www.meta.com/en-gb/facebook-app/",
-  "pages": [
-   "https://www.meta.com/en-gb/facebook-app/"
-  ],
-  "apo": [],
-  "other": []
+   "https://apothekebayern.de",
+   "https://hackerone.com",
+   "https://status.brave.app",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://calculator.name",
+   "https://coolconversion.com"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -562,24 +572,18 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7613859,
   "lon": 11.3446301,
-  "site": "https://www.zhihu.com/question/1903231775980913051",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Vital Apotheke",
   "cands": [
-   "https://www.youtube.com/",
-   "https://support.google.com/youtube/answer/1646861?hl=bg",
-   "https://support.google.com/youtube/answer/6361049?hl=en",
-   "https://www.zhihu.com/question/1903231775980913051",
-   "https://www.zhihu.com/topic/19550532/hot",
-   "https://support.google.com/youtube/answer/9744563?hl=ja"
-  ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/1903231775980913051",
-  "pages": [
-   "https://www.zhihu.com/question/1903231775980913051"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.yahoo.com",
+   "https://www.zhihu.com"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -589,36 +593,18 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7636341,
   "lon": 11.4260913,
-  "site": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Rats-Apotheke",
   "cands": [
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
-   "https://www.smb.museum/en/museums-institutions/pergamonmuseum/home/",
-   "https://de.wikipedia.org/wiki/Pergamonmuseum",
-   "https://en.wikipedia.org/wiki/Pergamon_Museum",
-   "https://www.berlintourism.org/pergamon-museum-berlin/",
-   "https://www.tip-berlin.de/kultur/museum/pergamonmuseum-berlin-infos/"
-  ],
-  "status": 200,
-  "final": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
-  "pages": [
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/home/",
-   "https://www.smb.museum/ueber-uns/karriere/",
-   "https://www.smb.museum/ausstellungen/aktuell/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/profil/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/nachrichten/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/mitarbeit/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/kontakt-fuer-wissenschaftliche-anfragen/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ausstellungen/aktuell/",
-   "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/ueber-uns/nachrichten/detail/ticketvorverkauf-fuer-das-pergamonmuseum-startet-am-1-dezember/"
-  ],
-  "apo": [],
-  "other": [
-   {
-    "u": "https://www.smb.museum/ueber-uns/karriere/",
-    "t": "Berlin / Maximilian Meisse Luftbild der Museumsinsel Berlin, Juli 2009 © DOM publishers Zurück Vor Karriere Stellenangebote Die Staatlichen Museen zu Berlin sind eine Einrichtung der Stiftung Preußischer Kulturbesitz. Mit über 1.800 Personalst"
-   }
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "http://holme.de",
+   "http://www.holme.de",
+   "https://www.holme.de"
   ]
  },
  {
@@ -629,24 +615,16 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7719601,
   "lon": 11.3781032,
-  "site": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
-  "src": "search",
+  "site": null,
+  "src": null,
   "cands": [
-   "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
-   "https://www.chip.de/ratgeber/software/windows-10-datentraegerverwaltung-oeffnen-so-geht-s_6e19e087-ac34-4348-852f-f2f6c6534470.html",
-   "https://www.chip.de/ratgeber/software/windows-11-datentraegerverwaltung-schnell-oeffnen-so-geht-s_803f18e1-8a61-4a91-8cea-8af9d9699d0b.html",
-   "https://de.wikihow.com/Datentr%C3%A4gerverwaltung-%C3%B6ffnen",
-   "https://tippsling.de/datentraegerverwaltung-als-admin-ausfuehren-so-gehts-in-windows-11-und-10/",
-   "https://tippsling.de/datentraegerverwaltung-oeffnen-in-windows-11-und-windows-10/"
-  ],
-  "status": 200,
-  "final": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
-  "pages": [
-   "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/disk-management-in-windows",
-   "https://support.microsoft.com/de-de/teams/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.pornohirsch.net"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -656,23 +634,17 @@
   "city": "85049 Ingolstadt",
   "lat": 48.7553903,
   "lon": 11.3480412,
-  "site": "https://www.wish.com/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "cands": [
-   "https://www.wish.com/",
-   "https://zhidao.baidu.com/question/583592496.html",
-   "https://zhidao.baidu.com/question/320996527.html",
-   "https://www.zhihu.com/question/371821314",
-   "https://www.zhihu.com/question/298752160",
-   "https://zhidao.baidu.com/question/585363273291577965.html"
-  ],
-  "status": 200,
-  "final": "https://www.wish.com/",
-  "pages": [
-   "https://www.wish.com/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://digitash.com",
+   "https://www.wps.com"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -682,22 +654,36 @@
   "city": "85051 Ingolstadt",
   "lat": 48.7397212,
   "lon": 11.4095459,
-  "site": "https://www.kicker.de/premier-league/tabelle",
-  "src": "search",
+  "site": "https://www.regenbogen-apotheke-ingolstadt.de/",
+  "src": "found",
   "osm_name": "Regenbogen-Apotheke",
   "cands": [
-   "https://www.kicker.de/premier-league/tabelle",
-   "https://www.premierleague.com/en/tables/premier-league",
-   "https://www.kicker.ch/premier-league/tabelle/2025-26/24",
-   "https://sport.sky.de/premier-league-tabelle",
-   "https://ohmyfootball.com/de/premierleague/table",
-   "https://www.fussballdaten.de/england/tabelle/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.filmstarts.de",
+   "https://tinsoldierracecars.com",
+   "https://www.film-rezensionen.de",
+   "https://www.imdb.com",
+   "https://www.fernsehserien.de"
   ],
-  "status": 202,
-  "final": "https://www.kicker.de/premier-league/tabelle",
-  "pages": [],
+  "valid": true,
+  "status": 200,
+  "final": "https://www.regenbogen-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://www.regenbogen-apotheke-ingolstadt.de/",
+   "https://www.regenbogen-apotheke-ingolstadt.de/karriere/",
+   "https://www.regenbogen-apotheke-ingolstadt.de/gesundheitsnews/"
+  ],
   "apo": [],
-  "other": []
+  "other": [
+   {
+    "u": "https://www.regenbogen-apotheke-ingolstadt.de/",
+    "t": "hlossen. Startseite Vorbestellung Unser Service Pflegehilfsmittel GRATIS Hausapotheke Beratung Kundenkarte E-Rezept Angebote Gesundheitsnews Karriere Notdienst Kontakt Menu back Slide Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed"
+   }
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -710,6 +696,7 @@
   "site": "https://mohrenapotheke-zuchering.de/",
   "src": "osm",
   "osm_name": "Mohren Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://mohrenapotheke-zuchering.de/",
   "pages": [
@@ -746,22 +733,42 @@
   "city": "85053 Ingolstadt",
   "lat": 48.7527665,
   "lon": 11.4401019,
-  "site": "https://www.kicker.de/premier-league/tabelle",
-  "src": "search",
+  "site": "https://asam-apotheke-ingolstadt.de/",
+  "src": "found",
   "osm_name": "Asamapotheke",
   "cands": [
-   "https://www.kicker.de/premier-league/tabelle",
-   "https://www.fussballdaten.de/vereine/fc-arsenal/tabelle/",
-   "https://tribuna.com/de/clubs/arsenal/table/2026-2027/epl/",
-   "https://www.fussballtransfers.com/verein/fc-arsenal/tabelle",
-   "https://www.betstudy.com/de/verein/arsenal/19/tabelle/",
-   "https://tribuna.com/de/clubs/arsenal/table/2026-2027/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://tippsling.de",
+   "https://itigic.com",
+   "https://thefilibusterblog.com",
+   "https://www.spickipedia.com",
+   "https://pcbeheben.de"
   ],
-  "status": 202,
-  "final": "https://www.kicker.de/premier-league/tabelle",
-  "pages": [],
+  "valid": true,
+  "status": 200,
+  "final": "https://asam-apotheke-ingolstadt.de/",
+  "pages": [
+   "https://asam-apotheke-ingolstadt.de/",
+   "https://asam-apotheke-ingolstadt.de/karriere/",
+   "https://asam-apotheke-ingolstadt.de/gesundheitsnews/",
+   "https://asam-apotheke-ingolstadt.de/ueber-uns/",
+   "https://asam-apotheke-ingolstadt.de/vorbestellung/"
+  ],
   "apo": [],
-  "other": []
+  "other": [
+   {
+    "u": "https://asam-apotheke-ingolstadt.de/",
+    "t": "hnik Bluthochdruck Pflegehilfsmittel GRATIS Hausapotheke Reiseapotheke Beratung Kundenkarte Verleih Kundenzeitungen Angebote Gesundheitsnews Social Media Jobs Notdienst Über uns Kontakt Menu back Slide Lorem ipsum dolor sit amet, consetetur sad"
+   },
+   {
+    "u": "https://asam-apotheke-ingolstadt.de/karriere/",
+    "t": ", das zu dir passt? Nimm mit uns Kontakt auf! Unsere Apotheke sucht ab sofort oder zum nächstmöglichen Zeitpunkt eine/n PKA in Voll- oder Teilzeit. Wir verstehen uns als moderne und zeitgemäße Apotheke und wir arbeiten täglich daran unsere Sta"
+   }
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -774,6 +781,7 @@
   "site": "https://canisiusapotheke.de/",
   "src": "osm",
   "osm_name": "Canisius-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://canisiusapotheke.de/",
   "pages": [
@@ -790,9 +798,10 @@
   "city": "85055 Ingolstadt",
   "lat": 48.769627,
   "lon": 11.470539,
-  "site": "https://www.st-martins-apotheke-ingolstadt.de/",
+  "site": "https://st-martins-apotheke-ingolstadt.de/",
   "src": "osm",
   "osm_name": "St.-Martins-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://st-martins-apotheke-ingolstadt.de/",
   "pages": [
@@ -816,6 +825,7 @@
   "site": "https://www.michael-apotheke-etting.de/",
   "src": "osm",
   "osm_name": "Michael-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.michael-apotheke-etting.de/",
   "pages": [
@@ -834,9 +844,10 @@
   "city": "85055 Ingolstadt",
   "lat": 48.7793436,
   "lon": 11.4404733,
-  "site": "https://www.sonnenapo-ingolstadt.de/",
+  "site": "https://sonnenapo-ingolstadt.de/",
   "src": "osm",
   "osm_name": "Sonnen-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://sonnenapo-ingolstadt.de/",
   "pages": [
@@ -870,26 +881,19 @@
   "city": "85055 Ingolstadt",
   "lat": 48.7663479,
   "lon": 11.4390894,
-  "site": "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Apotheke im DonauCityCenter",
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=1f45dc44c00c6a5d3b76c461c1286b8c",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.wish.com",
+   "https://zhidao.baidu.com",
+   "https://www.zhihu.com"
+  ]
  },
  {
   "sec": "Ingolstadt",
@@ -899,33 +903,34 @@
   "city": "85057 Ingolstadt",
   "lat": 48.7747206,
   "lon": 11.4166377,
-  "site": "https://jhk.de/",
-  "src": "search",
+  "site": "https://www.st-pius-apotheke.de/",
+  "src": "found",
   "osm_name": "St. Pius Apotheke",
   "cands": [
-   "https://de.wikipedia.org/wiki/JKH",
-   "https://en.wikipedia.org/wiki/JKH",
-   "https://jhk.de/",
-   "https://de.wikipedia.org/wiki/Jakob-Kaiser-Haus",
-   "https://www.bundestag.de/besuche/architektur/kaiserhaus/kaiserhaus-198854",
-   "https://www.bhbvt.de/verwaltungsbauten/jkh"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.wetter.com",
+   "https://www.wetter.de",
+   "https://www.wetteronline.de",
+   "https://www.wetterdienst.de",
+   "https://wetterde.net"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://jhk.de/de/",
+  "final": "https://www.st-pius-apotheke.de/",
   "pages": [
-   "https://jhk.de/de/",
-   "https://jhk.de/de/de/stellenangebote.html",
-   "https://jhk.de/de/de/jhk-als-arbeitgeber.html",
-   "https://jhk.de/de/de/mitarbeiterstimmen.html",
-   "https://jhk.de/de/de/news-1051.html"
+   "https://www.st-pius-apotheke.de/",
+   "https://www.st-pius-apotheke.de/kundenkarte-bestellen",
+   "https://www.st-pius-apotheke.de/rezept",
+   "https://www.st-pius-apotheke.de/unser-team",
+   "https://www.st-pius-apotheke.de/news",
+   "https://www.st-pius-apotheke.de/shop"
   ],
   "apo": [],
-  "other": [
-   {
-    "u": "https://jhk.de/de/",
-    "t": "ystem (BESS) Unternehmen Struktur Werte Geschichte HSEQ Zertifikate Infothek Karriere J.H.K. als Arbeitgeber Stellenangebote Mitarbeiterstimmen News Kontakt 125 Jahre voller Energie und Vielfalt Einblicke in Vergangenheit, Gegenwart und Zukunft"
-   }
-  ]
+  "other": []
  },
  {
   "sec": "Manching",
@@ -935,26 +940,17 @@
   "city": "85077 Manching",
   "lat": 48.7142259,
   "lon": 11.4766378,
-  "site": "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Apotheke im MEDI-Center",
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=1540a85641f165340019b07340406448",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=1540a85641f165340019b07340406448",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://zahnarzt-noder.com"
+  ]
  },
  {
   "sec": "Manching",
@@ -964,32 +960,21 @@
   "city": "85077 Manching",
   "lat": 48.7158762,
   "lon": 11.4713372,
-  "site": "https://www.yahoo.com/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Höflich Apotheke am Kreisel",
   "cands": [
-   "https://www.yahoo.com/",
-   "https://de.yahoo.com/",
-   "https://de.search.yahoo.com/",
-   "https://login.yahoo.com/",
-   "https://search.yahoo.com/",
-   "https://de.mail.yahoo.com/"
-  ],
-  "status": 200,
-  "final": "https://www.yahoo.com/",
-  "pages": [
-   "https://www.yahoo.com/",
-   "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
-   "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
-   "https://www.yahoo.com/news/",
-   "https://www.yahoo.com/news/politics/article/jensen-huang-says-he-should-have-been-more-careful-key-takeaways-from-nvidia-ceos-bipartisan-grilling-over-affair-national-security-concerns-182938735.html",
-   "https://www.yahoo.com/news/politics/articles/democrat-jake-johnson-wins-minnesota-005605240.html",
-   "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
-   "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
-   "https://www.yahoo.com/newsletters/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://calculator.com",
+   "https://www.calculator.net",
+   "https://www.desmos.com",
+   "https://www.calculator.io",
+   "https://solvecalc.net"
+  ]
  },
  {
   "sec": "Manching",
@@ -999,21 +984,24 @@
   "city": "85077 Manching",
   "lat": 48.716704,
   "lon": 11.494798,
-  "site": "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
-  "src": "search",
+  "site": "https://www.rathaus-apotheke-manching.de/",
+  "src": "found",
   "osm_name": "Rathaus-Apotheke",
   "cands": [
-   "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
-   "https://www.chegg.com/homework-help/questions-and-answers/following-events-american-foreign-policy-occurred-first-multiple-choice-korean-war-war-kos-q169042104?msockid=2bfab420cbed6ca93495ac05ca466d97",
-   "https://www.chegg.com/homework-help/questions-and-answers/oslo-accords--outline-hoped-bring-peace-middle-east-b-pact-stop-conflict-kosovo-c-commerci-q178093928?msockid=2bfab420cbed6ca93495ac05ca466d97",
-   "https://www.chegg.com/homework-help/questions-and-answers/column-built-gluing-two-boards-together-determine-maximum-normal-stress-cross-section-ecce-q14122569?msockid=2bfab420cbed6ca93495ac05ca466d97",
-   "https://www.chegg.com/homework-help/questions-and-answers/steam-enters-first-stage-turbine-shown-fig-p450-40-bar-5008c-volumetric-flow-rate-90-m3-mi-q1619075?msockid=2bfab420cbed6ca93495ac05ca466d97",
-   "https://www.chegg.com/homework-help/questions-and-answers/economics-archive?msockid=2bfab420cbed6ca93495ac05ca466d97"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.herzberg.de"
   ],
-  "status": 403,
-  "final": "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97",
+  "valid": true,
+  "status": 200,
+  "final": "https://www.rathaus-apotheke-manching.de/",
   "pages": [
-   "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964?msockid=2bfab420cbed6ca93495ac05ca466d97"
+   "https://www.rathaus-apotheke-manching.de/",
+   "https://www.rathaus-apotheke-manching.de/rezept",
+   "https://www.rathaus-apotheke-manching.de/news"
   ],
   "apo": [],
   "other": []
@@ -1026,26 +1014,17 @@
   "city": "85107 Baar-Ebenhausen",
   "lat": 48.6809981,
   "lon": 11.4688854,
-  "site": "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Apotheke im Gesundheitszentrum",
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=37d8f334e0ca6b6538eceb11e1616ab8",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.schoene-hotels-bayern.de"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1058,6 +1037,7 @@
   "site": "https://www.margarethen-apotheke.com/",
   "src": "osm",
   "osm_name": "Margarethen Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.margarethen-apotheke.com/",
   "pages": [
@@ -1091,32 +1071,19 @@
   "city": "85098 Großmehring",
   "lat": 48.7670346,
   "lon": 11.5335625,
-  "site": "https://www.yahoo.com/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Nibelungen Apotheke",
   "cands": [
-   "https://www.yahoo.com/",
-   "https://www.zhihu.com/topic/19567952/intro",
-   "https://www.zhihu.com/question/267846388",
-   "https://www.zhihu.com/question/19860864",
-   "https://www.zhihu.com/question/21584430",
-   "https://www.zhihu.com/question/20963278"
-  ],
-  "status": 200,
-  "final": "https://www.yahoo.com/",
-  "pages": [
-   "https://www.yahoo.com/",
-   "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
-   "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
-   "https://www.yahoo.com/news/",
-   "https://www.yahoo.com/news/politics/article/jensen-huang-says-he-should-have-been-more-careful-key-takeaways-from-nvidia-ceos-bipartisan-grilling-over-affair-national-security-concerns-182938735.html",
-   "https://www.yahoo.com/news/politics/articles/democrat-jake-johnson-wins-minnesota-005605240.html",
-   "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
-   "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
-   "https://www.yahoo.com/newsletters/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.wish.com",
+   "https://zhidao.baidu.com",
+   "https://www.zhihu.com"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1126,24 +1093,45 @@
   "city": "85092 Kösching",
   "lat": 48.8096787,
   "lon": 11.4818183,
-  "site": "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
-  "src": "search",
+  "site": "https://rosenapotheke-koesching.de/",
+  "src": "found",
   "osm_name": "Rosen-Apotheke",
   "cands": [
-   "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
-   "https://de.hotels.com/ho352171/seminaris-hotel-bad-honnef-bad-honnef-deutschland/",
-   "https://de.hotels.com/de402069/hotels-schmalkalden-deutschland/",
-   "https://de.hotels.com/de1637017/hotels-eltville-am-rhein-deutschland/",
-   "https://de.hotels.com/de1677544/hotels-umgebung-movie-park-germany-feldhausen-deutschland/",
-   "https://de.hotels.com/de1634510/hotels-bindlach-deutschland/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://cosplaycodex.com",
+   "https://attav.org",
+   "https://californiaboobies.com",
+   "https://coszu.com",
+   "https://www.erome.com"
   ],
-  "status": 429,
-  "final": "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/",
+  "valid": true,
+  "status": 200,
+  "final": "https://rosenapotheke-koesching.de/",
   "pages": [
-   "https://de.hotels.com/de1760968/hotels-wernigeroder-altstadt-deutschland/"
+   "https://rosenapotheke-koesching.de/",
+   "https://rosenapotheke-koesching.de/karriere/",
+   "https://rosenapotheke-koesching.de/gesundheitsnews/"
   ],
-  "apo": [],
-  "other": []
+  "apo": [
+   {
+    "u": "https://rosenapotheke-koesching.de/karriere/",
+    "t": "3 Minuten online bewerben! Felder mit einem * sind Pflichtfelder Vorname und Nachname * E-Mail-Adresse * Mobilfunknummer * Für welche Stelle möchten Sie sich bewerben? * Apotheker (m/w/d) Botenfahrer (m/w/d) Pharmaingenieur (m/w/d) Pharmaziepraktikant (m/w/d) PKA (m/w/d) PKA Auszubildende-/r (m/w/d) PTA (m/w/d) PTA-Praktikant/-in (m/w/d) Reinigung"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://rosenapotheke-koesching.de/",
+    "t": "hlossen. Startseite Vorbestellung Unser Service Pflegehilfsmittel GRATIS Hausapotheke Beratung Kundenkarte E-Rezept Angebote Gesundheitsnews Karriere Notdienst Kontakt Menu back Slide Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed"
+   },
+   {
+    "u": "https://rosenapotheke-koesching.de/karriere/",
+    "t": "name und Nachname * E-Mail-Adresse * Mobilfunknummer * Für welche Stelle möchten Sie sich bewerben? * Apotheker (m/w/d) Botenfahrer (m/w/d) Pharmaingenieur (m/w/d) Pharmaziepraktikant (m/w/d) PKA (m/w/d) PKA Auszubildende-/r (m/w/d) PTA (m/w/d)"
+   }
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1153,13 +1141,27 @@
   "city": "85092 Kösching",
   "lat": 48.8110817,
   "lon": 11.5000618,
-  "site": "http://www.stjohannisapo-koesching.de/",
-  "src": "osm",
+  "site": "https://st-johannis-apotheke-koesching.de/",
+  "src": "found",
   "osm_name": "St. Johannis-Apotheke",
-  "status": 403,
-  "final": "http://www.stjohannisapo-koesching.de/",
+  "osm_site_unverified": "http://www.stjohannisapo-koesching.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.aol.com",
+   "https://www.thunderbird-mail.de",
+   "https://la-communaute.sfr.fr"
+  ],
+  "valid": true,
+  "status": 200,
+  "final": "https://st-johannis-apotheke-koesching.de/",
   "pages": [
-   "http://www.stjohannisapo-koesching.de/"
+   "https://st-johannis-apotheke-koesching.de/",
+   "https://st-johannis-apotheke-koesching.de/ueber-uns/",
+   "https://st-johannis-apotheke-koesching.de/redaktionsrichtlinien/"
   ],
   "apo": [],
   "other": []
@@ -1172,26 +1174,18 @@
   "city": "85101 Lenting",
   "lat": 48.8090986,
   "lon": 11.4577524,
-  "site": "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Jura-Apotheke",
   "cands": [
-   "https://www.facebook.com",
-   "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
-   "https://forums.commentcamarche.net/forum/affich-35780946-prelevement-frauduleux-facebk",
-   "https://es.ccm.net/aplicaciones-e-internet/redes-sociales-y-mensajeria/915-que-hacer-si-olvidaste-tu-contrasena-de-facebook/",
-   "https://es.ccm.net/aplicaciones-e-internet/redes-sociales-y-mensajeria/2588-como-ver-quien-visita-tu-perfil-de-facebook/",
-   "https://www.zdnet.fr/actualites/compte-facebook-desactive-la-collecte-de-donnees-personnelles-continue-39883369.htm"
-  ],
-  "status": 200,
-  "final": "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
-  "pages": [
-   "https://forums.commentcamarche.net/forum/affich-37081086-je-ne-trouve-plus-mes-contacts-facebook",
-   "https://carrieres.ccmbenchmark.com/jobs",
-   "https://carrieres.ccmbenchmark.com"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.hptouristik.de",
+   "https://www.die-ferienanlagen.de"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1201,9 +1195,10 @@
   "city": "85080 Gaimersheim",
   "lat": 48.8078239,
   "lon": 11.369718,
-  "site": "https://www.rathaus-apotheke-gaimersheim.de/",
+  "site": "https://rathaus-apotheke-gaimersheim.de/",
   "src": "osm",
   "osm_name": "Rathaus Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://rathaus-apotheke-gaimersheim.de/",
   "pages": [
@@ -1223,23 +1218,25 @@
   "city": "85080 Gaimersheim",
   "lat": 48.8085876,
   "lon": 11.3692677,
-  "site": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
-  "src": "search",
+  "site": "https://marien-apotheke-gaimersheim.de/",
+  "src": "found",
   "osm_name": "Marienapotheke",
   "cands": [
-   "https://de.wikipedia.org/wiki/Antarktis",
-   "https://de.wikipedia.org/wiki/Antarktika",
-   "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
-   "https://antarktis.info/antarktis/",
-   "https://en.wikipedia.org/wiki/Antarctica",
-   "https://antarktis.ch/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.zhihu.com"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
+  "final": "https://marien-apotheke-gaimersheim.de/",
   "pages": [
-   "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/die-antarktis",
-   "https://www.umweltbundesamt.de/service/newsletter",
-   "https://www.umweltbundesamt.de/themen/gesundheit/newsletter-schriftenreihen-zu-umwelt-gesundheit"
+   "https://marien-apotheke-gaimersheim.de/",
+   "https://ihreapotheken.de/apofinder?notdienst=true&onlineBestellen=false&query=Gaimersheim%2B85080",
+   "https://marien-apotheke-gaimersheim.de/shop/",
+   "https://marien-apotheke-gaimersheim.de/neuigkeiten/aktuelles/"
   ],
   "apo": [],
   "other": []
@@ -1255,13 +1252,14 @@
   "site": "https://www.apotheke-am-adlmannsberg-app.de/",
   "src": "osm",
   "osm_name": "Apotheke am Adlmannsberg",
+  "valid": true,
   "status": 200,
   "final": "https://www.apotheke-am-adlmannsberg-app.de/",
   "pages": [
    "https://www.apotheke-am-adlmannsberg-app.de/",
-   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
-   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
-   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.apotheke-am-adlmannsberg-app.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -1274,24 +1272,17 @@
   "city": "85126 Münchsmünster",
   "lat": 48.7642005,
   "lon": 11.6889183,
-  "site": "https://www.zhihu.com/question/1903231775980913051",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Rathaus-Apotheke",
   "cands": [
-   "https://www.youtube.com/",
-   "https://support.google.com/youtube/answer/1646861?hl=bg",
-   "https://support.google.com/youtube/answer/161805?hl=pt-BR&co=GENIE.Platform%3DAndroid",
-   "https://www.zhihu.com/question/1903231775980913051",
-   "https://www.zhihu.com/topic/19550532/hot",
-   "https://support.google.com/youtube/answer/161805?hl=zh-Hant&co=GENIE.Platform%3DDesktop"
-  ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/1903231775980913051",
-  "pages": [
-   "https://www.zhihu.com/question/1903231775980913051"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.herzberg.de"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1305,12 +1296,16 @@
   "src": null,
   "osm_name": "Schloß-Apotheke",
   "cands": [
-   "https://www.wikipedia.org/",
-   "https://www.wikipedia.de/",
-   "https://bbb.wikipedia.de/rooms/uk8-3ex-nad-tua/join",
-   "https://bbb.wikipedia.de/rooms/dmd-dus-t0d-fgv/join",
-   "https://ticker.wikipedia.de/",
-   "https://www.festivalsommer.wikipedia.de/prejury/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://stahlkontor.com",
+   "https://www.flanschen.at",
+   "https://bauforumstahl.de",
+   "https://www.bast.de",
+   "https://www.muepro.de"
   ]
  },
  {
@@ -1321,21 +1316,25 @@
   "city": "85283 Wolnzach",
   "lat": 48.6024914,
   "lon": 11.6272421,
-  "site": "https://reichstagbuilding.com/",
-  "src": "search",
+  "site": "https://www.marienapothekewolnzach.de/",
+  "src": "found",
   "osm_name": "Marien Apotheke",
   "cands": [
-   "https://en.wikipedia.org/wiki/Reichstag_building",
-   "https://reichstagbuilding.com/",
-   "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686",
-   "https://de.wikipedia.org/wiki/Reichstagsgeb%C3%A4ude",
-   "https://www.bundestag.de/besuche/architektur/reichstag",
-   "https://reichstagbuilding.com/de/"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.hellomagazine.com"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://reichstagbuilding.com/",
+  "final": "https://www.marienapothekewolnzach.de/",
   "pages": [
-   "https://reichstagbuilding.com/"
+   "https://www.marienapothekewolnzach.de/",
+   "https://www.marienapothekewolnzach.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.marienapothekewolnzach.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.marienapothekewolnzach.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -1348,27 +1347,28 @@
   "city": "85283 Wolnzach",
   "lat": 48.6031464,
   "lon": 11.6298186,
-  "site": "https://ge.xhamster.desi/videos/sexy-asian-blowbang-cim-swallow-uncensored-3150823",
-  "src": "search",
+  "site": "https://www.meineapotheke.de/apotheken/kapuziner-apotheke-wolnzach-85283/",
+  "src": "found",
   "osm_name": "Kapuziner Apotheke",
   "cands": [
-   "https://ge.xhamster.desi/videos/sexy-asian-blowbang-cim-swallow-uncensored-3150823",
-   "https://www.xnxx.com/search/asian+cum+swallow",
-   "https://cumguru.com/videos/asian-swallowing-uncensored",
-   "https://www.porzo.com/de-at/search/a/asian%20cum%20swallow",
-   "https://ge.xhamster.desi/videos/ppp-069-japanese-cum-in-mouth-swallow-uncensored-6710505",
-   "https://www.porzo.com/de-at/search/a/japanese%20uncensored%20swallow"
+   "https://www.pretapower.com",
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://astronergy.com",
+   "https://de.astronergy.com",
+   "https://www.solar-stack.com",
+   "https://www.liv-solar.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://ge.xhamster.desi/videos/3150823",
+  "final": "https://www.meineapotheke.de/apotheken/kapuziner-apotheke-wolnzach-85283/",
   "pages": [
-   "https://ge.xhamster.desi/videos/3150823",
-   "https://ge.xhamster.desi/categories/blowjob",
-   "https://ge.xhamster.desi/tags/blowjobs",
-   "https://ge.xhamster.desi/creators/contest/naoc",
-   "https://ge.xhamster.desi/videos/xhmfV4K",
-   "https://ge.xhamster.desi/videos/xhOuBZc",
-   "https://ge.xhamster.desi/creators/contest/eu"
+   "https://www.meineapotheke.de/apotheken/kapuziner-apotheke-wolnzach-85283/",
+   "https://www.meineapotheke.de/service/ueber-mea/",
+   "https://www.meineapotheke.de/angebote/newsletter/"
   ],
   "apo": [],
   "other": []
@@ -1381,32 +1381,21 @@
   "city": "85104 Pförring",
   "lat": 48.809665,
   "lon": 11.6894786,
-  "site": "https://www.aol.com/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Antonius Apotheke",
   "cands": [
-   "https://www.aol.com/",
-   "https://www.aol.de/articles/unh%C3%B6fliche-jugend-gen-z-seltener-070052000.html",
-   "https://www.aol.de/",
-   "https://www.aol.de/weather/",
-   "https://www.aol.de/articles/kollision-sturm-schiff-3-rammt-184718000.html",
-   "https://www.aol.de/articles/japanisches-h%C3%B6llenschiff-tausenden-toten-kriegsgefangenen-091831000.html"
-  ],
-  "status": 200,
-  "final": "https://www.aol.com/",
-  "pages": [
-   "https://www.aol.com/",
-   "https://www.aol.com/articles/trump-heads-arizona-highlight-jobs-050151000.html",
-   "https://www.aol.com/local/",
-   "https://www.aol.com/news/business/",
-   "https://www.aol.com/news/",
-   "https://www.aol.com/news/lighter/",
-   "https://www.aol.com/news/politics/",
-   "https://www.aol.com/news/science-tech/",
-   "https://www.aol.com/news/sports/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://finance.yahoo.com",
+   "https://www.tradingview.com",
+   "https://stockanalysis.com",
+   "https://www.marketbeat.com",
+   "https://www.zacks.com"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1416,22 +1405,19 @@
   "city": "86558 Hohenwart",
   "lat": 48.5932719,
   "lon": 11.3816833,
-  "site": "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Richildis",
   "cands": [
-   "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
-   "https://www.kicker.de/vertragsverlaengerung-vor-dem-derby-thioune-bleibt-in-bremen-1273445/artikel",
-   "https://www.kicker.de/womens-super-league/tabelle",
-   "https://www.kicker.de/championship/tabelle",
-   "https://www.kicker.de/premier-league-2-division-1/spieltag",
-   "https://www.kicker.de/premier-league-2-division-1/tabelle"
-  ],
-  "status": 202,
-  "final": "https://www.kicker.de/leverkusen-gegen-stuttgart-2026-bundesliga-5226873/aufstellung",
-  "pages": [],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.netflix.com",
+   "https://www.zhihu.com",
+   "https://forum.donanimhaber.com"
+  ]
  },
  {
   "sec": "Manching çevresi",
@@ -1444,6 +1430,7 @@
   "site": "https://www.donaumoos-apotheke.de/",
   "src": "osm",
   "osm_name": "Donaumoos-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.donaumoos-apotheke.de/",
   "pages": [
@@ -1464,24 +1451,19 @@
   "city": "86668 Karlshuld",
   "lat": 48.6815063,
   "lon": 11.2859572,
-  "site": "https://www.finanzen.net/index/dax",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Birken Apotheke",
   "cands": [
-   "https://www.finanzen.net/index/dax",
-   "https://www.tagesschau.de/wirtschaft/boersenkurse/dax-index-846900/",
-   "https://www.boerse.de/indizes/Dax/DE0008469008",
-   "https://www.onvista.de/index/DAX-Index-20735",
-   "https://www.finanzen.net/index/dax/40-werte",
-   "https://www.onvista.de/index/einzelwerte/DAX-Index-20735"
-  ],
-  "status": 403,
-  "final": "https://www.finanzen.net/index/dax",
-  "pages": [
-   "https://www.finanzen.net/index/dax"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://forums.commentcamarche.net",
+   "https://es.ccm.net",
+   "https://www.zdnet.fr"
+  ]
  },
  {
   "sec": "Vohburg",
@@ -1494,13 +1476,14 @@
   "site": "https://www.agnes-bernauer-apotheke-vohburg.de/",
   "src": "osm",
   "osm_name": "Agnes Bernauer Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.agnes-bernauer-apotheke-vohburg.de/",
   "pages": [
    "https://www.agnes-bernauer-apotheke-vohburg.de/",
-   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
-   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
-   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.agnes-bernauer-apotheke-vohburg.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -1513,21 +1496,29 @@
   "city": "85088 Vohburg a.d. Donau",
   "lat": 48.7716013,
   "lon": 11.6178672,
-  "site": "https://www.wish.com/",
-  "src": "search",
+  "site": "https://www.marien-apotheke-vohburg.de/",
+  "src": "found",
   "osm_name": "Marien Apotheke",
   "cands": [
-   "https://www.wish.com/",
-   "https://www.wish.com/fr/~/mode/fashion",
-   "https://merchant.wish.com/login",
-   "https://merchant.wish.com/welcome-cn-platforms",
-   "https://home.wish.com/faq/managing-account",
-   "https://www.wish.com/ja/~/%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%95%86%E5%93%81/trending"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://suchen.mobile.de",
+   "https://www.autoscout24.de",
+   "https://www.kleinanzeigen.de",
+   "https://autoboerse.de",
+   "https://www.12gebrauchtwagen.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.wish.com/",
+  "final": "https://www.marien-apotheke-vohburg.de/",
   "pages": [
-   "https://www.wish.com/"
+   "https://www.marien-apotheke-vohburg.de/",
+   "https://www.marien-apotheke-vohburg.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.marien-apotheke-vohburg.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.marien-apotheke-vohburg.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -1540,9 +1531,10 @@
   "city": "85290 Geisenfeld",
   "lat": 48.6844924,
   "lon": 11.613249,
-  "site": "https://www.hopfen-apotheke.de",
+  "site": "https://hopfen-apotheke.de/",
   "src": "osm",
   "osm_name": "Hopfen-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://hopfen-apotheke.de/",
   "pages": [
@@ -1559,24 +1551,17 @@
   "city": "85296 Rohrbach",
   "lat": 48.6068411,
   "lon": 11.5671132,
-  "site": "https://www.zhihu.com/question/27157954",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Hofmarkapotheke",
   "cands": [
-   "https://www.zhihu.com/question/27157954",
-   "https://www.zhihu.com/question/31404620",
-   "https://www.zhihu.com/question/20695244",
-   "https://www.zhihu.com/question/37963341",
-   "https://www.zhihu.com/question/26542639",
-   "https://www.zhihu.com/question/327455580"
-  ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/27157954",
-  "pages": [
-   "https://www.zhihu.com/question/27157954"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.zhihu.com"
+  ]
  },
  {
   "sec": "Pfaffenhofen",
@@ -1586,9 +1571,10 @@
   "city": "85276 Pfaffenhofen a.d. Ilm",
   "lat": 48.5299703,
   "lon": 11.5080054,
-  "site": "http://www.markt-apotheke-pfaffenhofen.de/",
+  "site": "https://www.marktapotheke.eu/",
   "src": "nominatim",
   "osm_name": "Markt Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.marktapotheke.eu/",
   "pages": [
@@ -1621,9 +1607,10 @@
   "city": "85276 Pfaffenhofen a.d. Ilm",
   "lat": 48.5295687,
   "lon": 11.5072109,
-  "site": "https://schultes-apotheke.de",
+  "site": "https://www.schultes-apotheke.de/",
   "src": "nominatim",
   "osm_name": "St. Johannis Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.schultes-apotheke.de/",
   "pages": [
@@ -1641,21 +1628,26 @@
   "city": "85276 Pfaffenhofen a.d. Ilm",
   "lat": 48.53019,
   "lon": 11.50552,
-  "site": "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
-  "src": "search",
+  "site": "https://www.stadt-apotheke-pfaffenhofen.de/",
+  "src": "found",
   "osm_name": "Stadtapotheke",
   "cands": [
-   "https://de.wikipedia.org/wiki/Brandenburger_Tor",
-   "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
-   "https://www.bz-berlin.de/archiv-artikel/quadriga-schaut-in-die-richtige-richtung",
-   "https://www.faq.de/frage/In-welche-Richtung-laufen-die-Pferde-auf-dem-Brandenburger-Tor",
-   "https://www.planet-wissen.de/geschichte/deutsche_geschichte/geteilte_stadt_berlin/das-brandenburger-tor-100.html",
-   "https://www.visitberlin.de/de/brandenburger-tor"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.muenchen.de",
+   "https://stadt.muenchen.de",
+   "https://www.stadt-haar.de",
+   "https://www.muenchner-stadtbibliothek.de",
+   "https://ru.muenchen.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/",
+  "final": "https://www.stadt-apotheke-pfaffenhofen.de/",
   "pages": [
-   "https://www.iic-berlino.de/in-welche-richtung-schaut-die-quadriga-in-berlin/"
+   "https://www.stadt-apotheke-pfaffenhofen.de/"
   ],
   "apo": [],
   "other": []
@@ -1671,6 +1663,16 @@
   "site": "http://www.kreisapotheke.de/",
   "src": "nominatim",
   "osm_name": "Kreis-Apotheke",
+  "osm_site_unverified": "http://www.kreisapotheke.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.schoene-hotels-bayern.de"
+  ],
+  "valid": false,
   "status": 202,
   "final": "https://www.meineapotheke.de/shop/kreis-apoavolksfestplatz-ohg-pfaffenhofen-adilm-85276/",
   "pages": [],
@@ -1685,10 +1687,32 @@
   "city": "85276 Pfaffenhofen a.d. Ilm",
   "lat": 48.5221782,
   "lon": 11.4957675,
-  "site": null,
-  "src": null,
+  "site": "https://www.schyren-apotheke-pfaffenhofen.de/",
+  "src": "found",
   "osm_name": "Schyren Apotheke",
-  "cands": []
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://finance.yahoo.com",
+   "https://www.tradingview.com",
+   "https://stockanalysis.com",
+   "https://www.marketbeat.com",
+   "https://www.fool.com"
+  ],
+  "valid": true,
+  "status": 200,
+  "final": "https://www.schyren-apotheke-pfaffenhofen.de/",
+  "pages": [
+   "https://www.schyren-apotheke-pfaffenhofen.de/",
+   "https://www.schyren-apotheke-pfaffenhofen.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.schyren-apotheke-pfaffenhofen.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.schyren-apotheke-pfaffenhofen.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
+  ],
+  "apo": [],
+  "other": []
  },
  {
   "sec": "Neuburg",
@@ -1698,26 +1722,17 @@
   "city": "86633 Neuburg a.d. Donau",
   "lat": 48.7368033,
   "lon": 11.1838132,
-  "site": "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Apotheke am Schrannenplatz",
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=3c31458625396d9e19115da324606ce0",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=3c31458625396d9e19115da324606ce0",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.windows-10-forum.com"
+  ]
  },
  {
   "sec": "Neuburg",
@@ -1727,24 +1742,46 @@
   "city": "86633 Neuburg a.d. Donau",
   "lat": 48.736029,
   "lon": 11.183,
-  "site": "https://www.zhihu.com/question/1903231775980913051",
-  "src": "search",
+  "site": "https://www.marienapotheke-neuburg.de/",
+  "src": "found",
   "osm_name": "Marien-Apotheke",
   "cands": [
-   "https://www.youtube.com/",
-   "https://support.google.com/youtube/answer/1646861?hl=bg",
-   "https://support.google.com/youtube/answer/161805?hl=pt-BR&co=GENIE.Platform%3DAndroid",
-   "https://www.zhihu.com/question/1903231775980913051",
-   "https://www.zhihu.com/topic/19550532/hot",
-   "https://support.google.com/youtube/answer/161805?hl=zh-Hant&co=GENIE.Platform%3DDesktop"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.booking.com",
+   "https://de.hotels.com",
+   "https://www.hotels.com",
+   "https://hotel.check24.de",
+   "https://www.trivago.de"
   ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/1903231775980913051",
+  "valid": true,
+  "status": 200,
+  "final": "https://www.marienapotheke-neuburg.de/",
   "pages": [
-   "https://www.zhihu.com/question/1903231775980913051"
+   "https://www.marienapotheke-neuburg.de/",
+   "https://www.marienapotheke-neuburg.de/stellenangebote",
+   "https://www.marienapotheke-neuburg.de/kundenkarte-bestellen",
+   "https://www.marienapotheke-neuburg.de/rezept"
   ],
-  "apo": [],
-  "other": []
+  "apo": [
+   {
+    "u": "https://www.marienapotheke-neuburg.de/stellenangebote",
+    "t": "Symptomen, PZNs Suche nach Medikamenten, Symptomen, PZNs Suche schließen Suche zurücksetzen Suche öffnen Alle Ergebnisse anzeigen Wir suchen ab sofort oder später eine/n Apotheker/in (m/w/d) in Teilzeit (ca. 15 Wochenstunden). Unsere neu renovierte, modern ausgestattete Apotheke liegt in der Innenstadt von Neuburg. Wir haben zahlreiche Stammkunden, d"
+   }
+  ],
+  "other": [
+   {
+    "u": "https://www.marienapotheke-neuburg.de/",
+    "t": "n 86633 Neuburg Zum Hauptinhalt springen Marien-Apotheke Marien-Apotheke Rezept bestellen Über uns Notdienst Stellenangebote Kundenkartenreservierung Kontakt Marien-Apotheke Suche Menü Geschlossen bis Di 08:00 Uhr Notdienst-Apotheken anzeigen Ö"
+   },
+   {
+    "u": "https://www.marienapotheke-neuburg.de/",
+    "t": "che schließen Alle Ergebnisse anzeigen Rezept bestellen Über uns Unsere Apotheke Unsere Leistungen Notdienst Stellenangebote Kundenkartenreservierung Kontakt Schreiben Sie uns eine E-Mail. Suche nach Medikamenten, Symptomen, PZNs Suche nach Med"
+   }
+  ]
  },
  {
   "sec": "Neuburg",
@@ -1754,40 +1791,16 @@
   "city": "86633 Neuburg a.d. Donau",
   "lat": 48.7330875,
   "lon": 11.1847499,
-  "site": "https://www.toyota.de/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Donau Apotheke",
   "cands": [
-   "https://www.toyota.de/",
-   "https://www.toyota.com/?msockid=3efa2ef5324463fe3ccd36d033f562a5",
-   "https://www.toyota.com/cars/?msockid=3efa2ef5324463fe3ccd36d033f562a5",
-   "https://www.toyota.de/neuwagen",
-   "https://en.m.wikipedia.org/wiki/List_of_Toyota_vehicles",
-   "https://en.m.wikipedia.org/wiki/Toyota"
-  ],
-  "status": 200,
-  "final": "https://www.toyota.de/",
-  "pages": [
-   "https://www.toyota.de/",
-   "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
-   "https://jobs.toyota-bank-portal.de/tkg?locale=de_DE",
-   "https://jobs.toyota-bank-portal.de/kde?locale=de_DE",
-   "https://www.toyota.de/karriere/karriere-toyota-partner",
-   "https://www.toyota.de/karriere",
-   "https://www.toyota.de/kontakt/newsletter",
-   "https://www.toyota.de/geschaeftskunden/toyota-professional",
-   "https://www.toyota.de/entdecke-toyota/news"
-  ],
-  "apo": [],
-  "other": [
-   {
-    "u": "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
-    "t": "chland Zum Hauptinhalt springen FAQ Frauen bei Toyota Alle Jobs entdecken Karriere bei Toyota Deutschland Zu den Jobangeboten Das sind wir Nachhaltigkeit, soziale Verantwortung und wirtschaftlicher Erfolg gehen bei Toyota Hand in Hand, und das"
-   },
-   {
-    "u": "https://karriere.toyota.de/toyota-deutschland?utm_source=homepage&utm_medium=button&utm_campaign=karriere",
-    "t": "uns bei dir. Jobs entdecken Was wir dir bieten Work-Life-Balance Restaurant am Standort mit vegetarischen/ veganen Angeboten Diversität Attraktives Arbeitsumfeld Betriebliche Altersvorsorge Vergütung – mehr als nur Gehalt Health & Wellbeing Mo"
-   }
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "http://www.copyteam.de"
   ]
  },
  {
@@ -1801,6 +1814,15 @@
   "site": "http://www.bruederapotheke-app.de/",
   "src": "osm",
   "osm_name": "Apotheke der Barmherzigen Brüder",
+  "osm_site_unverified": "http://www.bruederapotheke-app.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com"
+  ],
+  "valid": false,
   "status": "HTTPConnectionPool(host='www.bruederapotheke-app.de', port=8",
   "final": "http://www.bruederapotheke-app.de/",
   "pages": [],
@@ -1818,19 +1840,23 @@
   "site": "http://www.schwalbangerapotheke.de/",
   "src": "osm",
   "osm_name": "Schwalbanger Apotheke",
-  "status": 200,
-  "final": "https://schwalbangerapotheke.de/",
-  "pages": [
-   "https://schwalbangerapotheke.de/",
-   "https://schwalbangerapotheke.de/ueber-uns",
-   "https://schwalbangerapotheke.de/ueber-uns/historie",
-   "https://schwalbangerapotheke.de/ueber-uns/team",
-   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung",
-   "https://schwalbangerapotheke.de/ostend-apotheke/ueber-uns/team",
-   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/rezept-bestellung",
-   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/arzneimittel-bestellung",
-   "https://schwalbangerapotheke.de/wir-bieten/online-bestellung/erezept"
+  "osm_site_unverified": "http://www.schwalbangerapotheke.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://portal.techem.de",
+   "https://www.techem.com",
+   "https://kundenportal.techem.at",
+   "https://kundenportal.techem.ch",
+   "https://termin.techem.de"
   ],
+  "valid": false,
+  "status": "HTTPSConnectionPool(host='schwalbangerapotheke.de', port=443",
+  "final": "http://www.schwalbangerapotheke.de/",
+  "pages": [],
   "apo": [],
   "other": []
  },
@@ -1845,14 +1871,21 @@
   "site": "https://www.elisen-apotheke.de/",
   "src": "osm",
   "osm_name": "Elisen Apotheke",
-  "status": 200,
-  "final": "https://elisen-apotheke.de/de",
-  "pages": [
-   "https://elisen-apotheke.de/de",
-   "https://elisen-apotheke.de/de/aktuelles",
-   "https://elisen-apotheke.de/de/ueber-uns",
-   "https://elisen-apotheke.de/de/aktuelles/gerade-bei-hitze-genug-trinken_id2537"
+  "osm_site_unverified": "https://www.elisen-apotheke.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.holidaycheck.de",
+   "https://www.riu.com",
+   "https://www.tui.com"
   ],
+  "valid": false,
+  "status": "HTTPSConnectionPool(host='elisen-apotheke.de', port=443): Re",
+  "final": "https://www.elisen-apotheke.de/",
+  "pages": [],
   "apo": [],
   "other": []
  },
@@ -1867,34 +1900,21 @@
   "site": "http://www.ostendapotheke.de/",
   "src": "osm",
   "osm_name": "Ostend-Apotheke",
-  "status": 200,
-  "final": "https://ostendapotheke.de/",
-  "pages": [
-   "https://ostendapotheke.de/",
-   "https://ostendapotheke.de/ueber-uns/karriere",
-   "https://ostendapotheke.de/ueber-uns/karriere/pta-pharmazeutisch-technische-angestellte-m-w-d_id1107",
-   "https://ostendapotheke.de/ueber-uns",
-   "https://ostendapotheke.de/ueber-uns/historie",
-   "https://ostendapotheke.de/ueber-uns/team",
-   "https://ostendapotheke.de/wir-bieten/online-bestellung",
-   "https://ostendapotheke.de/wir-bieten/online-bestellung/rezept-bestellung?recipe_type=GKV%20Rezept"
+  "osm_site_unverified": "http://www.ostendapotheke.de/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.zhihu.com"
   ],
-  "apo": [
-   {
-    "u": "https://ostendapotheke.de/",
-    "t": "84 31 / 6 77 90 Fax: 0 84 31 / 6 77 96 7 E-Mail: info@ostendapotheke.de Notdienstapotheke finden Ein Service von aponet.de . Offizielles Gesundheitsportal der deutschen ApothekerInnen Folgen Sie uns auf Kontakt Datenschutz Impressum Über Uns Historie Team Karriere Wir bieten Kundenkarte Lieferservice Leihgeräte Fachgebiete Apotheken-Taler SeniorenMitt"
-   }
-  ],
-  "other": [
-   {
-    "u": "https://ostendapotheke.de/",
-    "t": "schmerztabletten Homöopathie Mittel gegen Sodbrennen Vitamine Verdauung Lieferservice Online bestellen Ostend Taler Angebote Zu unseren Stellenanzeigen Sie möchten in einer modernen Apotheke mit vielseitigen Aufgaben und Herausforderungen arbei"
-   },
-   {
-    "u": "https://ostendapotheke.de/",
-    "t": "e an! PTA - Pharmazeutisch-technische Angestellte (m/w/d) Neuburg Ostend-Apotheke Voll- oder Teilzeit Wir suchen eine/n PTA - Pharmazeutisch-technische Angestellte (m/w/d) zur Verstärkung unseres Teams der Ostend-Apotheke. Unsere Marken in der"
-   }
-  ]
+  "valid": false,
+  "status": "HTTPSConnectionPool(host='ostendapotheke.de', port=443): Rea",
+  "final": "http://www.ostendapotheke.de/",
+  "pages": [],
+  "apo": [],
+  "other": []
  },
  {
   "sec": "Neuburg",
@@ -1907,6 +1927,17 @@
   "site": "https://www.suedpark-neuburg.de/easy-apotheke",
   "src": "osm",
   "osm_name": "easyApotheke",
+  "osm_site_unverified": "https://www.suedpark-neuburg.de/easy-apotheke",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.zhihu.com",
+   "https://zhidao.baidu.com"
+  ],
+  "valid": false,
   "status": 404,
   "final": "https://www.suedpark-neuburg.de/easy-apotheke",
   "pages": [
@@ -1926,24 +1957,21 @@
   "city": "93333 Neustadt a.d. Donau",
   "lat": 48.8117692,
   "lon": 11.7598893,
-  "site": "https://www.zhihu.com/question/279538812",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Stadt-Apotheke",
   "cands": [
-   "https://www.zhihu.com/question/279538812",
-   "https://www.zhihu.com/question/309301000",
-   "https://www.zhihu.com/question/20258283",
-   "https://www.zhihu.com/question/492405607",
-   "https://www.zhihu.com/question/282075685",
-   "https://www.zhihu.com/question/33435950"
-  ],
-  "status": 403,
-  "final": "https://www.zhihu.com/question/279538812",
-  "pages": [
-   "https://www.zhihu.com/question/279538812"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.muenchen.de",
+   "https://stadt.muenchen.de",
+   "https://www.stadt-haar.de",
+   "https://www.muenchner-stadtbibliothek.de",
+   "https://ru.muenchen.de"
+  ]
  },
  {
   "sec": "Neustadt a.d. Donau",
@@ -1953,9 +1981,10 @@
   "city": "93333 Neustadt a.d. Donau",
   "lat": 48.807077,
   "lon": 11.7632845,
-  "site": "https://sofien-apotheke.de",
+  "site": "https://www.sofien-apotheke.de/",
   "src": "osm",
   "osm_name": "Sofien Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.sofien-apotheke.de/",
   "pages": [
@@ -1976,32 +2005,18 @@
   "city": "93333 Neustadt a.d. Donau",
   "lat": 48.82032,
   "lon": 11.78357,
-  "site": "https://www.aol.com/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Damian Apotheke",
   "cands": [
-   "https://www.aol.com/",
-   "https://www.aol.de/articles/unh%C3%B6fliche-jugend-gen-z-seltener-070052000.html",
-   "https://www.aol.de/",
-   "https://www.aol.de/weather/",
-   "https://www.aol.de/articles/kollision-sturm-schiff-3-rammt-184718000.html",
-   "https://www.aol.de/articles/japanisches-h%C3%B6llenschiff-tausenden-toten-kriegsgefangenen-091831000.html"
-  ],
-  "status": 200,
-  "final": "https://www.aol.com/",
-  "pages": [
-   "https://www.aol.com/",
-   "https://www.aol.com/articles/trump-heads-arizona-highlight-jobs-050151000.html",
-   "https://www.aol.com/local/",
-   "https://www.aol.com/news/business/",
-   "https://www.aol.com/news/",
-   "https://www.aol.com/news/lighter/",
-   "https://www.aol.com/news/politics/",
-   "https://www.aol.com/news/science-tech/",
-   "https://www.aol.com/news/sports/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.domhoefe.de",
+   "https://domhofbau.com"
+  ]
  },
  {
   "sec": "Dachau",
@@ -2011,21 +2026,29 @@
   "city": "85221 Dachau",
   "lat": 48.2605194,
   "lon": 11.4362411,
-  "site": "https://www.roblox.com/",
-  "src": "search",
+  "site": "https://www.obere-apotheke-dachau.de/",
+  "src": "found",
   "osm_name": "Obere Apotheke",
   "cands": [
-   "https://www.roblox.com/",
-   "https://devforum.roblox.com/t/all-about-object-oriented-programming/8585",
-   "https://devforum.roblox.com/t/pixelfix-remove-the-black-edges-on-scaled-images/201802",
-   "https://devforum.roblox.com/t/ban-api-new-device-blocking-capability/4668265",
-   "https://devforum.roblox.com/t/how-to-use-the-roblox-app-beta-mac-windows/1145255",
-   "https://devforum.roblox.com/t/how-to-use-loadstrings/605158"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.travelingforsports.com",
+   "https://www.strobels-dortmund.de",
+   "https://de.restaurantguru.com",
+   "https://www.gq-magazin.de",
+   "https://www.ruhrnachrichten.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.roblox.com/de",
+  "final": "https://www.obere-apotheke-dachau.de/",
   "pages": [
-   "https://www.roblox.com/de"
+   "https://www.obere-apotheke-dachau.de/",
+   "https://www.obere-apotheke-dachau.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.obere-apotheke-dachau.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.obere-apotheke-dachau.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -2038,36 +2061,17 @@
   "city": "85221 Dachau",
   "lat": 48.2556178,
   "lon": 11.4383949,
-  "site": "https://www.dominos.de/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Flora Apotheke",
   "cands": [
-   "https://www.tripadvisor.de/Restaurants-g187323-c31-Berlin.html",
-   "https://www.dominos.de/",
-   "https://de.m.wikipedia.org/wiki/Pizza",
-   "https://www.call-a-pizza.de/",
-   "https://www.world-of-pizza.de/",
-   "https://www.top10berlin.de/de/cat/essen-267/pizza-1400"
-  ],
-  "status": 200,
-  "final": "https://www.dominos.de/",
-  "pages": [
-   "https://www.dominos.de/",
-   "https://bestellen.dominos.de/login",
-   "https://bestellen.dominos.de/delivery",
-   "https://bestellen.dominos.de/pickup",
-   "https://bestellen.dominos.de/?vc=348541",
-   "https://bestellen.dominos.de/",
-   "https://www.dominos.de/jobs/",
-   "https://www.dominos.de/detroitstylepizza",
-   "https://www.dominos.de/almwochen"
-  ],
-  "apo": [],
-  "other": [
-   {
-    "u": "https://www.dominos.de/jobs/",
-    "t": "ß bei der Arbeit! Zu den Jobs in der Zentrale ERFOLGSGESCHICHTEN Viele der Führungskräfte in unserem Business haben als Fahrer:in begonnen. Wir möchten diese Tradition fortsetzen sowie unsere Mitarbeiter:innen darin unterstützen und bestärken, er"
-   }
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.doctena.de",
+   "https://www.auf-der-bult.de"
   ]
  },
  {
@@ -2078,9 +2082,10 @@
   "city": "85221 Dachau",
   "lat": 48.2549945,
   "lon": 11.4389889,
-  "site": "https://www.brunnen-apotheke-dah.de",
+  "site": "https://www.brunnen-apotheke-dachau.de/",
   "src": "osm",
   "osm_name": "Brunnenapotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.brunnen-apotheke-dachau.de/",
   "pages": [
@@ -2099,9 +2104,10 @@
   "city": "85221 Dachau",
   "lat": 48.2534742,
   "lon": 11.4403129,
-  "site": "https://www.stern-apotheke-dachau.de/",
+  "site": "https://stern-apotheke-dachau.de/",
   "src": "osm",
   "osm_name": "Stern-Apotheke Dachau",
+  "valid": true,
   "status": 200,
   "final": "https://stern-apotheke-dachau.de/",
   "pages": [
@@ -2126,26 +2132,25 @@
   "city": "85221 Dachau",
   "lat": 48.2547691,
   "lon": 11.4427361,
-  "site": "https://finance.yahoo.com/quote/MSFT/",
-  "src": "search",
+  "site": "https://fruehlings-apotheke.de/",
+  "src": "found",
   "osm_name": "Frühlings-Apotheke",
   "cands": [
-   "https://finance.yahoo.com/quote/MSFT/",
-   "https://www.tradingview.com/symbols/NASDAQ-MSFT/",
-   "https://www.marketbeat.com/stocks/NASDAQ/MSFT/news/",
-   "https://stockanalysis.com/stocks/msft/",
-   "https://finance.yahoo.com/quote/MSFT/chart/",
-   "https://www.cnn.com/markets/stocks/MSFT"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.yahoo.com",
+   "https://www.zhihu.com"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://finance.yahoo.com/quote/MSFT/",
+  "final": "https://fruehlings-apotheke.de/",
   "pages": [
-   "https://finance.yahoo.com/quote/MSFT/",
-   "https://finance.yahoo.com/news/",
-   "https://finance.yahoo.com/topic/latest-news/",
-   "https://finance.yahoo.com/topic/stock-market-news/",
-   "https://finance.yahoo.com/topic/premium-news/",
-   "https://finance.yahoo.com/quote/MSFT/news/"
+   "https://fruehlings-apotheke.de/",
+   "https://ihreapotheken.de/apofinder?notdienst=true&onlineBestellen=false&query=Dachau%2B85221",
+   "https://fruehlings-apotheke.de/shop/"
   ],
   "apo": [],
   "other": []
@@ -2161,6 +2166,20 @@
   "site": "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
   "src": "osm",
   "osm_name": "Marien-Apotheke",
+  "osm_site_unverified": "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
+  "cands": [
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://genius.com",
+   "https://www.azlyrics.com",
+   "https://www.songtexte.com",
+   "https://www.lyricsmania.com",
+   "https://www.swr3.de"
+  ],
+  "valid": false,
   "status": 404,
   "final": "https://fruehlings-apotheke.de/kontakt/marien_apotheke_dachau/",
   "pages": [
@@ -2178,35 +2197,35 @@
   "city": "85221 Dachau",
   "lat": 48.2575767,
   "lon": 11.4503233,
-  "site": "https://www.dominos.de/",
-  "src": "search",
+  "site": "https://sonnen-apotheke-dachau.de/",
+  "src": "found",
   "osm_name": "Sonnen-Apotheke",
   "cands": [
-   "https://www.tripadvisor.de/Restaurants-g187323-c31-Berlin.html",
-   "https://www.dominos.de/",
-   "https://de.wikipedia.org/wiki/Pizza",
-   "https://www.call-a-pizza.de/",
-   "https://www.world-of-pizza.de/",
-   "https://www.top10berlin.de/de/cat/essen-267/pizza-1400"
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.dd-inside.de",
+   "https://www.buswelt.de",
+   "https://www.schausteller.de",
+   "https://www.the-scorpions.com",
+   "https://www.eventim.de"
   ],
+  "valid": true,
   "status": 200,
-  "final": "https://www.dominos.de/",
+  "final": "https://sonnen-apotheke-dachau.de/",
   "pages": [
-   "https://www.dominos.de/",
-   "https://bestellen.dominos.de/login",
-   "https://bestellen.dominos.de/delivery",
-   "https://bestellen.dominos.de/pickup",
-   "https://bestellen.dominos.de/?vc=348541",
-   "https://bestellen.dominos.de/",
-   "https://www.dominos.de/jobs/",
-   "https://www.dominos.de/detroitstylepizza",
-   "https://www.dominos.de/almwochen"
+   "https://sonnen-apotheke-dachau.de/",
+   "https://sonnen-apotheke-dachau.de/jobs/",
+   "https://sonnen-apotheke-dachau.de/gesundheitsnews/",
+   "https://sonnen-apotheke-dachau.de/vorbestellung/"
   ],
   "apo": [],
   "other": [
    {
-    "u": "https://www.dominos.de/jobs/",
-    "t": "ß bei der Arbeit! Zu den Jobs in der Zentrale ERFOLGSGESCHICHTEN Viele der Führungskräfte in unserem Business haben als Fahrer:in begonnen. Wir möchten diese Tradition fortsetzen sowie unsere Mitarbeiter:innen darin unterstützen und bestärken, er"
+    "u": "https://sonnen-apotheke-dachau.de/jobs/",
+    "t": ", das zu dir passt? Nimm mit uns Kontakt auf! Unsere Apotheke sucht ab sofort oder zum nächstmöglichen Zeitpunkt eine/n PTA in Voll- oder Teilzeit. Wir verstehen uns als moderne und zeitgemäße Apotheke und wir arbeiten täglich daran unsere Sta"
    }
   ]
  },
@@ -2218,9 +2237,10 @@
   "city": "85221 Dachau-Ost",
   "lat": 48.2615429,
   "lon": 11.474741,
-  "site": "https://www.ost-apotheke-dachau.de",
+  "site": "https://ost-apotheke-dachau.de/",
   "src": "osm",
   "osm_name": "Ost Apotheke Dachau",
+  "valid": true,
   "status": 200,
   "final": "https://ost-apotheke-dachau.de/",
   "pages": [
@@ -2247,9 +2267,10 @@
   "city": "80335 München",
   "lat": 48.1391647,
   "lon": 11.560464,
-  "site": "https://www.apothekemuenchen.de/",
+  "site": "https://apothekemuenchen.de/",
   "src": "osm",
   "osm_name": "Internationale Hauptbahnhof Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://apothekemuenchen.de/",
   "pages": [
@@ -2266,9 +2287,10 @@
   "city": "80336 München",
   "lat": 48.1384396,
   "lon": 11.5583099,
-  "site": "https://www.stadtapothekemuenchen.de",
+  "site": "https://www.stadtapothekemuenchen.de/",
   "src": "osm",
   "osm_name": "Stadt-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.stadtapothekemuenchen.de/",
   "pages": [
@@ -2288,6 +2310,7 @@
   "site": "https://www.schuetzenapotheke-muenchen.de/",
   "src": "osm",
   "osm_name": "Schützen-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.schuetzenapotheke-muenchen.de/",
   "pages": [
@@ -2305,9 +2328,10 @@
   "city": "80335 München",
   "lat": 48.1418702,
   "lon": 11.5611191,
-  "site": "https://www.inter-apotheke.de",
+  "site": "https://www.inter-apotheke.de/",
   "src": "osm",
   "osm_name": "Inter-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.inter-apotheke.de/",
   "pages": [
@@ -2344,6 +2368,7 @@
   "site": "https://dbca-muc.de/",
   "src": "osm",
   "osm_name": "Dr. Beckers Central Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://dbca-muc.de/",
   "pages": [
@@ -2384,9 +2409,10 @@
   "city": "80335 München",
   "lat": 48.139927,
   "lon": 11.566673,
-  "site": "https://www.stachus-apotheke.de",
+  "site": "https://www.stachus-apotheke.de/",
   "src": "osm",
   "osm_name": "Stachus-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.stachus-apotheke.de/",
   "pages": [
@@ -2408,6 +2434,7 @@
   "site": "https://ludwigsapo.de/",
   "src": "osm",
   "osm_name": "Internationale Ludwigs-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://ludwigsapo.de/",
   "pages": [
@@ -2454,25 +2481,20 @@
   "city": "80331 München",
   "lat": 48.134638,
   "lon": 11.5663253,
-  "site": "https://www.netflix.com",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Regenbogenapotheke",
   "cands": [
-   "https://www.netflix.com",
-   "https://www.zhihu.com/question/276888498",
-   "https://www.zhihu.com/question/66582019",
-   "https://mobile.donanimhaber.com/nerflix-ilgili-onemli-bir-problemim-var--131732166",
-   "https://mobile.donanimhaber.com/samsung-smart-tv-netflix-uygulamasi-baglanti-problemi-ve-cozumu--121113154",
-   "https://www.zhihu.com/question/310592910"
-  ],
-  "status": 200,
-  "final": "https://www.netflix.com/",
-  "pages": [
-   "https://www.netflix.com/",
-   "https://jobs.netflix.com/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.meta.com",
+   "https://about.fb.com",
+   "https://it.investing.com",
+   "https://www.cnbc.com"
+  ]
  },
  {
   "sec": "München Marienplatz",
@@ -2485,6 +2507,7 @@
   "site": "https://www.rathausapotheke-muenchen.de/",
   "src": "osm",
   "osm_name": "Rathaus-Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.rathausapotheke-muenchen.de/",
   "pages": [
@@ -2511,9 +2534,10 @@
   "city": "80331 München",
   "lat": 48.1365334,
   "lon": 11.5739685,
-  "site": "https://www.rosenapotheke.com/",
+  "site": "https://www.rosenapotheke.com/de/",
   "src": "osm",
   "osm_name": "Rosenapotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.rosenapotheke.com/de/",
   "pages": [
@@ -2554,14 +2578,15 @@
   "site": "https://www.stannaapotheke-muenchen.de/",
   "src": "osm",
   "osm_name": "St. Anna Apotheke 1828",
+  "valid": true,
   "status": 200,
   "final": "https://www.stannaapotheke-muenchen.de/",
   "pages": [
    "https://www.stannaapotheke-muenchen.de/",
    "https://www.stannaapotheke-muenchen.de/Ueber-uns",
-   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html",
-   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gute-Nachrichten-fuer-Vaeter-die-laenger-Elternzeit-nehmen-1642449.html",
-   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gute-Nachrichten-fuer-die-Krebsfrueherkennung-bei-Frauen--1641427.html"
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gute-Nachrichten-fuer-uebergewichtige-Kinder-1645357.html",
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Gemeinsam-aktive-Paare-1643391.html",
+   "https://www.stannaapotheke-muenchen.de/Gesundheitsnews/Stimmt-es-dass-ausgepackte-Tabletten-kuerzer-haltbar-sind--1643383.html"
   ],
   "apo": [],
   "other": []
@@ -2577,10 +2602,12 @@
   "site": "https://loewen-apotheke-muenchen.de/",
   "src": "osm",
   "osm_name": "Löwenapotheke",
-  "status": 502,
+  "valid": true,
+  "status": 200,
   "final": "https://loewen-apotheke-muenchen.de/",
   "pages": [
-   "https://loewen-apotheke-muenchen.de/"
+   "https://loewen-apotheke-muenchen.de/",
+   "https://loewen-apotheke-muenchen.de/ueber-uns/"
   ],
   "apo": [],
   "other": []
@@ -2593,9 +2620,10 @@
   "city": "80802 München",
   "lat": 48.1540369,
   "lon": 11.5841677,
-  "site": "https://apothekeamenglischengarten.de/",
+  "site": "https://www.apothekeamenglischengarten.de/",
   "src": "osm",
   "osm_name": "Apotheke am Englischen Garten",
+  "valid": true,
   "status": 200,
   "final": "https://www.apothekeamenglischengarten.de/",
   "pages": [
@@ -2622,6 +2650,7 @@
   "site": "https://www.mendelscheapotheke.de/",
   "src": "osm",
   "osm_name": "von Mendelsche Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.mendelscheapotheke.de/",
   "pages": [
@@ -2642,17 +2671,18 @@
   "site": "https://17858.apotheken-website-vorschau.de/",
   "src": "osm",
   "osm_name": "Hohenzollern Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://17858.apotheken-website-vorschau.de/",
   "pages": [
    "https://17858.apotheken-website-vorschau.de/",
    "https://17858.apotheken-website-vorschau.de/ueberUns/unser-team",
    "https://17858.apotheken-website-vorschau.de/ueberUns/unser-team",
+   "https://17858.apotheken-website-vorschau.de/news/artikel/14303",
    "https://17858.apotheken-website-vorschau.de/news/artikel/14302",
    "https://17858.apotheken-website-vorschau.de/news/artikel/14301",
    "https://17858.apotheken-website-vorschau.de/news/artikel/13738",
    "https://17858.apotheken-website-vorschau.de/news/artikel/13352",
-   "https://17858.apotheken-website-vorschau.de/news/artikel/14300",
    "https://17858.apotheken-website-vorschau.de/news"
   ],
   "apo": [],
@@ -2669,6 +2699,7 @@
   "site": "https://www.kaiserapotheke-muenchen.de/",
   "src": "osm",
   "osm_name": "Kaiser Apotheke",
+  "valid": true,
   "status": 200,
   "final": "https://www.kaiserapotheke-muenchen.de/",
   "pages": [
@@ -2686,26 +2717,21 @@
   "city": "80802 München",
   "lat": 48.1618343,
   "lon": 11.5861478,
-  "site": "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Apotheke zur Münchner Freiheit",
   "cands": [
-   "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
-   "https://www.apotheke.de/",
-   "https://www.docmorris.de/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
-   "https://www.medpex.de/",
-   "https://www.die-apotheken.de/",
-   "https://apotheke.com/"
-  ],
-  "status": 200,
-  "final": "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
-  "pages": [
-   "https://www.shop-apotheke.com/?msockid=0ce4a7d501fd63c91836bff0004c62a5",
-   "https://www.shop-apotheke.com/nx/newsletter/",
-   "https://www.shop-apotheke.com/about/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.finanzen.net",
+   "https://www.tagesschau.de",
+   "https://www.boerse.de",
+   "https://www.onvista.de",
+   "https://www.finanzen.ch"
+  ]
  },
  {
   "sec": "München Giselastraße",
@@ -2715,24 +2741,19 @@
   "city": "80802 München",
   "lat": 48.1620677,
   "lon": 11.5858269,
-  "site": "https://www.finanzen.net/aktien/volkswagen-aktie",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "Feilitzsch-Apotheke",
   "cands": [
-   "https://www.finanzen.net/aktien/volkswagen-aktie",
-   "https://www.boerse.de/aktien/Volkswagen-Vz-Aktie/DE0007664039",
-   "https://www.onvista.de/aktien/Volkswagen-VZ-Aktie-DE0007664039",
-   "https://finment.com/boerse-aktien/automobile-aktien/vw-aktie-prognose/",
-   "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
-   "https://www.finanztrends.de/news/volkswagen-aktie-jetzt-kaufen/"
-  ],
-  "status": 403,
-  "final": "https://www.finanzen.net/aktien/volkswagen-aktie",
-  "pages": [
-   "https://www.finanzen.net/aktien/volkswagen-aktie"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.wish.com",
+   "https://zhidao.baidu.com",
+   "https://www.zhihu.com"
+  ]
  },
  {
   "sec": "München Giselastraße",
@@ -2742,28 +2763,17 @@
   "city": "80802 München",
   "lat": 48.1624211,
   "lon": 11.5871859,
-  "site": "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
-  "src": "search",
+  "site": null,
+  "src": null,
   "osm_name": "St. Ursula Apotheke",
   "cands": [
-   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
-   "https://www.cinema.de/kino/kinoprogramm/frankfurt-am-main",
-   "https://www.kinoprogramm.com/kino/frankfurt-am-main/",
-   "https://www.arthouse-kinos.de/programm-tickets/",
-   "https://www.kinoprogramm.com/kino/frankfurt-am-main/cinema-arthouse-kino-34473",
-   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/stadtteil/innenstadt/kino/cinema-18/"
-  ],
-  "status": 200,
-  "final": "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
-  "pages": [
-   "https://www.kino.de/kinoprogramm/stadt/frankfurt-am-main/",
-   "http://www.stroeermediabrands.de/jobs.html",
-   "https://www.kino.de/news/",
-   "https://www.kino.de/filme/aktuell/",
-   "https://www.kino.de/team/",
-   "https://www.kino.de/team/"
-  ],
-  "apo": [],
-  "other": []
+   "https://www.welcometothejungle.com",
+   "https://twitter.com",
+   "https://www.tiktok.com",
+   "https://discord.com",
+   "https://itunes.apple.com",
+   "https://www.zhihu.com",
+   "https://zhidao.baidu.com"
+  ]
  }
 ]
