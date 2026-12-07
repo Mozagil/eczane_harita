@@ -63,49 +63,98 @@ for p in PH:
         nfail += 1; print("nominatim fail", str(e)[:80], flush=True)
     time.sleep(1.1)
 print("after osm/nominatim:", sum(1 for p in PH if p["site"]), flush=True)
-# 2) fallback: web search (Bing, then DuckDuckGo lite), stop early when blocked
+# 2) validate + discover (search engines with generic link extraction, domain guesses), all validated by postcode on the site
 from urllib.parse import unquote
 import base64
-def bing(qs):
+def fetch(u, to=(6, 12)):
+    try:
+        r = requests.get(u, headers=UA, timeout=to, allow_redirects=True)
+        return r.text if r.status_code < 400 else "", r.url
+    except Exception:
+        return "", u
+def validate(u, p):
+    """True if the site mentions the pharmacy's postcode (homepage, impressum or kontakt) and 'apothe'."""
+    plz = p["city"].split()[0]
+    html, final = fetch(u)
+    if not html: return None
+    host = urlparse(final).netloc.lower()
+    if any(x in host for x in DIRS): return None
+    low = html.lower()
+    if "apothe" not in low: return None
+    if plz in html: return final
+    root = f"{urlparse(final).scheme}://{urlparse(final).netloc}"
+    s = BeautifulSoup(html, "html.parser"); extra = []
+    for a in s.find_all("a", href=True):
+        if re.search(r"impressum|kontakt|contact|standort|filial", a["href"] + " " + a.get_text(" "), re.I):
+            extra.append(urljoin(final, a["href"]))
+    for e in list(dict.fromkeys(extra))[:4] + [root + "/impressum", root + "/kontakt"]:
+        h2, _ = fetch(e)
+        if plz in h2: return final
+    return None
+ENG = [("mojeek", "https://www.mojeek.com/search?q={q}"), ("brave", "https://search.brave.com/search?q={q}"),
+       ("qwant", "https://lite.qwant.com/?q={q}&locale=de_DE"), ("ecosia", "https://www.ecosia.org/search?q={q}"),
+       ("bing", "https://www.bing.com/search?q={q}&cc=DE&setlang=de"), ("ddg", "https://lite.duckduckgo.com/lite/?q={q}&kl=de-de")]
+ENGDOM = ("mojeek", "brave.com", "qwant", "ecosia", "bing.", "microsoft", "duckduckgo", "msn.", "live.com", "go.microsoft")
+engfail = {n: 0 for n, _ in ENG}; engok = {n: 0 for n, _ in ENG}
+def links(html):
     out = []
-    r = requests.get("https://www.bing.com/search", params={"q": qs, "setlang": "de", "cc": "DE"}, headers=UA, timeout=(8, 20))
-    s = BeautifulSoup(r.text, "html.parser")
-    for a in s.select("li.b_algo h2 a"):
-        h = a.get("href", "")
-        m = re.search(r"[?&]u=a1([^&]+)", h)
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        h = a["href"]
+        m = re.search(r"uddg=([^&]+)", h)
+        if m: h = unquote(m.group(1))
+        m = re.search(r"[?&]u=a1([A-Za-z0-9_-]+)", h)
         if m:
-            try:
-                b = m.group(1); h = base64.urlsafe_b64decode(b + "=" * (-len(b) % 4)).decode("utf-8", "ignore")
+            try: h = base64.urlsafe_b64decode(m.group(1) + "=" * (-len(m.group(1)) % 4)).decode("utf-8", "ignore")
             except Exception: pass
-        out.append(h)
-    return out
-def ddg(qs):
-    out = []
-    r = requests.post("https://lite.duckduckgo.com/lite/", data={"q": qs, "kl": "de-de"}, headers=UA, timeout=(6, 15))
-    s = BeautifulSoup(r.text, "html.parser")
-    for a in s.select("a.result-link"):
-        h = a.get("href", ""); m = re.search(r"uddg=([^&]+)", h)
-        out.append(unquote(m.group(1)) if m else h)
-    return out
-fails = {"bing": 0, "ddg": 0}
-for p in PH:
-    if p["site"]: continue
-    res = []
-    for nm, fn in (("bing", bing), ("ddg", ddg)):
-        if fails[nm] > 5: continue
-        try:
-            res = fn(f'{p["name"]} {p["street"]} {p["city"]}')
-            fails[nm] = 0 if res else fails[nm] + 1
-        except Exception as e:
-            fails[nm] += 1; print(nm, "fail", str(e)[:70], flush=True)
-        if res: break
-    time.sleep(1.5)
-    p["cands"] = res[:6]
-    for h in res:
+        if not h.startswith("http"): continue
         host = urlparse(h).netloc.lower()
-        if host and not any(x in host for x in DIRS):
-            p["site"] = h; p["src"] = "search"; break
-print("with site", sum(1 for p in PH if p["site"]), "of", len(PH), {k: sum(1 for p in PH if p["src"] == k) for k in ("known", "osm", "nominatim", "search")}, flush=True)
+        if any(x in host for x in ENGDOM) or any(x in host for x in DIRS): continue
+        root = f"{urlparse(h).scheme}://{host}"
+        if root not in out: out.append(root)
+    return out
+def slug(t):
+    t = t.lower()
+    for a_, b_ in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")): t = t.replace(a_, b_)
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+def guesses(p):
+    n = slug(re.sub(r"\b(ohg|e\.k\.|e\. k\.)\b", "", p["name"], flags=re.I)); c = slug(re.sub(r"^\d+\s*", "", p["city"]).split(" a.d.")[0].split(" an der")[0])
+    c = c.split("-")[0] if c.startswith(("ingolstadt", "muenchen", "dachau")) else c
+    n2 = n.replace("-", ""); out = []
+    for nn in (n, n2):
+        for dom in (f"{nn}-{c}", f"{nn}{c}", nn, f"{nn}-{c.split('-')[0]}"):
+            for tld in (".de",):
+                out.append(f"https://www.{dom}{tld}")
+    return list(dict.fromkeys(out))
+def discover(p):
+    if p["src"] == "known": p["valid"] = True; return
+    if p["site"]:
+        v = validate(p["site"], p)
+        if v: p["site"] = v; p["valid"] = True; return
+        p["osm_site_unverified"] = p["site"]
+    cands = []
+    q = quote(f'{p["name"]} {p["street"]} {p["city"]}')
+    for n, tpl in ENG:
+        if engfail[n] > 8: continue
+        html, _ = fetch(tpl.format(q=q), (6, 12))
+        ls = links(html) if html else []
+        if ls: engok[n] += 1; engfail[n] = 0
+        else: engfail[n] += 1
+        for l in ls[:8]:
+            if l not in cands: cands.append(l)
+        if len(cands) >= 10: break
+    cands.sort(key=lambda u: 0 if "apothe" in u or "apo" in urlparse(u).netloc else 1)
+    p["cands"] = cands[:10]
+    for u in cands[:10] + guesses(p):
+        v = validate(u, p)
+        if v: p["site"] = v; p["src"] = "found"; p["valid"] = True; return
+    if p.get("osm_site_unverified"):
+        p["site"] = p["osm_site_unverified"]; p["valid"] = False
+    else:
+        p["site"] = None; p["src"] = None
+with ThreadPoolExecutor(6) as ex:
+    list(ex.map(discover, PH))
+print("engines ok", engok, flush=True)
+print("with site", sum(1 for p in PH if p["site"]), "valid", sum(1 for p in PH if p.get("valid")), {k: sum(1 for p in PH if p["src"] == k) for k in ("known", "osm", "nominatim", "found")}, flush=True)
 json.dump(PH, open("jobs/results.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 # 3) crawl
 LINK = re.compile(r"karriere|job|stellen|mitarbeit|bewerb|team|ueber-uns|über uns|uber-uns|aktuell|ausbildung|wir-suchen|verstaerkung|verstärkung|news", re.I)
